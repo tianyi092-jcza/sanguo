@@ -147729,6 +147729,136 @@
           "through": "信遂還鄉里。",
           "citation": "《三國志·魏書六·董卓傳》",
           "note": "董卓本傳正文：何進遣騎都尉鮑信募兵，鮑信適至，謂袁紹曰卓擁彊兵、有異志，宜趁其初至疲勞襲之可禽，紹畏卓不敢發，信遂還鄉里；為董卓入京前已擁彊兵、被疑有異志的本傳記載。"
+        },
+        {
+          "id": "dz-hhs-xiandi-qian-yongangong",
+          "work": "houhanshu",
+          "source": "a03-009",
+          "paragraph": 1,
+          "from": "遷皇太后於永安宮。",
+          "through": "董卓遷也。",
+          "citation": "《後漢書·孝獻帝紀》",
+          "note": "中平六年（189年）九月，董卓遷皇太后何氏於永安宮。"
+        },
+        {
+          "id": "dz-hhs-xiandi-zi-taiwei",
+          "work": "houhanshu",
+          "source": "a03-009",
+          "paragraph": 1,
+          "from": "董卓自為太尉，加鈇鉞、虎賁。",
+          "through": "董卓自為太尉，加鈇鉞、虎賁。",
+          "citation": "《後漢書·孝獻帝紀》",
+          "note": "中平六年（189年）九月乙酉，董卓自為太尉，加鈇鉞、虎賁。"
+        },
+        {
+          "id": "dz-hhs-xiandi-shandong-taozhuo",
+          "work": "houhanshu",
+          "source": "a03-009",
+          "paragraph": 3,
+          "from": "初平元年春正月，山東州郡起兵以討董卓。",
+          "through": "初平元年春正月，山東州郡起兵以討董卓。",
+          "citation": "《後漢書·孝獻帝紀》",
+          "note": "初平元年（190年）春正月，山東州郡起兵以討董卓。"
+        },
+        {
+          "id": "dz-hhs-xiandi-sha-hongnongwang",
+          "work": "houhanshu",
+          "source": "a03-009",
+          "paragraph": 3,
+          "from": "癸酉，董卓殺弘農王。",
+          "through": "癸酉，董卓殺弘農王。",
+          "citation": "《後漢書·孝獻帝紀》",
+          "note": "初平元年（190年）正月癸酉，董卓殺弘農王（少帝劉辯）。"
+        },
+        {
+          "id": "dz-hhs-xiandi-sha-wuqiong-zhoubi",
+          "work": "houhanshu",
+          "source": "a03-009",
+          "paragraph": 3,
+          "from": "庚辰，董卓殺城門校尉伍瓊、督軍校尉周珌。",
+          "through": "庚辰，董卓殺城門校尉伍瓊、督軍校尉周珌。",
+          "citation": "《後漢書·孝獻帝紀》",
+          "note": "初平元年（190年）二月庚辰，董卓殺城門校尉伍瓊、督軍校尉周珌。"
+        },
+        {
+          "id": "dz-hhs-xiandi-fen-luoyang",
+          "work": "houhanshu",
+          "source": "a03-009",
+          "paragraph": 3,
+          "from": "己酉，董卓焚洛陽宮廟及人家。",
+          "through": "己酉，董卓焚洛陽宮廟及人家。",
+          "citation": "《後漢書·孝獻帝紀》",
+          "note": "初平元年（190年）三月己酉，董卓焚洛陽宮廟及人家。"
+        },
+        {
+          "id": "dz-hhs-xiandi-sha-yuanwei-yuanji",
+          "work": "houhanshu",
+          "source": "a03-009",
+          "paragraph": 3,
+          "from": "戊午，董卓殺太傅袁隗、太僕袁基，夷其族。",
+          "through": "卓以山東兵起，依紹、術為主，故誅其親屬。",
+          "citation": "《後漢書·孝獻帝紀》",
+          "note": "初平元年（190年）三月戊午，董卓殺太傅袁隗、太僕袁基，夷其族。"
+        },
+        {
+          "id": "dz-hhs-xiandi-yuanshi-chunqiu",
+          "work": "houhanshu",
+          "source": "a03-009",
+          "paragraph": 3,
+          "from": "獻帝春秋曰：「尺口以上男女五十餘人，皆下獄死。」",
+          "through": "獻帝春秋曰：「尺口以上男女五十餘人，皆下獄死。」",
+          "citation": "《後漢書·孝獻帝紀》",
+          "note": "獻帝春秋曰：袁隗、袁基宗族尺口以上男女五十餘人，皆下獄死。層塊法回補：此注緊隨袁隗、袁基被殺正文，依正文隨注例摘錄。"
+        },
+        {
+          "id": "dz-hhs-xiandi-huai-wuzhuqian",
+          "work": "houhanshu",
+          "source": "a03-009",
+          "paragraph": 3,
+          "from": "董卓壞五銖錢，更鑄小錢。",
+          "through": "董卓壞五銖錢，更鑄小錢。",
+          "citation": "《後漢書·孝獻帝紀》",
+          "note": "初平元年（190年），董卓壞五銖錢，更鑄小錢。"
+        },
+        {
+          "id": "dz-hhs-xiandi-yangren-huzhen",
+          "work": "houhanshu",
+          "source": "a03-009",
+          "paragraph": 4,
+          "from": "袁術遣將孫堅與董卓將胡軫戰於陽人，陽人，聚名，屬河南郡，故城在今汝州梁縣西。",
+          "through": "軫軍大敗。",
+          "citation": "《後漢書·孝獻帝紀》",
+          "note": "初平二年（191年），袁術遣將孫堅與董卓將胡軫戰於陽人，軫軍大敗。層塊法回補：此條含史記陽人地名注釋句，取事件首尾完整。"
+        },
+        {
+          "id": "dz-hhs-xiandi-fa-ling",
+          "work": "houhanshu",
+          "source": "a03-009",
+          "paragraph": 4,
+          "from": "董卓遂發掘洛陽諸帝陵。",
+          "through": "董卓遂發掘洛陽諸帝陵。",
+          "citation": "《後漢書·孝獻帝紀》",
+          "note": "初平二年（191年），董卓發掘洛陽諸帝陵。"
+        },
+        {
+          "id": "dz-hhs-xiandi-ru-changan",
+          "work": "houhanshu",
+          "source": "a03-009",
+          "paragraph": 4,
+          "from": "夏四月，董卓入長安。",
+          "through": "夏四月，董卓入長安。",
+          "citation": "《後漢書·孝獻帝紀》",
+          "note": "初平二年（191年）夏四月，董卓入長安。"
+        },
+        {
+          "id": "dz-hhs-xiandi-sha-zhangwen",
+          "work": "houhanshu",
+          "source": "a03-009",
+          "paragraph": 4,
+          "from": "冬十月壬戌，董卓殺衞尉張溫。",
+          "through": "冬十月壬戌，董卓殺衞尉張溫。",
+          "citation": "《後漢書·孝獻帝紀》",
+          "note": "初平二年（191年）冬十月壬戌，董卓殺衞尉張溫。"
         }
       ],
       "exclusions": [
@@ -149421,6 +149551,171 @@
           "from": "自六月雨，至于是月。",
           "through": "自六月雨，至于是月。",
           "reason": "層塊法核銷：此句記自六月雨至于是月，雨水事，與董卓無關，排除。"
+        },
+        {
+          "id": "dz-excl-xiandi-shaodi-jidi",
+          "source": "a03-009",
+          "paragraph": 1,
+          "work": "houhanshu",
+          "citation": "《後漢書·孝獻帝紀》",
+          "quote": "中平六年四月，少帝即位，封帝為勃海王，徙封陳留王。",
+          "from": "中平六年四月，少帝即位，封帝為勃海王，徙封陳留王。",
+          "through": "九月甲戌，即皇帝位，年九歲。",
+          "reason": "層塊法核銷：此段首記中平六年四月少帝即位、封陳留王，九月甲戌獻帝即皇帝位，皆帝位更替事，與董卓無關，排除。"
+        },
+        {
+          "id": "dz-excl-xiandi-yongan-zhu-dasha",
+          "source": "a03-009",
+          "paragraph": 1,
+          "work": "houhanshu",
+          "citation": "《後漢書·孝獻帝紀》",
+          "quote": "洛陽宮殿名曰：「永安宮周迴六百九十八丈，故基在洛陽故城中。」",
+          "from": "洛陽宮殿名曰：「永安宮周迴六百九十八丈，故基在洛陽故城中。」",
+          "through": "改昭寧為永漢。",
+          "reason": "層塊法核銷：洛陽宮殿名注釋永安宮、大赦天下、改昭寧為永漢，皆宮名注及改元事，與董卓無關，排除。"
+        },
+        {
+          "id": "dz-excl-xiandi-shizhong-huangmen",
+          "source": "a03-009",
+          "paragraph": 1,
+          "work": "houhanshu",
+          "citation": "《後漢書·孝獻帝紀》",
+          "quote": "初令侍中、給事黃門侍郎員各六人。",
+          "from": "初令侍中、給事黃門侍郎員各六人。",
+          "through": "乙酉，以太尉劉虞為大司馬。",
+          "reason": "層塊法核銷：初令侍中給事黃門侍郎員各六人及續漢志漢官儀應劭輿服志諸注、獻帝起居注王允奏侍中黃門不得出入、賜公卿以下為郎補宦官所領諸署、靈帝熹平改平準為中準及內署令丞以閹人為之、乙酉以太尉劉虞為大司馬，皆侍中黃門官制及朝政事，與董卓無關，排除。"
+        },
+        {
+          "id": "dz-excl-xiandi-fuyue-yangbiao",
+          "source": "a03-009",
+          "paragraph": 1,
+          "work": "houhanshu",
+          "citation": "《後漢書·孝獻帝紀》",
+          "quote": "禮記曰：「諸侯賜鈇鉞然後專殺。」",
+          "from": "禮記曰：「諸侯賜鈇鉞然後專殺。」",
+          "through": "遣使弔祠故太傅陳蕃、大將軍竇武等。",
+          "reason": "層塊法核銷：禮記說文蒼頡篇注釋鈇鉞、丙戌太中大夫楊彪為司空、甲午豫州牧黃琬為司徒、遣使弔祠故太傅陳蕃大將軍竇武，皆鈇鉞字義注及拜罷弔祠事，與董卓無關，排除。"
+        },
+        {
+          "id": "dz-excl-xiandi-zanglingsi-baibo",
+          "source": "a03-009",
+          "paragraph": 2,
+          "work": "houhanshu",
+          "citation": "《後漢書·孝獻帝紀》",
+          "quote": "冬十月乙巳，葬靈思皇后。",
+          "from": "冬十月乙巳，葬靈思皇后。",
+          "through": "白波賊寇河東，薛瑩書曰：「黃巾郭泰等起於西河白波谷，時謂之白波賊。」",
+          "reason": "層塊法核銷：冬十月乙巳葬靈思皇后、白波賊寇河東及薛瑩書注釋白波賊，皆葬禮及白波賊事，與董卓無關，排除。"
+        },
+        {
+          "id": "dz-excl-xiandi-sangong-fufeng",
+          "source": "a03-009",
+          "paragraph": 2,
+          "work": "houhanshu",
+          "citation": "《後漢書·孝獻帝紀》",
+          "quote": "十二月戊戌，司徒黃琬為太尉，司空楊彪為司徒，光祿勳荀爽為司空。",
+          "from": "十二月戊戌，司徒黃琬為太尉，司空楊彪為司徒，光祿勳荀爽為司空。",
+          "through": "詔除光熹、昭寧、永漢三號，還復中平六年。",
+          "reason": "層塊法核銷：十二月戊戌三公拜罷、省扶風都尉置漢安都護及扶風都尉沿革注、詔除光熹昭寧永漢三號還復中平六年，皆官制及改元事，與董卓無關，排除。"
+        },
+        {
+          "id": "dz-excl-xiandi-dasha-xinhai",
+          "source": "a03-009",
+          "paragraph": 3,
+          "work": "houhanshu",
+          "citation": "《後漢書·孝獻帝紀》",
+          "quote": "辛亥，大赦天下。",
+          "from": "辛亥，大赦天下。",
+          "through": "辛亥，大赦天下。",
+          "reason": "層塊法核銷：辛亥大赦天下，赦令事，與董卓無關，排除。"
+        },
+        {
+          "id": "dz-excl-xiandi-baibo-huangwan",
+          "source": "a03-009",
+          "paragraph": 3,
+          "work": "houhanshu",
+          "citation": "《後漢書·孝獻帝紀》",
+          "quote": "白波賊寇東郡。",
+          "from": "白波賊寇東郡。",
+          "through": "二月乙亥，太尉黃琬、司徒楊彪免。",
+          "reason": "層塊法核銷：白波賊寇東郡、二月乙亥太尉黃琬司徒楊彪免，皆白波賊及拜罷事，與董卓無關，排除。"
+        },
+        {
+          "id": "dz-excl-xiandi-zhoubi-zhu",
+          "source": "a03-009",
+          "paragraph": 3,
+          "work": "houhanshu",
+          "citation": "《後漢書·孝獻帝紀》",
+          "quote": "珌音必。",
+          "from": "珌音必。",
+          "through": "太僕王允為司徒。",
+          "reason": "層塊法核銷：珌音必、東觀記注周珌家世、續漢書魏志並作毖音祕、以光祿勳趙謙為太尉及謝承書注、太僕王允為司徒，皆字音注及拜罷事，與董卓無關，排除。"
+        },
+        {
+          "id": "dz-excl-xiandi-baihong-weiyang",
+          "source": "a03-009",
+          "paragraph": 3,
+          "work": "houhanshu",
+          "citation": "《後漢書·孝獻帝紀》",
+          "quote": "壬辰，白虹貫日。",
+          "from": "壬辰，白虹貫日。",
+          "through": "張璠記曰：「將入宮日，大雨，晝晦，翟雉飛入長安宮。」",
+          "reason": "層塊法核銷：壬辰白虹貫日、三月乙巳車駕入長安幸未央宮、未央宮蕭何所造、張璠記注將入宮日大雨晝晦翟雉飛入，皆天象及車駕入宮事，與董卓無關，排除。"
+        },
+        {
+          "id": "dz-excl-xiandi-xunshuang-hanrong",
+          "source": "a03-009",
+          "paragraph": 3,
+          "work": "houhanshu",
+          "citation": "《後漢書·孝獻帝紀》",
+          "quote": "夏五月，司空荀爽薨。",
+          "from": "夏五月，司空荀爽薨。",
+          "through": "唯韓融獲免。",
+          "reason": "層塊法核銷：夏五月司空荀爽薨、六月辛丑光祿大夫种拂為司空、大鴻臚韓融等安集關東及風俗通注胡母氏、英雄記注王匡、唯韓融獲免，皆拜罷及使臣安集關東事，與董卓無關，排除。"
+        },
+        {
+          "id": "dz-excl-xiandi-wuzhu-tianxiang",
+          "source": "a03-009",
+          "paragraph": 3,
+          "work": "houhanshu",
+          "citation": "《後漢書·孝獻帝紀》",
+          "quote": "光武中興，除王莽貨泉，更用五銖錢。",
+          "from": "光武中興，除王莽貨泉，更用五銖錢。",
+          "through": "又殺南陽太守張咨。",
+          "reason": "層塊法核銷：光武中興除王莽貨泉更用五銖錢、冬十一月庚戌鎮星熒惑太白合於尾、是歲有司奏除四帝尊號三皇后尊號及制曰可、孫堅殺荊州刺史王叡及王氏譜注吳錄注、又殺南陽太守張咨，皆錢制沿革天象宗廟議及孫堅殺王叡張咨事，與董卓無關，排除。"
+        },
+        {
+          "id": "dz-excl-xiandi-dasha-eryue",
+          "source": "a03-009",
+          "paragraph": 4,
+          "work": "houhanshu",
+          "citation": "《後漢書·孝獻帝紀》",
+          "quote": "二年春正月辛丑，大赦天下。",
+          "from": "二年春正月辛丑，大赦天下。",
+          "through": "二年春正月辛丑，大赦天下。",
+          "reason": "層塊法核銷：二年春正月辛丑大赦天下，赦令事，與董卓無關，排除。"
+        },
+        {
+          "id": "dz-excl-xiandi-dizhen-chiyou",
+          "source": "a03-009",
+          "paragraph": 4,
+          "work": "houhanshu",
+          "citation": "《後漢書·孝獻帝紀》",
+          "quote": "六月丙戌，地震。",
+          "from": "六月丙戌，地震。",
+          "through": "角、亢，蒼龍之星。",
+          "reason": "層塊法核銷：六月丙戌地震、秋七月司空种拂免淳于嘉為司空太尉趙謙罷馬日磾為太尉、九月蚩尤旗見于角亢及天官書呂氏春秋注，皆地震拜罷及天象注事，與董卓無關，排除。"
+        },
+        {
+          "id": "dz-excl-xiandi-qingzhou-huangjin",
+          "source": "a03-009",
+          "paragraph": 4,
+          "work": "houhanshu",
+          "citation": "《後漢書·孝獻帝紀》",
+          "quote": "十一月，青州黃巾寇太山，太山太守應劭擊破之。",
+          "from": "十一月，青州黃巾寇太山，太山太守應劭擊破之。",
+          "through": "是歲，長沙有人死經月復活。",
+          "reason": "層塊法核銷：十一月青州黃巾寇太山應劭擊破之、黃巾轉寇勃海公孫瓉戰於東光復大破之、東光今滄州縣、是歲長沙有人死經月復活，皆黃巾及異事，與董卓無關，排除。"
         }
       ],
       "unresolved": [],
