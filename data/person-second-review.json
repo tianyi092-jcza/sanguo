@@ -147969,6 +147969,76 @@
           "through": "改第一葆為赤旄。」",
           "citation": "《後漢書·列傳第六十四上》",
           "note": "山陽公載記：董卓以袁紹棄節，改第一葆為赤旄。（裴注主體為董卓，整塊錄入）"
+        },
+        {
+          "id": "dz-hhs-yuanshao-xiandichunqiu-yuanzu",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 7,
+          "from": "獻帝春秋曰：「太傅袁隗，太僕袁基，術之母兄，卓使司隷宣璠盡口收之，母及姊妹嬰孩以上五十餘人下獄死。」",
+          "through": "獻帝春秋曰：「太傅袁隗，太僕袁基，術之母兄，卓使司隷宣璠盡口收之，母及姊妹嬰孩以上五十餘人下獄死。」",
+          "citation": "《後漢書·列傳第六十四上》",
+          "note": "獻帝春秋曰：太傅袁隗、太僕袁基，卓使司隷宣璠盡口收之，母及姊妹嬰孩以上五十餘人下獄死。（正文隨注：緊隨已摘誅袁隗宗族正文之後；與 dz-hhs-xiandi-yuanshi-chunqiu 同例）"
+        },
+        {
+          "id": "dz-hhs-yuanshao-zhuobiezhuan-maishi",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 7,
+          "from": "卓別傳曰：「悉埋青城門外東都門內，而加書焉。又恐有盜取者，復以屍送郿藏之。」",
+          "through": "卓別傳曰：「悉埋青城門外東都門內，而加書焉。又恐有盜取者，復以屍送郿藏之。」",
+          "citation": "《後漢書·列傳第六十四上》",
+          "note": "卓別傳曰：袁隗宗族悉埋青城門外東都門內，又恐盜取，復以屍送郿藏之。（注主體為董卓，整塊錄入；緊隨獻帝春秋注之後）"
+        },
+        {
+          "id": "dz-hhs-yuanshao-zhuo-qianshi",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 7,
+          "from": "卓乃遣大鴻臚韓融、少府陰循、執金吾胡母班、將作大匠吳循、越騎校尉王瓌譬解紹等諸軍。",
+          "through": "紹使王匡殺班、瓌、吳循等，",
+          "citation": "《後漢書·列傳第六十四上》",
+          "note": "董卓遣大鴻臚韓融、少府陰循、執金吾胡母班、將作大匠吳循、越騎校尉王瓌譬解紹等諸軍，紹使王匡殺班、瓌、吳循等。（董卓遣使譬解事；末句止於逗號，後接注群，句之收束不在本段，沿 dz-excl-liuyu-zhuo-qianban 注塊嵌句中例）"
+        },
+        {
+          "id": "dz-hhs-yuanshao-hainei-hanrong",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 7,
+          "from": "海內先賢傳曰：「韓融字元長，潁川人。」",
+          "through": "海內先賢傳曰：「韓融字元長，潁川人。」",
+          "citation": "《後漢書·列傳第六十四上》",
+          "note": "海內先賢傳曰：韓融字元長，潁川人。（正文隨注：緊隨已摘卓遣使譬解正文之後，注述受遣者韓融字里；字注隨注沿試點 p0110/p0111「先賢行狀曰：配字正南」例）"
+        },
+        {
+          "id": "dz-hhs-yuanshao-chuguo-yinxun",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 7,
+          "from": "楚國先賢傳曰：「陰循字元基，南陽新野人也。」",
+          "through": "楚國先賢傳曰：「陰循字元基，南陽新野人也。」",
+          "citation": "《後漢書·列傳第六十四上》",
+          "note": "楚國先賢傳曰：陰循字元基，南陽新野人也。（隨注擴口徑：緊隨已摘海內先賢傳注之後，注述受遣者陰循字里）"
+        },
+        {
+          "id": "dz-hhs-yuanshao-mingshilu-humuban",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 7,
+          "from": "漢末名士錄曰；「胡母班字季友，泰山人，名在八厨。」",
+          "through": "漢末名士錄曰；「胡母班字季友，泰山人，名在八厨。」",
+          "citation": "《後漢書·列傳第六十四上》",
+          "note": "漢末名士錄曰：胡母班字季友，泰山人，名在八厨。（隨注擴口徑：緊隨已摘楚國先賢傳注之後，注述受遣者胡母班字里）"
+        },
+        {
+          "id": "dz-hhs-yuanshao-xiecheng-banshu",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 7,
+          "from": "謝承書曰：「班，王匡之妹夫。",
+          "through": "班遂死於獄。」",
+          "citation": "《後漢書·列傳第六十四上》",
+          "note": "謝承書曰：班，王匡之妹夫，匡受紹旨收班繫獄，班與匡書自述與董卓無親戚、恚卓遷怒，匡得書抱班二子哭，班遂死於獄。（隨注擴口徑：緊隨已摘漢末名士錄注之後；書中自述與董卓之關係）"
         }
       ],
       "exclusions": [
@@ -147983,15 +148053,6 @@
           "from": "及董卓被誅，傕、汜作亂，儁時猶在中牟。",
           "through": "遂辭謙議而就傕徵，復為太僕，謙等遂罷。",
           "citation": "《後漢書·列傳第六十一》"
-        },
-        {
-          "id": "dz-excl-yuanshao-jushou",
-          "work": "houhanshu",
-          "source": "a03-074",
-          "paragraph": 10,
-          "term": "董卓",
-          "quote": "董卓懷懼，濟河而北",
-          "reason": "段落主體為沮授向袁紹獻匡濟天下之策；董卓僅在追述袁紹單騎出奔時提及一句，非董卓生平事蹟，排除。"
         },
         {
           "id": "dz-excl-liudai-ruluo",
@@ -148310,24 +148371,6 @@
           "from": "董卓",
           "through": "董卓",
           "citation": "《後漢書·列傳第六十二》"
-        },
-        {
-          "id": "dz-excl-qiaomao-xiwen-dongzhuo",
-          "work": "houhanshu",
-          "source": "a03-074",
-          "paragraph": 8,
-          "term": "董卓",
-          "quote": "說董卓罪惡",
-          "reason": "段落主述袁紹得眾、橋瑁詐作三公移書檄召義兵；董卓僅為檄文聲討對象，裴注所引亦為轉述劉岱書語，無卓本人事蹟，排除。"
-        },
-        {
-          "id": "dz-excl-yuanshao-jizhou-tuozhuo",
-          "work": "houhanshu",
-          "source": "a03-074",
-          "paragraph": 9,
-          "term": "董卓",
-          "quote": "外託討董卓",
-          "reason": "段落主述袁紹謀取冀州、韓馥讓位；公孫瓚南下僅外託討董卓為名、實謀襲馥，董卓無本人事蹟，排除。"
         },
         {
           "id": "dz-excl-yuanshao-xicao-zhuo",
@@ -150890,6 +150933,162 @@
           "reason": "袁紹奔冀州，袁紹事，排除。",
           "from": "而奔兾州。",
           "through": "而奔兾州。",
+          "citation": "《後漢書·列傳第六十四上》"
+        },
+        {
+          "id": "dz-excl-yuanshao-yuanshu-shayin",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 7,
+          "term": "董卓",
+          "quote": "袁術亦執殺陰循，惟韓融以名德免。",
+          "reason": "袁術執殺陰循、韓融以名德免，袁術、韓融事，未提董卓，排除。",
+          "from": "袁術亦執殺陰循，惟韓融以名德免。",
+          "through": "袁術亦執殺陰循，惟韓融以名德免。",
+          "citation": "《後漢書·列傳第六十四上》"
+        },
+        {
+          "id": "dz-excl-yuanshao-qiaomao-yiwen",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 8,
+          "term": "董卓",
+          "quote": "是時豪傑旣多附紹",
+          "reason": "段落主述袁紹得眾、橋瑁詐作三公移書檄召義兵；董卓僅為檄文聲討對象，排除。（沿二審 dz-excl-qiaomao-xiwen-dongzhuo 之例）",
+          "from": "是時豪傑旣多附紹",
+          "through": "「興兵為國，安問袁、董？」",
+          "citation": "《後漢書·列傳第六十四上》"
+        },
+        {
+          "id": "dz-excl-yingxiongji-liuzihui",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 8,
+          "term": "董卓",
+          "quote": "英雄記曰：「劉子惠，中山人。",
+          "reason": "英雄記劉子惠（劉惠）注，轉述劉岱書語「卓無道，天下所共攻」，所注正文未摘錄，排除。",
+          "from": "英雄記曰：「劉子惠，中山人。",
+          "through": "埽除宮門外。」",
+          "citation": "《後漢書·列傳第六十四上》"
+        },
+        {
+          "id": "dz-excl-yuanshao-fu-yiyi",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 8,
+          "term": "董卓",
+          "quote": "馥意猶深疑於紹，每貶節軍糧，欲使離散。",
+          "reason": "韓馥疑紹、貶節軍糧欲使離散，袁紹事，排除。",
+          "from": "馥意猶深疑於紹，每貶節軍糧，欲使離散。",
+          "through": "馥意猶深疑於紹，每貶節軍糧，欲使離散。",
+          "citation": "《後漢書·列傳第六十四上》"
+        },
+        {
+          "id": "dz-excl-yuanshao-qujizhou-qianban",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 9,
+          "term": "董卓",
+          "quote": "明年，馥將麴義反畔，馥與戰失利。",
+          "reason": "袁紹恨韓馥、結麴義、逢紀獻策，袁紹謀取冀州事，董卓未提，排除；末句「紹客逢紀謂紹曰：」止於冒號，說辭即後接英雄記曰注塊（沿 mh-excl-083 例）。",
+          "from": "明年，馥將麴義反畔，馥與戰失利。",
+          "through": "紹客逢紀謂紹曰：",
+          "citation": "《後漢書·列傳第六十四上》"
+        },
+        {
+          "id": "dz-excl-yingxiongji-fengji",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 9,
+          "term": "董卓",
+          "quote": "英雄記曰：「紀字元圖。",
+          "reason": "英雄記逢紀小傳及逢紀、荀諶說馥辭，袁紹謀取冀州、韓馥讓位事；公孫瓚南下僅外託討董卓為名、實謀襲馥，董卓無本人事蹟，排除。（沿二審 dz-excl-yuanshao-jizhou-tuozhuo 之例）",
+          "from": "英雄記曰：「紀字元圖。",
+          "through": "馥素性恇怯，因然其計。",
+          "citation": "《後漢書·列傳第六十四上》"
+        },
+        {
+          "id": "dz-excl-yuanshao-gengwu-qianban",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 9,
+          "term": "董卓",
+          "quote": "馥長史耿武、別駕閔純、騎都尉沮授聞而諫曰：",
+          "reason": "馥長史耿武等聞而諫曰，末句止於冒號，諫辭即後接獻帝傳、英雄記注塊（沿 mh-excl-083 例），排除。",
+          "from": "馥長史耿武、別駕閔純、騎都尉沮授聞而諫曰：",
+          "through": "馥長史耿武、別駕閔純、騎都尉沮授聞而諫曰：",
+          "citation": "《後漢書·列傳第六十四上》"
+        },
+        {
+          "id": "dz-excl-xiandizhuan-jushou",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 9,
+          "term": "董卓",
+          "quote": "獻帝傳曰：「沮授，廣平人。少有大志，多謀略。」",
+          "reason": "獻帝傳沮授小傳，所注正文未摘錄，排除。",
+          "from": "獻帝傳曰：「沮授，廣平人。少有大志，多謀略。」",
+          "through": "獻帝傳曰：「沮授，廣平人。少有大志，多謀略。」",
+          "citation": "《後漢書·列傳第六十四上》"
+        },
+        {
+          "id": "dz-excl-yingxiongji-gengwu-minchun",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 9,
+          "term": "董卓",
+          "quote": "英雄記曰：「耿武字文威。",
+          "reason": "英雄記耿武、閔純小傳，所注正文未摘錄，排除。",
+          "from": "英雄記曰：「耿武字文威。",
+          "through": "紹後令田豐殺此二人。」",
+          "citation": "《後漢書·列傳第六十四上》"
+        },
+        {
+          "id": "dz-excl-yuanshao-jian-jizhou",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 9,
+          "term": "董卓",
+          "quote": "「兾州雖鄙，帶甲百萬，穀支十年。",
+          "reason": "耿武等諫馥勿讓冀州、趙浮程渙請拒紹，袁紹謀取冀州事，排除。",
+          "from": "「兾州雖鄙，帶甲百萬，穀支十年。",
+          "through": "馥又不聽。",
+          "citation": "《後漢書·列傳第六十四上》"
+        },
+        {
+          "id": "dz-excl-yingxiongji-zhaofu-chenghuan",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 9,
+          "term": "董卓",
+          "quote": "英雄記曰：「紹在朝歌清水口，",
+          "reason": "英雄記趙浮、程渙說馥注，袁紹謀取冀州事，排除。",
+          "from": "英雄記曰：「紹在朝歌清水口，",
+          "through": "明將軍但閉戶高枕，何憂何懼？』」",
+          "citation": "《後漢書·列傳第六十四上》"
+        },
+        {
+          "id": "dz-excl-yuanshao-rang-jizhou",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 9,
+          "term": "董卓",
+          "quote": "乃避位，出居中常侍趙忠故舍，遣子送印綬以讓紹。",
+          "reason": "韓馥避位、出居趙忠故舍、遣子送印綬讓紹，袁紹謀取冀州事，排除。",
+          "from": "乃避位，出居中常侍趙忠故舍，遣子送印綬以讓紹。",
+          "through": "乃避位，出居中常侍趙忠故舍，遣子送印綬以讓紹。",
+          "citation": "《後漢書·列傳第六十四上》"
+        },
+        {
+          "id": "dz-excl-yuanshao-jushou-xiance",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 10,
+          "term": "董卓",
+          "quote": "紹遂領兾州牧，承制以馥為奮威將軍，而無所將御。",
+          "reason": "段落主體為沮授向袁紹獻匡濟天下之策；董卓僅在追述袁紹單騎出奔時提及一句，非董卓生平事蹟，排除。（沿二審 dz-excl-yuanshao-jushou 之例）",
+          "from": "紹遂領兾州牧，承制以馥為奮威將軍，而無所將御。",
+          "through": "即表授為奮武將軍，使監護諸將。",
           "citation": "《後漢書·列傳第六十四上》"
         }
       ],
