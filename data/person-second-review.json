@@ -147949,6 +147949,26 @@
           "through": "進謂曰：「天下匈匈，正患諸君耳。今董卓垂至，諸君何不早各就國？」",
           "citation": "《後漢書·列傳第五十九》",
           "note": "何進謂諸常侍：天下匈匈，正患諸君，今董卓垂至，何不早各就國；以董卓將至迫宦官還國，是董卓入京在即之旁證，與紹促董卓馳驛上相銜接。"
+        },
+        {
+          "id": "dz-hhs-yuanshao-yingxiongji-zhuo",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 4,
+          "from": "英雄記曰：「紹揖卓去，坐中驚愕。",
+          "through": "卓新至，見紹大家，故不敢害。」",
+          "citation": "《後漢書·列傳第六十四上》",
+          "note": "英雄記：袁紹橫刀長揖徑出，坐中驚愕；董卓新至，見紹大家，故不敢害。（正文隨注：緊隨已摘廢立正文之後）"
+        },
+        {
+          "id": "dz-hhs-yuanshao-shanyangong-zhuo",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 4,
+          "from": "山陽公載記曰：「卓以袁紹棄節",
+          "through": "改第一葆為赤旄。」",
+          "citation": "《後漢書·列傳第六十四上》",
+          "note": "山陽公載記：董卓以袁紹棄節，改第一葆為赤旄。（裴注主體為董卓，整塊錄入）"
         }
       ],
       "exclusions": [
@@ -147963,15 +147983,6 @@
           "from": "及董卓被誅，傕、汜作亂，儁時猶在中牟。",
           "through": "遂辭謙議而就傕徵，復為太僕，謙等遂罷。",
           "citation": "《後漢書·列傳第六十一》"
-        },
-        {
-          "id": "dz-excl-liuyu-liyu",
-          "work": "houhanshu",
-          "source": "a03-073",
-          "paragraph": 4,
-          "term": "董卓",
-          "quote": "逼於董卓，遠隔關塞，不知存否",
-          "reason": "段落主體為韓馥、袁紹及山東諸將議立劉虞為主、劉虞固拒並收斬使人；董卓僅在議立背景中被提及一句，非董卓生平事蹟，排除。"
         },
         {
           "id": "dz-excl-yuanshao-jushou",
@@ -148299,15 +148310,6 @@
           "from": "董卓",
           "through": "董卓",
           "citation": "《後漢書·列傳第六十二》"
-        },
-        {
-          "id": "dz-excl-taoqian-dongzhuo-shijian",
-          "work": "houhanshu",
-          "source": "a03-073",
-          "paragraph": 25,
-          "term": "董卓",
-          "quote": "時董卓雖誅",
-          "reason": "段落主述陶謙在徐州的刑政、用人與兼并事蹟；董卓僅以「雖誅」一語作時間背景，無卓本人事蹟，排除。"
         },
         {
           "id": "dz-excl-qiaomao-xiwen-dongzhuo",
@@ -150709,6 +150711,186 @@
           "from": "舊幽部應接荒外",
           "through": "莫不改操而歸心焉。",
           "citation": "《後漢書·列傳第六十三》"
+        },
+        {
+          "id": "dz-excl-liuyu-zhuo-qianban",
+          "work": "houhanshu",
+          "source": "a03-073",
+          "paragraph": 4,
+          "term": "董卓",
+          "quote": "初，詔令公孫瓚討烏桓，受虞節度。",
+          "reason": "公孫瓚與劉虞不相平、韓馥袁紹等議立虞為主、虞固拒斬使人、選掾田疇事，董卓僅於議立背景提及一句（沿二審 dz-excl-liuyu-liyu 之例排除）；末句「從事鮮于銀」後接魏志曰注塊，句之收束在後半「蒙險閒行，奉使長安。」。",
+          "from": "初，詔令公孫瓚討烏桓，受虞節度。",
+          "through": "於是選掾右北平田疇、從事鮮于銀",
+          "citation": "《後漢書·列傳第六十三》"
+        },
+        {
+          "id": "dz-excl-weizhi-tianchou",
+          "work": "houhanshu",
+          "source": "a03-073",
+          "paragraph": 4,
+          "term": "董卓",
+          "quote": "魏志曰：「疇字子春，右北平無終人。",
+          "reason": "魏志田疇小傳，所注正文（選掾田疇奉使）未摘錄，排除。",
+          "from": "魏志曰：「疇字子春，右北平無終人。",
+          "through": "疇曰：『豈可賣盧龍塞以易賞祿哉？』」",
+          "citation": "《後漢書·列傳第六十三》"
+        },
+        {
+          "id": "dz-excl-liuyu-zhuo-houban",
+          "work": "houhanshu",
+          "source": "a03-073",
+          "paragraph": 4,
+          "term": "董卓",
+          "quote": "蒙險閒行，奉使長安。",
+          "reason": "田疇、鮮于銀奉使長安，劉虞子和潛出告虞、袁術質和、虞遣兵奉迎天子事，未提董卓，排除。",
+          "from": "蒙險閒行，奉使長安。",
+          "through": "而術竟不遣之。",
+          "citation": "《後漢書·列傳第六十三》"
+        },
+        {
+          "id": "dz-excl-gongsunzan-shangshu-qianban",
+          "work": "houhanshu",
+          "source": "a03-073",
+          "paragraph": 13,
+          "term": "董卓",
+          "quote": "瓚旣諫劉虞遣兵就袁術",
+          "reason": "公孫瓚因從弟越死怒紹、屯槃河、上疏首段及罪一前半，董卓僅於罪一「董卓造為亂始」提及，袁紹罪狀非董卓事蹟，排除；末句「至令丁原焚燒孟津，」句之收束在中段「董卓造為亂始。」。",
+          "from": "瓚旣諫劉虞遣兵就袁術",
+          "through": "至令丁原焚燒孟津，",
+          "citation": "《後漢書·列傳第六十三》"
+        },
+        {
+          "id": "dz-excl-xuhanshu-dingyuan",
+          "work": "houhanshu",
+          "source": "a03-073",
+          "paragraph": 13,
+          "term": "董卓",
+          "quote": "續漢書曰：「何進欲誅中常侍趙忠等",
+          "reason": "續漢書何進誅宦、丁原燒孟津注，所注正文未摘錄，排除。",
+          "from": "續漢書曰：「何進欲誅中常侍趙忠等",
+          "through": "燒平陰、河津莫府人舍，以怖動太后。」",
+          "citation": "《後漢書·列傳第六十三》"
+        },
+        {
+          "id": "dz-excl-gongsunzan-shangshu-zhongban",
+          "work": "houhanshu",
+          "source": "a03-073",
+          "paragraph": 13,
+          "term": "董卓",
+          "quote": "董卓造為亂始。",
+          "reason": "袁紹罪一後半至罪三前半（紹弃節竄逃、默選戎馬致太傅一門同斃），董卓僅提及，排除。",
+          "from": "董卓造為亂始。",
+          "through": "斃，踣也。",
+          "citation": "《後漢書·列傳第六十三》"
+        },
+        {
+          "id": "dz-excl-gongsunzan-shangshu-houban",
+          "work": "houhanshu",
+          "source": "a03-073",
+          "paragraph": 13,
+          "term": "董卓",
+          "quote": "不仁不孝，紹罪三也。",
+          "reason": "袁紹罪三後半至罪十（孫堅驅卓、斷絕堅糧使卓久不服誅）及瓚舉兵攻紹，董卓僅提及，排除。",
+          "from": "不仁不孝，紹罪三也。",
+          "through": "於是兾州諸城悉畔從瓚。",
+          "citation": "《後漢書·列傳第六十三》"
+        },
+        {
+          "id": "dz-excl-taoqian-xuzhou-qianban",
+          "work": "houhanshu",
+          "source": "a03-073",
+          "paragraph": 25,
+          "term": "董卓",
+          "quote": "時董卓雖誅，而李傕、郭汜作亂關中。",
+          "reason": "陶謙遣使奉貢西京、遷徐州牧、趙昱以忠直見踈事，董卓僅以「雖誅」點時，排除。",
+          "from": "時董卓雖誅，而李傕、郭汜作亂關中。",
+          "through": "出為廣陵太守。",
+          "citation": "《後漢書·列傳第六十三》"
+        },
+        {
+          "id": "dz-excl-xiecheng-taoqian-zhaoyu",
+          "work": "houhanshu",
+          "source": "a03-073",
+          "paragraph": 25,
+          "term": "董卓",
+          "quote": "謝承書曰：「謙奏昱茂才，遷為太守。」",
+          "reason": "謝承書趙昱茂才注，所注正文未摘錄，排除。",
+          "from": "謝承書曰：「謙奏昱茂才，遷為太守。」",
+          "through": "謝承書曰：「謙奏昱茂才，遷為太守。」",
+          "citation": "《後漢書·列傳第六十三》"
+        },
+        {
+          "id": "dz-excl-taoqian-xuzhou-houban",
+          "work": "houhanshu",
+          "source": "a03-073",
+          "paragraph": 25,
+          "term": "董卓",
+          "quote": "曹宏等讒慝小人，謙甚親任之",
+          "reason": "陶謙信用讒慝、闕宣自稱天子事，未提董卓，排除。",
+          "from": "曹宏等讒慝小人，謙甚親任之",
+          "through": "後遂殺之而并其衆。",
+          "citation": "《後漢書·列傳第六十三》"
+        },
+        {
+          "id": "dz-excl-yuanshao-zhengzhuo-qianban",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 4,
+          "term": "董卓",
+          "quote": "靈帝崩，紹勸何進徵董卓等衆軍",
+          "reason": "袁紹勸何進徵董卓等眾軍脅太后誅宦、鮑信說紹事，徵卓事已見何進傳摘錄（a03-069:24 召卓屯關中、:25 促卓馳驛上），本段不重錄，排除；末句「說紹曰：」止於冒號，說辭即後接魏書曰注塊。",
+          "from": "靈帝崩，紹勸何進徵董卓等衆軍",
+          "through": "騎都尉太山鮑信說紹曰：",
+          "citation": "《後漢書·列傳第六十四上》"
+        },
+        {
+          "id": "dz-excl-weishu-baoxin",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 4,
+          "term": "董卓",
+          "quote": "魏書曰：「信，太山陽平人也。",
+          "reason": "魏書鮑信小傳，所注正文未摘錄，排除。",
+          "from": "魏書曰：「信，太山陽平人也。",
+          "through": "說紹不從，乃引軍還鄉里。」",
+          "citation": "《後漢書·列傳第六十四上》"
+        },
+        {
+          "id": "dz-excl-baoxin-shuo-shao",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 4,
+          "term": "董卓",
+          "quote": "「董卓擁制強兵，將有異志",
+          "reason": "鮑信勸紹乘卓新至疲勞圖之、紹畏卓不敢發，袁紹事，排除。",
+          "from": "「董卓擁制強兵，將有異志",
+          "through": "紹畏卓，不敢發。",
+          "citation": "《後漢書·列傳第六十四上》"
+        },
+        {
+          "id": "dz-excl-yuanshao-xuanjie",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 4,
+          "term": "董卓",
+          "quote": "懸節於上東門，洛陽城東面北頭門也。",
+          "reason": "袁紹懸節上東門事，袁紹出奔細節，排除。",
+          "from": "懸節於上東門，洛陽城東面北頭門也。",
+          "through": "懸節於上東門，洛陽城東面北頭門也。",
+          "citation": "《後漢書·列傳第六十四上》"
+        },
+        {
+          "id": "dz-excl-yuanshao-ben-jizhou",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 4,
+          "term": "董卓",
+          "quote": "而奔兾州。",
+          "reason": "袁紹奔冀州，袁紹事，排除。",
+          "from": "而奔兾州。",
+          "through": "而奔兾州。",
+          "citation": "《後漢書·列傳第六十四上》"
         }
       ],
       "unresolved": [],
