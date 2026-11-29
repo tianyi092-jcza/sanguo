@@ -69,14 +69,15 @@ async function proxyGoogle(request, env, ctx) {
     try { cached = await cache.match(cacheKey); } catch (e) { console.error('[gtiles] cache.match error:', e && e.message); }
     if (cached) return cached;
 
-    // L2：R2 持久緩存。新鮮期 30 天（Google 條款的緩存上限），過期視為未命中、回源刷新，
-    // 不長期存儲 Google 內容。R2 命中時瀏覽器與 Google 之間零遠端請求。
+    // L2：R2 持久緩存。命中即直出，不以瓦片年齡為回源門檻（用戶 2026-11-29 定：
+    // R2 優先直出；30 天過期回源曾使整批瓦片同時回源、撞上 Google 429）。
+    // 僅 R2 無此瓦片時才回源 Google。R2 命中時瀏覽器與 Google 之間零遠端請求。
     const bucket = env.GTILES_BUCKET;
     const r2Key = `${mt}/${z}/${x}/${y}`;
     if (bucket) {
       try {
         const obj = await bucket.get(r2Key);
-        if (obj && (Date.now() - obj.uploaded.getTime()) < 2592000000) {
+        if (obj) {
           const headers = new Headers();
           obj.writeHttpMetadata(headers);
           headers.set('cache-control', 'public, max-age=86400');
