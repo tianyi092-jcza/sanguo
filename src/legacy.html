@@ -311,6 +311,7 @@ function mercY(lat){return 0.5-Math.log(Math.tan(PI/4+lat*PI/180/2))/(2*PI);}
 function drawFeatures(ov,P){
   const period=$("#periodSel").value;
   DATA.cmd.forEach((c,idx)=>{
+    if(period!=="none"&&!c[period])return;
     const col=cmdColor(period==="none"?"":c[period],period);
     const [px,py]=P(c.lon,c.lat);
     if(px<-40||py<-40||px>ov.clientWidth+40||py>ov.clientHeight+40)return;
