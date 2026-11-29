@@ -357,8 +357,10 @@ function drawFeatures(ov,P){
       const t=el("text",{x:px+9,y:py+2,fill:"#ffb380","font-size":12,"paint-order":"stroke",stroke:"#00000088","stroke-width":3});
       t.textContent=c.n;ov.appendChild(t);}
   });
+  const cmdByName={};DATA.cmd.forEach(x=>cmdByName[x.n]=x);
   if($("#showCounty").checked)DATA.cty.forEach(c=>{
     if(!c.lon||!c.lat)return;
+    if(period!=="none"){const pc=cmdByName[c.c];if(pc&&(pc.c2||pc.c219||pc.c263)&&!pc[period])return;}
     const [px,py]=P(c.lon,c.lat);
     if(px<-30||py<-30||px>ov.clientWidth+30||py>ov.clientHeight+30)return;
     const d=el("circle",{cx:px,cy:py,r:2.6,fill:"#8fd0aa",stroke:"#0e1218cc","stroke-width":.8});
