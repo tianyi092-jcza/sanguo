@@ -172489,8 +172489,8 @@
           "work": "houhanshu",
           "source": "a03-073",
           "paragraph": 8,
-          "from": "公孫瓚字伯珪",
-          "through": "遼西令支人也。",
+          "from": "公孫瓚字伯珪，遼西令支人也。",
+          "through": "公孫瓚字伯珪，遼西令支人也。",
           "citation": "《後漢書》卷七十三·公孫瓚傳"
         },
         {
@@ -172498,8 +172498,8 @@
           "work": "houhanshu",
           "source": "a03-073",
           "paragraph": 6,
-          "from": "瓚乃誣虞前與袁紹等欲稱尊號",
-          "through": "脅訓斬虞於薊市。",
+          "from": "瓚乃誣虞前與袁紹等欲稱尊號，脅訓斬虞於薊市。",
+          "through": "瓚乃誣虞前與袁紹等欲稱尊號，脅訓斬虞於薊市。",
           "citation": "《後漢書》卷七十三·劉虞傳"
         },
         {
@@ -172840,7 +172840,7 @@
           "work": "houhanshu",
           "source": "a03-073",
           "paragraph": 15,
-          "from": "是歲，瓚破禽劉虞，盡有幽州之地",
+          "from": "是歲，瓚破禽劉虞，盡有幽州之地，猛志益盛。",
           "through": "瓚自以為易地當之，遂徙鎮焉。",
           "citation": "《後漢書》卷七十三·公孫瓚傳"
         },
@@ -172879,6 +172879,42 @@
           "from": "和尋得逃術還北，復為袁紹所留。",
           "through": "虞乃止。",
           "citation": "《後漢書》卷七十三·劉虞傳"
+        },
+        {
+          "id": "zan-hhs-liuyu-gongzan-zhiyu",
+          "work": "houhanshu",
+          "source": "a03-073",
+          "paragraph": 6,
+          "from": "頃之攸卒，而積忿不已。",
+          "through": "會天子遣使者段訓增虞封邑，督六州事；拜瓚前將軍，封易侯，假節督幽、并、青、兾。",
+          "citation": "《後漢書》卷七十三·劉虞傳"
+        },
+        {
+          "id": "zan-hhs-liuyu-zhan-houshi",
+          "work": "houhanshu",
+          "source": "a03-073",
+          "paragraph": 6,
+          "from": "先坐而呪曰：「若虞應為天子者，天當風雨以相救。」",
+          "through": "虞以恩厚得衆，懷被北州，百姓流舊，莫不痛惜焉。",
+          "citation": "《後漢書》卷七十三·劉虞傳"
+        },
+        {
+          "id": "zan-hhs-bio-zaonian",
+          "work": "houhanshu",
+          "source": "a03-073",
+          "paragraph": 8,
+          "from": "令音力定反。",
+          "through": "旣行，於道得赦。",
+          "citation": "《後漢書》卷七十三·公孫瓚傳"
+        },
+        {
+          "id": "zan-hhs-yijing-gucheng-yingliei",
+          "work": "houhanshu",
+          "source": "a03-073",
+          "paragraph": 15,
+          "from": "前書易縣屬涿郡，續漢志曰屬河閒。",
+          "through": "乃盛修營壘，樓觀數十，臨易河，通遼海。",
+          "citation": "《後漢書》卷七十三·公孫瓚傳"
         }
       ],
       "exclusions": [
