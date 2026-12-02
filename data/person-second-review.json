@@ -195197,9 +195197,9 @@
           "source": "a03-074",
           "paragraph": 4,
           "from": "靈帝崩",
-          "through": "騎都尉太山鮑信說紹曰",
+          "through": "襲之可禽也。」",
           "citation": "《後漢書·卷七十四·袁紹劉表列傳》",
-          "note": "記靈帝崩後紹勸何進徵董卓等軍脅太后誅宦、轉司隷校尉，及卓兵至鮑信說紹之起；鮑信說辭與卓廢立對答在同段後文，裴注層另記，不併入此條。"
+          "note": "層塊法回補 batch15：through 擴至鮑信說紹之言末，含隨注魏書曰鮑信本末（說紹不從）及說紹之言，span [0,133)。"
         },
         {
           "id": "yuanshao-hhs-yuanshao-jieyi-fengji",
@@ -195207,9 +195207,9 @@
           "source": "a03-074",
           "paragraph": 9,
           "from": "明年，馥將麴義反畔",
-          "through": "紹客逢紀謂紹曰",
+          "through": "必可因據其位。」",
           "citation": "《後漢書·卷七十四·袁紹劉表列傳》",
-          "note": "記麴義反馥、馥戰失利後紹與義相結，紹客逢紀進言之起；逢紀獻策與說馥讓州過程在同段後文，裴注層另記，不併入此條。"
+          "note": "層塊法回補 batch15：through 擴至逢紀說紹之言末，含隨注英雄記曰紀字元圖及逢音龐，span [0,149)。"
         },
         {
           "id": "yuanshao-hhs-yuanshao-xi-jiewei",
@@ -195217,9 +195217,9 @@
           "source": "a03-074",
           "paragraph": 33,
           "from": "當今漢道陵遟",
-          "through": "可不勗哉",
+          "through": "可不勗哉！",
           "citation": "《後漢書·卷七十四·袁紹劉表列傳》",
-          "note": "記袁紹幕府檄曹操文之結尾，斥操圍守宮闕、拘質天子，號召忠臣烈士乘此立功；此檄為陳琳之詞及紹敗後琳歸太祖事見同段注引陳琳集與魏志，注層另記，不併入此條。"
+          "note": "層塊法回補 batch15：through 補感嘆號，span [0,68)。"
         },
         {
           "id": "yuanshao-hhs-yuanshao-bing-si",
@@ -195227,9 +195227,9 @@
           "source": "a03-074",
           "paragraph": 41,
           "from": "自軍敗後發病",
-          "through": "七年夏，薨",
+          "through": "七年夏，薨。",
           "citation": "《後漢書·卷七十四·袁紹劉表列傳》",
-          "note": "記袁紹官渡軍敗後發病，建安七年夏薨；同段注引魏志歐血死與獻帝春秋河北士女傷怨之語為注層異說，另記，不併入此條。"
+          "note": "層塊法回補 batch15：through 補句號，span [13,26)。"
         },
         {
           "id": "yuanshao-hhs-yuanshao-lisi-zheng",
@@ -195237,9 +195237,9 @@
           "source": "a03-074",
           "paragraph": 41,
           "from": "未及定嗣",
-          "through": "奉尚為嗣",
+          "through": "奉尚為嗣。",
           "citation": "《後漢書·卷七十四·袁紹劉表列傳》",
-          "note": "記袁紹薨後未及定嗣，逢紀、審配與辛評、郭圖分屬譚、尚兩黨，審配等恐譚立為害，矯紹遺命奉袁尚為嗣；袁尚妻劉氏殺寵妾事見同段典論注，注層另記，不併入此條。"
+          "note": "層塊法回補 batch15：through 補句號，span [148,215)。"
         },
         {
           "id": "yuanshao-hhs-liubiao-guandu-qiuzhu",
@@ -196510,6 +196510,126 @@
           "through": "樂資山陽公載記曰：「小黃門蹇碩為上軍校尉，虎賁中郎將袁紹為中軍校尉，屯騎校尉鮑鴻為下軍校尉，議郎曹操為典軍校尉，趙融為助軍左校尉，馮芳為助軍右校尉，諫議大夫夏牟為左校尉，淳于瓊為右校尉：凡八人，謂之西園軍，皆統於碩。」此云「佐軍」，與彼文不同。",
           "citation": "《後漢書·卷七十四·袁紹劉表列傳》",
           "note": "樂資山陽公載記曰：小黃門蹇碩為上軍校尉，虎賁中郎將袁紹為中軍校尉，屯騎校尉鮑鴻為下軍校尉，議郎曹操為典軍校尉，趙融為助軍左校尉，馮芳為助軍右校尉，諫議大夫夏牟為左校尉，淳于瓊為右校尉，凡八人謂之西園軍，皆統於碩；此云「佐軍」，與彼文不同。層塊法回補：此注緊隨初置西園八校尉正文句，依正文隨注例摘錄；注稱紹為中軍校尉，與正文佐軍異文，注末自明其異。"
+        },
+        {
+          "id": "yuanshao-hhs-yuanshao-zhuo-feili-zheng",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 4,
+          "from": "紹畏卓，不敢發。",
+          "through": "橫刀長揖徑出。",
+          "citation": "《後漢書·卷七十四·袁紹劉表列傳》",
+          "note": "層塊法回補 batch15：卓議廢立、紹拒廢嫡立庶、卓叱紹、紹詭對、紹勃然橫刀長揖徑出，紹卓廢立之爭全程。"
+        },
+        {
+          "id": "yuanshao-hhs-yuanshao-yingxiongji-yizhuo-qu",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 4,
+          "from": "英雄記曰：「紹揖卓去，坐中驚愕。卓新至，見紹大家，故不敢害。」",
+          "through": "英雄記曰：「紹揖卓去，坐中驚愕。卓新至，見紹大家，故不敢害。」",
+          "citation": "《後漢書·卷七十四·袁紹劉表列傳》",
+          "note": "層塊法回補 batch15：隨注，紹揖卓去、卓以紹大家不敢害。"
+        },
+        {
+          "id": "yuanshao-hhs-yuanshao-xuanjie-ben-jizhou",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 4,
+          "from": "懸節於上東門，洛陽城東面北頭門也。",
+          "through": "而奔兾州。",
+          "citation": "《後漢書·卷七十四·袁紹劉表列傳》",
+          "note": "層塊法回補 batch15：紹懸節於上東門，隨注山陽公載記曰卓以袁紹棄節改葆為赤旄，遂奔兾州。"
+        },
+        {
+          "id": "yuanshao-hhs-yuanshao-ranji-zan-zhi",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 9,
+          "from": "紹然之，益親紀，即以書與瓚。",
+          "through": "瓚遂引兵而至，外託討董卓，而陰謀襲馥。",
+          "citation": "《後漢書·卷七十四·袁紹劉表列傳》",
+          "note": "層塊法回補 batch15：紹然逢紀計、益親紀、以書與瓚，瓚引兵而至陰謀襲馥。"
+        },
+        {
+          "id": "yuanshao-hhs-yuanshao-xunchen-shuo-fu",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 9,
+          "from": "紹乃使外甥陳留高幹及潁川荀諶等說馥曰：魏志云諶，荀彧之弟。",
+          "through": "馥素性恇怯，因然其計。",
+          "citation": "《後漢書·卷七十四·袁紹劉表列傳》",
+          "note": "層塊法回補 batch15：紹使高幹、荀諶說馥，諶以三不如、燕代之鋒、兾州重資勸馥舉兾州讓袁氏，馥素性恇怯因然其計。"
+        },
+        {
+          "id": "yuanshao-hhs-yuanshao-gengwu-minchun-jushou-jian",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 9,
+          "from": "馥長史耿武、別駕閔純、騎都尉沮授聞而諫曰：獻帝傳曰：「沮授，廣平人。少有大志，多謀略。」",
+          "through": "馥曰；「吾袁氏故吏，且才不如本初。度德而讓，古人所貴，諸君獨何病焉？」",
+          "citation": "《後漢書·卷七十四·袁紹劉表列傳》",
+          "note": "層塊法回補 batch15：耿武、閔純、沮授諫馥勿以兾州讓紹，隨注獻帝傳曰沮授本末、英雄記曰耿武閔純本末及田豐殺二人，馥以度德而讓拒諫。"
+        },
+        {
+          "id": "yuanshao-hhs-yuanshao-zhaofu-chenghuan-jianzhi-fu-rang",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 9,
+          "from": "先是，馥從事趙浮、程渙將強弩萬人屯孟津，聞之，率兵馳還，請以拒紹，馥又不聽。",
+          "through": "乃避位，出居中常侍趙忠故舍，遣子送印綬以讓紹。",
+          "citation": "《後漢書·卷七十四·袁紹劉表列傳》",
+          "note": "層塊法回補 batch15：趙浮、程渙率兵馳還請拒紹，馥不聽；隨注英雄記曰紹在朝歌清水口、浮等謂馥袁本初軍無斗糧，馥避位遣子送印綬讓紹。"
+        },
+        {
+          "id": "yuanshao-hhs-yuanshao-chenlin-ji-weizhi",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 33,
+          "from": "據陳琳集，此檄陳琳之詞也。",
+          "through": "太祖愛其才而不咎也。」",
+          "citation": "《後漢書·卷七十四·袁紹劉表列傳》",
+          "note": "層塊法回補 batch15：據陳琳集此檄陳琳之詞，隨注魏志曰琳字孔璋、避難兾州袁紹使典文章、太祖問琳為本初移書上及父祖、愛其才而不咎。"
+        },
+        {
+          "id": "yuanshao-hhs-yuanshao-jizhou-chengyi-pan",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 41,
+          "from": "兾州城邑多畔，紹復擊定之。",
+          "through": "兾州城邑多畔，紹復擊定之。",
+          "citation": "《後漢書·卷七十四·袁紹劉表列傳》",
+          "note": "層塊法回補 batch15：兾州城邑多畔，紹復擊定之。"
+        },
+        {
+          "id": "yuanshao-hhs-yuanshao-weizhi-fabing-ouxue",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 41,
+          "from": "魏志曰：「紹自軍破後，發病歐血死。」",
+          "through": "魏志曰：「紹自軍破後，發病歐血死。」",
+          "citation": "《後漢書·卷七十四·袁紹劉表列傳》",
+          "note": "層塊法回補 batch15：隨注，魏志曰紹自軍破後發病歐血死。"
+        },
+        {
+          "id": "yuanshao-hhs-yuanshao-xiandi-chunqiu-zhengkuan",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 41,
+          "from": "獻帝春秋曰：「紹為人政寬，百姓德之。河北士女莫不傷怨，市巷揮淚，如或喪親。」",
+          "through": "獻帝春秋曰：「紹為人政寬，百姓德之。河北士女莫不傷怨，市巷揮淚，如或喪親。」",
+          "citation": "《後漢書·卷七十四·袁紹劉表列傳》",
+          "note": "層塊法回補 batch15：隨注，獻帝春秋曰紹為人政寬、百姓德之、河北士女傷怨如喪親。"
+        },
+        {
+          "id": "yuanshao-hhs-yuanshao-dianlun-liushi-kudu",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 41,
+          "from": "典論曰：「袁紹妻劉氏性酷妒，紹死，僵尸未殯，寵妾五人盡殺之，為死者有知，當復見紹於地下，乃髡頭墨面，以毀其形。尚又為盡殺死者之家。」",
+          "through": "典論曰：「袁紹妻劉氏性酷妒，紹死，僵尸未殯，寵妾五人盡殺之，為死者有知，當復見紹於地下，乃髡頭墨面，以毀其形。尚又為盡殺死者之家。」",
+          "citation": "《後漢書·卷七十四·袁紹劉表列傳》",
+          "note": "層塊法回補 batch15：隨注擴口徑，典論曰紹妻劉氏酷妒、紹死未殯盡殺寵妾五人、尚又盡殺死者之家，紹死後家事。"
         }
       ],
       "exclusions": [
@@ -198056,6 +198176,17 @@
           "quote": "續為屠各所殺。屠各，胡號。田揩與袁紹戰死。",
           "citation": "《後漢書·卷七十三·劉虞傳》",
           "reason": "層塊法核銷：瓚子續為屠各所殺、田揩與袁紹戰死，皆瓚方人物敗亡，紹僅為田揩戰死之對方，未述紹本人事實，排除。"
+        },
+        {
+          "id": "yuanshao-excl-yuanshao-xi-liusu-jiaokan",
+          "work": "houhanshu",
+          "source": "a03-074",
+          "paragraph": 33,
+          "from": "流俗本此下有「陳琳之辭」者，非也。",
+          "through": "流俗本此下有「陳琳之辭」者，非也。",
+          "quote": "流俗本此下有「陳琳之辭」者，非也。",
+          "citation": "《後漢書·卷七十四·袁紹劉表列傳》",
+          "reason": "層塊法回補 batch15：此句為校勘注，言流俗本「陳琳之辭」四字為衍文、非也，僅論版本文字異同，未述袁紹本人事實，排除。"
         }
       ],
       "unresolved": [],
