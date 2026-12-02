@@ -195317,9 +195317,9 @@
           "source": "a03-102",
           "paragraph": 17,
           "from": "至六年，司隷校尉袁紹誅滅中官",
-          "through": "死者數千人",
+          "through": "死者數千人。",
           "citation": "《後漢書》志第十二·天文下",
-          "note": "天文志占驗敘事：中平六年袁紹誅滅中官，吳匡攻殺何苗。"
+          "note": "天文志占驗敘事：中平六年袁紹誅滅中官，吳匡攻殺何苗。層塊法回補 batch19：through 補句號，span [43,81)。"
         },
         {
           "id": "yuanshao-hhs-tianwenxia-xingbei",
@@ -195327,9 +195327,9 @@
           "source": "a03-102",
           "paragraph": 23,
           "from": "時袁紹在兾州",
-          "through": "七年夏，紹死",
+          "through": "七年夏，紹死，後曹公遂取兾州。",
           "citation": "《後漢書》志第十二·天文下",
-          "note": "天文志占驗敘事：建安五年星孛大梁、兾州分，時袁紹在兾州，其年十一月紹軍為曹公所破，七年夏紹死。"
+          "note": "天文志占驗敘事：建安五年星孛大梁、兾州分，時袁紹在兾州，其年十一月紹軍為曹公所破，七年夏紹死。層塊法回補 batch19：through 擴至句末「七年夏，紹死，後曹公遂取兾州。」（舊 through 止於句中「七年夏，紹死」），span [21,57)。"
         },
         {
           "id": "yuanshao-hhs-wuxingyi-zhongping-mou",
@@ -195337,9 +195337,9 @@
           "source": "a03-103",
           "paragraph": 18,
           "from": "大將軍何進與佐軍校尉袁紹等共謀欲誅廢中官",
-          "through": "大將軍何進與佐軍校尉袁紹等共謀欲誅廢中官",
+          "through": "大將軍何進與佐軍校尉袁紹等共謀欲誅廢中官。",
           "citation": "《後漢書》志第十三·五行一",
-          "note": "五行志占驗敘事：中平六年夏霖雨，靈帝新棄羣臣，大將軍何進與佐軍校尉袁紹共謀誅廢中官，後張讓等殺進、兵戰京都。"
+          "note": "五行志占驗敘事：中平六年夏霖雨，靈帝新棄羣臣，大將軍何進與佐軍校尉袁紹共謀誅廢中官，後張讓等殺進、兵戰京都。層塊法回補 batch19：through 補句號，span [29,50)。"
         },
         {
           "id": "yuanshao-hhs-wuxingyi-jianan-gongzan",
@@ -195347,9 +195347,9 @@
           "source": "a03-103",
           "paragraph": 69,
           "from": "建安三年，袁紹攻瓚",
-          "through": "紹兵趣登臺斬之",
+          "through": "紹兵趣登臺斬之。",
           "citation": "《後漢書》志第十三·五行一",
-          "note": "五行志童謠占驗敘事：建安三年袁紹攻公孫瓚，瓚大敗，縊其姊妹妻子引火自焚，紹兵趣登臺斬之。"
+          "note": "五行志童謠占驗敘事：建安三年袁紹攻公孫瓚，瓚大敗，縊其姊妹妻子引火自焚，紹兵趣登臺斬之。層塊法回補 batch19：through 補句號，span [174,208)。"
         },
         {
           "id": "yuanshao-sg-wudi-hejin-mouhuan",
@@ -198364,6 +198364,72 @@
           "quote": "及司徒王允與將軍呂布誅卓，卓部曲將郭汜、李傕旋兵攻長安，公卿百官吏民戰死者且萬人。",
           "citation": "《後漢書》志第十二·天文下",
           "reason": "層塊法回補 batch18：此段後半為王允呂布誅卓、郭汜李傕旋兵攻長安、公卿百官吏民戰死且萬人、天下之亂皆自內發事，未述袁紹本人事實，排除。"
+        },
+        {
+          "id": "yuanshao-excl-tianwen-kexing-nanmen",
+          "work": "houhanshu",
+          "source": "a03-102",
+          "paragraph": 17,
+          "from": "中平二年十月癸亥，客星出南門中",
+          "through": "占曰：「為兵。」",
+          "quote": "中平二年十月癸亥，客星出南門中",
+          "citation": "《後漢書》志第十二·天文下",
+          "reason": "客星出南門中、占曰為兵之天文占驗，袁紹未見於句中（袁紹誅滅中官事在後句已摘）。"
+        },
+        {
+          "id": "yuanshao-excl-tianwen-xingbei-daliang",
+          "work": "houhanshu",
+          "source": "a03-102",
+          "paragraph": 23,
+          "from": "建安五年十月辛亥，有星孛于大梁",
+          "through": "兾州分也。",
+          "quote": "建安五年十月辛亥，有星孛于大梁",
+          "citation": "《後漢書》志第十二·天文下",
+          "reason": "星孛大梁、兾州分之天文占驗，袁紹未見於句中（袁紹在兾州、紹軍敗、紹死、曹公取兾州事在後句已摘）。"
+        },
+        {
+          "id": "yuanshao-excl-wuxingyi-linyu-zhongping",
+          "work": "houhanshu",
+          "source": "a03-103",
+          "paragraph": 18,
+          "from": "中平六年夏，霖雨八十餘日",
+          "through": "是時靈帝新棄羣臣，大行尚在梓宮，",
+          "quote": "中平六年夏，霖雨八十餘日",
+          "citation": "《後漢書》志第十三·五行一",
+          "reason": "中平六年霖雨、靈帝新棄羣臣之志文，句之收束在已摘 span 內（何進與袁紹共謀誅廢中官句），同 zhanghe-excl-218／gh-excl-045 例，免驗句末標點。"
+        },
+        {
+          "id": "yuanshao-excl-wuxingyi-zhangrang-shajin",
+          "work": "houhanshu",
+          "source": "a03-103",
+          "paragraph": 18,
+          "from": "下文陵畢，中常侍張讓等共殺進",
+          "through": "兵戰京都，死者數千。",
+          "quote": "下文陵畢，中常侍張讓等共殺進",
+          "citation": "《後漢書》志第十三·五行一",
+          "reason": "張讓殺何進、兵戰京都，袁紹未見於句中（何進與袁紹共謀誅中官事在前句已摘）。"
+        },
+        {
+          "id": "yuanshao-excl-wuxingyi-tongyao-dongzhuo-yidi",
+          "work": "houhanshu",
+          "source": "a03-103",
+          "paragraph": 69,
+          "from": "獻帝踐祚之初，京都童謠曰",
+          "through": "乃修城積穀，以待天下之變。",
+          "quote": "獻帝踐祚之初，京都童謠曰",
+          "citation": "《後漢書》志第十三·五行一",
+          "reason": "京都童謠千里草十日卜（董卓）及燕南垂趙北際童謠、公孫瓚徙鎮易地之志文，袁紹未見於句中（袁紹攻瓚斬瓚事在後句已摘）。"
+        },
+        {
+          "id": "yuanshao-excl-wuxingyi-gongzan-houshi",
+          "work": "houhanshu",
+          "source": "a03-103",
+          "paragraph": 69,
+          "from": "初，瓚破黃巾，殺劉虞",
+          "through": "斯亦自易地而去世也。",
+          "quote": "初，瓚破黃巾，殺劉虞",
+          "citation": "《後漢書》志第十三·五行一",
+          "reason": "公孫瓚破黃巾、殺劉虞、南下齊地、堅城觀時而死之敘事，袁紹未見於句中（袁紹攻瓚斬瓚事在前句已摘）。"
         }
       ],
       "unresolved": [],
