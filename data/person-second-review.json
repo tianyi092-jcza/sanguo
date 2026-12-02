@@ -209539,6 +209539,76 @@
           "through": "繇奔丹徒，袁宏漢紀曰：劉繇將奔會稽，許子將曰：「會稽富實，策之所貪，且窮在海隅，不可往也。不如豫章，北連豫壤，西接荊州。若收合吏民，遣使貢獻，與曹兖州相聞，雖有袁公路隔在其間，其人豺狼，不能乆也。足下受王命，孟德、景升必相救濟。」",
           "citation": "《三國志·吳書四·劉繇傳》",
           "note": "漢紀曰許子將勸繇保豫章，雖有袁公路隔在其間，其人豺狼，不能乆也；許子將評袁術之史料。"
+        },
+        {
+          "id": "yuanshu-peizhu-songzhi-huiji-zhouxin",
+          "work": "sanguozhi",
+          "source": "a04-051",
+          "paragraph": 1,
+          "from": "臣松之案：今永興縣有高遷橋。",
+          "through": "袁術之在淮南也，昕惡其淫虐，絕不與通。",
+          "citation": "《三國志·吳書六·宗室傳·孫靜傳》",
+          "note": "臣松之案高遷橋、會稽典錄周昕事，末句「袁術之在淮南也，昕惡其淫虐，絕不與通」直述袁術淫虐；裴注不分句，整塊錄入。"
+        },
+        {
+          "id": "yuanshu-sgz-sunfu-tun-liyang-ju-yuanshu",
+          "work": "sanguozhi",
+          "source": "a04-051",
+          "paragraph": 12,
+          "from": "策討丹楊七縣，使輔西屯歷陽以拒袁術，并招誘餘民，鳩合遺散。",
+          "through": "策討丹楊七縣，使輔西屯歷陽以拒袁術，并招誘餘民，鳩合遺散。",
+          "citation": "《三國志·吳書六·宗室傳·孫輔傳》",
+          "note": "策討丹楊七縣，使輔西屯歷陽以拒袁術，并招誘餘民，鳩合遺散；輔西屯歷陽拒袁術之史料。"
+        },
+        {
+          "id": "yuanshu-sgz-sunben-yi-yuanshu-shouchun",
+          "work": "sanguozhi",
+          "source": "a04-051",
+          "paragraph": 9,
+          "from": "後袁術徙壽春，賁又依之。",
+          "through": "後袁術徙壽春，賁又依之。",
+          "citation": "《三國志·吳書六·宗室傳·孫賁傳》",
+          "note": "後袁術徙壽春，賁又依之；賁依袁術之史料。"
+        },
+        {
+          "id": "yuanshu-sgz-sunben-shu-shi-ben-jing-gong-fanneng",
+          "work": "sanguozhi",
+          "source": "a04-051",
+          "paragraph": 9,
+          "from": "頃之，術復使賁與吳景共擊樊能、張英等，未能拔。",
+          "through": "頃之，術復使賁與吳景共擊樊能、張英等，未能拔。",
+          "citation": "《三國志·吳書六·宗室傳·孫賁傳》",
+          "note": "頃之，術復使賁與吳景共擊樊能、張英等，未能拔；術使賁、景擊樊能、張英之史料。"
+        },
+        {
+          "id": "yuanshu-sgz-sunben-huan-shouchun-zhi-shu-jianhao",
+          "work": "sanguozhi",
+          "source": "a04-051",
+          "paragraph": 9,
+          "from": "策遣賁、景還壽春報術，值術僭號，署置百官，除賁九江太守。",
+          "through": "賁不就，棄妻孥還江南。",
+          "citation": "《三國志·吳書六·宗室傳·孫賁傳》",
+          "note": "策遣賁、景還壽春報術，值術僭號，署置百官，除賁九江太守，賁不就，棄妻孥還江南；賁還壽春值術僭號之史料。"
+        },
+        {
+          "id": "yuanshu-peizhu-jiangbiao-yuanshu-yong-xiang-ben",
+          "work": "sanguozhi",
+          "source": "a04-051",
+          "paragraph": 9,
+          "from": "江表傳曰：袁術以吳景守廣陵，策族兄香亦為術所用，作汝南太守，而令賁為將軍，領兵在壽春。",
+          "through": "景即棄守歸，賁困而後免，香以道遠獨不得還。",
+          "citation": "《三國志·吳書六·宗室傳·孫賁傳》",
+          "note": "江表傳曰袁術以吳景守廣陵、策族兄香亦為術所用作汝南太守、令賁為將軍領兵在壽春，策與景等書、景棄守歸、賁困而後免；袁術用吳景、香、賁之史料。"
+        },
+        {
+          "id": "yuanshu-peizhu-wushu-xiang-wei-yuanshu-quchi",
+          "work": "sanguozhi",
+          "source": "a04-051",
+          "paragraph": 9,
+          "from": "吳書曰：香字文陽。",
+          "through": "後為袁術驅馳，加征南將軍，死於壽春。",
+          "citation": "《三國志·吳書六·宗室傳·孫賁傳》",
+          "note": "吳書曰香字文陽、從堅征伐有功拜郎中、後為袁術驅馳加征南將軍死於壽春；香為袁術驅馳之史料。裴注不分句，整塊錄入。"
         }
       ],
       "exclusions": [
@@ -209863,9 +209933,11 @@
           "work": "sanguozhi",
           "source": "a04-051",
           "paragraph": 10,
-          "term": "袁術",
           "quote": "袁術時，邵為阜陵長。",
-          "reason": "段落主體為孫鄰傳裴注博物志所載舒邵事蹟，袁術僅以「袁術時」標示邵任阜陵長之時段，不獨立成條，排除。"
+          "reason": "段落主體為孫鄰傳裴注博物志所載舒邵事蹟，袁術僅以「袁術時」標示邵任阜陵長之時段，不獨立成條，排除。（層塊法回補：QO 轉 span，from＝through＝整句「袁術時，邵為阜陵長。」）",
+          "from": "袁術時，邵為阜陵長。",
+          "through": "袁術時，邵為阜陵長。",
+          "citation": "《三國志·吳書六·宗室傳·孫鄰傳》"
         },
         {
           "id": "yuanshu-excl-jiangqin-xice-zhiyi",
@@ -214705,6 +214777,193 @@
           "citation": "《三國志·吳書五·妃嬪傳·吳主權徐夫人傳》",
           "quote": "會景還，以景前在丹楊，寬仁得衆，吏民所思，而琨手下兵多，策嫌其太重，且方攻伐，宜得琨衆，乃復用景，召琨還吳。",
           "reason": "江表傳曰裴注續文，述會景還以景前在丹楊寬仁得衆、策嫌琨手下兵多復用景召琨還吳、琨以督軍中郎將領兵從破廬江太守李術封廣德侯遷平虜將軍、後從討黃祖中流矢卒，與袁術無關，排除。"
+        },
+        {
+          "id": "yuanshu-excl-sunjing-zhengwen-kaipian",
+          "work": "sanguozhi",
+          "source": "a04-051",
+          "paragraph": 1,
+          "from": "孫靜字幼臺，堅季弟也。",
+          "through": "至昏暮，羅以然火誑朗，便分軍夜投查瀆道，襲高遷屯。",
+          "citation": "《三國志·吳書六·宗室傳·孫靜傳》",
+          "quote": "孫靜字幼臺，堅季弟也。",
+          "reason": "孫靜傳正文開篇，述靜糾合鄉曲及宗室五六百人以為保障、說策從查瀆據其內破王朗、詐令澄水襲高遷屯，與袁術無關，排除。"
+        },
+        {
+          "id": "yuanshu-excl-sunjing-zhengwen-bai-jing-wuzi",
+          "work": "sanguozhi",
+          "source": "a04-051",
+          "paragraph": 1,
+          "from": "表拜靜為奮武校尉，欲授之重任，靜戀墳墓宗族，不樂出身，求留鎮守。",
+          "through": "綽生綝。",
+          "citation": "《三國志·吳書六·宗室傳·孫靜傳》",
+          "quote": "表拜靜為奮武校尉，欲授之重任，靜戀墳墓宗族，不樂出身，求留鎮守。",
+          "reason": "孫靜傳恢復正文，述表拜靜為奮武校尉、靜戀墳墓宗族留鎮守、策從之、權統事遷昭義中郎將終於家、有五子暠瑜皎奐謙及暠三子綽超恭、恭生峻、綽生綝事，與袁術無關，排除。"
+        },
+        {
+          "id": "yuanshu-excl-sunlin-zhengwen-kaipian",
+          "work": "sanguozhi",
+          "source": "a04-051",
+          "paragraph": 10,
+          "from": "鄰年九歲，代領豫章，進封都鄉侯。",
+          "through": "鄰年九歲，代領豫章，進封都鄉侯。",
+          "citation": "《三國志·吳書六·宗室傳·孫鄰傳》",
+          "quote": "鄰年九歲，代領豫章，進封都鄉侯。",
+          "reason": "孫鄰傳正文，述鄰年九歲代領豫章、進封都鄉侯，與袁術無關，排除。"
+        },
+        {
+          "id": "yuanshu-excl-sunlin-wushu-lin-jiu-shuxie",
+          "work": "peizhu",
+          "source": "a04-051",
+          "paragraph": 10,
+          "from": "吳書曰：鄰字公達，雅性精敏，幼有令譽。",
+          "through": "濬意即解，燮用得濟。",
+          "citation": "《三國志·吳書六·宗室傳·孫鄰傳》",
+          "quote": "吳書曰：鄰字公達，雅性精敏，幼有令譽。",
+          "reason": "吳書曰裴注，述鄰字公達、雅性精敏幼有令譽、在郡垂二十年討平叛賊、召還武昌為繞帳督、鄰謂濬救舒燮事，與袁術無關，排除。"
+        },
+        {
+          "id": "yuanshu-excl-sunlin-bowuzhi-shushao-bao-yuan",
+          "work": "peizhu",
+          "source": "a04-051",
+          "paragraph": 10,
+          "from": "博物志曰：仲膺名邵。",
+          "through": "事覺，兄弟爭死，皆得免。",
+          "citation": "《三國志·吳書六·宗室傳·孫鄰傳》",
+          "quote": "博物志曰：仲膺名邵。",
+          "reason": "博物志曰裴注，述仲膺名邵、初伯膺親友為人所殺仲膺為報怨、事覺兄弟爭死皆得免，與袁術無關，排除（「袁術時」一句已另立排除）。"
+        },
+        {
+          "id": "yuanshu-excl-sunlin-bowuzhi-lin-qian-xiakou-hui",
+          "work": "peizhu",
+          "source": "a04-051",
+          "paragraph": 10,
+          "from": "亦見江表傳。",
+          "through": "惠文翰凡數十首。",
+          "citation": "《三國志·吳書六·宗室傳·孫鄰傳》",
+          "quote": "亦見江表傳。",
+          "reason": "博物志曰裴注續文，述亦見江表傳、鄰遷夏口沔中督威遠將軍、赤烏十二年卒、子苗嗣及苗弟旅叔父安熈績、吳歷曰鄰又有子述震諧歆、賁曾孫惠別傳事，與袁術無關，排除。"
+        },
+        {
+          "id": "yuanshu-excl-sunfu-zhengwen-kaipian",
+          "work": "sanguozhi",
+          "source": "a04-051",
+          "paragraph": 12,
+          "from": "孫輔字國儀，賁弟也，以揚武校尉佐孫策平三郡。",
+          "through": "孫輔字國儀，賁弟也，以揚武校尉佐孫策平三郡。",
+          "citation": "《三國志·吳書六·宗室傳·孫輔傳》",
+          "quote": "孫輔字國儀，賁弟也，以揚武校尉佐孫策平三郡。",
+          "reason": "孫輔傳正文開篇，述輔字國儀、賁弟、以揚武校尉佐孫策平三郡，與袁術無關，排除。"
+        },
+        {
+          "id": "yuanshu-excl-sunfu-jiangbiao-zhu-yin",
+          "work": "peizhu",
+          "source": "a04-051",
+          "paragraph": 12,
+          "from": "江表傳曰：策旣平定江東，逐袁胤。",
+          "through": "江表傳曰：策旣平定江東，逐袁胤。",
+          "citation": "《三國志·吳書六·宗室傳·孫輔傳》",
+          "quote": "江表傳曰：策旣平定江東，逐袁胤。",
+          "reason": "江表傳曰裴注開篇，述策平定江東、逐袁胤事；袁胤非袁術，與袁術無關，排除。"
+        },
+        {
+          "id": "yuanshu-excl-sunfu-jiangbiao-tao-lang-qian-bing",
+          "work": "peizhu",
+          "source": "a04-051",
+          "paragraph": 12,
+          "from": "策自率將士討郎，生獲之。",
+          "through": "遣使與曹公相聞，事覺，權幽繫之。",
+          "citation": "《三國志·吳書六·宗室傳·孫輔傳》",
+          "quote": "策自率將士討郎，生獲之。",
+          "reason": "江表傳曰裴注續文，述策自率將士討祖郎生獲之、郎叩頭謝罪、破械賜衣服署門下賊曹、軍還郎與太史慈俱在前導、策西襲廬江太守劉勳輔隨從身先士卒有功、立輔為廬陵太守、遷平南將軍假節領交州刺史、遣使與曹公相聞事覺權幽繫之，與袁術無關，排除。"
+        },
+        {
+          "id": "yuanshu-excl-sunfu-dianlue-hu-caogong",
+          "work": "peizhu",
+          "source": "a04-051",
+          "paragraph": 12,
+          "from": "典略曰：輔恐權不能保守江東，因權出行東冶，乃遣人齎書呼曹公。",
+          "through": "子興、昭、偉、昕，皆歷列位。",
+          "citation": "《三國志·吳書六·宗室傳·孫輔傳》",
+          "quote": "典略曰：輔恐權不能保守江東，因權出行東冶，乃遣人齎書呼曹公。",
+          "reason": "典略曰裴注，述輔恐權不能保守江東、因權出行東冶遣人齎書呼曹公、行人以告權偽若不知與張昭共見輔、輔慙無辭、乃悉斬輔親近分其部曲徒輔置東、數歲卒及子興昭偉昕事，與袁術無關，排除。"
+        },
+        {
+          "id": "yuanshu-excl-sunben-zhengwen-kaipian",
+          "work": "sanguozhi",
+          "source": "a04-051",
+          "paragraph": 9,
+          "from": "孫賁字伯陽。",
+          "through": "堅薨，賁攝帥餘衆，扶送靈柩。",
+          "citation": "《三國志·吳書六·宗室傳·孫賁傳》",
+          "quote": "孫賁字伯陽。",
+          "reason": "孫賁傳正文開篇，述賁字伯陽、父羌堅同產兄、賁早失二親贍育弟輔友愛甚篤、為郡督郵守長、堅於長沙舉義兵賁去吏從征伐、堅薨賁攝帥餘衆扶送靈柩，與袁術無關，排除。"
+        },
+        {
+          "id": "yuanshu-excl-sunben-zhengwen-yao-po-zhu-liyang",
+          "work": "sanguozhi",
+          "source": "a04-051",
+          "paragraph": 9,
+          "from": "為揚州刺史劉繇所迫逐，因將士衆還住歷陽。",
+          "through": "為揚州刺史劉繇所迫逐，因將士衆還住歷陽。",
+          "citation": "《三國志·吳書六·宗室傳·孫賁傳》",
+          "quote": "為揚州刺史劉繇所迫逐，因將士衆還住歷陽。",
+          "reason": "孫賁傳正文續句，述賁為揚州刺史劉繇所迫逐、因將士衆還住歷陽，與袁術無關，排除。"
+        },
+        {
+          "id": "yuanshu-excl-sunben-zhengwen-ce-dongdu-po-yingneng",
+          "work": "sanguozhi",
+          "source": "a04-051",
+          "paragraph": 9,
+          "from": "及策東渡，助賁、景破英、能等，遂進擊劉繇。",
+          "through": "繇走豫章。",
+          "citation": "《三國志·吳書六·宗室傳·孫賁傳》",
+          "quote": "及策東渡，助賁、景破英、能等，遂進擊劉繇。",
+          "reason": "孫賁傳正文續句，述及策東渡助賁景破英能等遂進擊劉繇、繇走豫章，與袁術無關，排除。"
+        },
+        {
+          "id": "yuanshu-excl-sunben-zhengwen-shice-ping-wuhui",
+          "work": "sanguozhi",
+          "source": "a04-051",
+          "paragraph": 9,
+          "from": "時策已平吳、會二郡，賁與策征廬江太守劉勳、江夏太守黃祖，軍旋，聞繇病死，過定豫章，上賁領太守，",
+          "through": "時策已平吳、會二郡，賁與策征廬江太守劉勳、江夏太守黃祖，軍旋，聞繇病死，過定豫章，上賁領太守，",
+          "citation": "《三國志·吳書六·宗室傳·孫賁傳》",
+          "quote": "時策已平吳、會二郡，賁與策征廬江太守劉勳、江夏太守黃祖，軍旋，聞繇病死，過定豫章，上賁領太守，",
+          "reason": "孫賁傳正文續句，述時策已平吳會二郡、賁與策征廬江太守劉勳江夏太守黃祖、軍旋聞繇病死過定豫章上賁領太守；末句止於逗號（446 號 U+FF0C 實查），句之收束在後江表傳曰注塊內（同 zhanghe-excl-218／gh-excl-045 例），與袁術無關，排除。"
+        },
+        {
+          "id": "yuanshu-excl-sunben-jiangbiao-tongzhi-ce-wei-ben",
+          "work": "peizhu",
+          "source": "a04-051",
+          "paragraph": 9,
+          "from": "江表傳曰：時丹楊僮芝自署廬陵太守，策留賁弟輔領兵住南昌，策謂賁曰：「兄今據豫章，是扼僮芝咽喉而守其門戶矣。但當伺其形便，因令國儀杖兵而進，使公瑾為作勢援，一舉可定也。」",
+          "through": "江表傳曰：時丹楊僮芝自署廬陵太守，策留賁弟輔領兵住南昌，策謂賁曰：「兄今據豫章，是扼僮芝咽喉而守其門戶矣。但當伺其形便，因令國儀杖兵而進，使公瑾為作勢援，一舉可定也。」",
+          "citation": "《三國志·吳書六·宗室傳·孫賁傳》",
+          "quote": "江表傳曰：時丹楊僮芝自署廬陵太守，策留賁弟輔領兵住南昌，策謂賁曰：「兄今據豫章，是扼僮芝咽喉而守其門戶矣。但當伺其形便，因令國儀杖兵而進，使公瑾為作勢援，一舉可定也。」",
+          "reason": "江表傳曰裴注，述時丹楊僮芝自署廬陵太守、策留賁弟輔領兵住南昌、策謂賁據豫章扼僮芝咽喉伺形便進取之計，與袁術無關，排除。"
+        },
+        {
+          "id": "yuanshu-excl-sunben-zhengwen-wen-zhi-bing-ji-zilin",
+          "work": "sanguozhi",
+          "source": "a04-051",
+          "paragraph": 9,
+          "from": "後賁聞芝病，即如策計。",
+          "through": "子鄰嗣。",
+          "citation": "《三國志·吳書六·宗室傳·孫賁傳》",
+          "quote": "後賁聞芝病，即如策計。",
+          "reason": "孫賁傳正文末，述後賁聞芝病即如策計、周瑜到巴丘輔遂得進據廬陵、後封都亭侯、建安十三年使者劉隱奉詔拜賁為征虜將軍領郡如故、在官十一年卒、子鄰嗣，與袁術無關，排除。"
+        },
+        {
+          "id": "yuanshu-excl-sunfu-zhengwen-cong-ce-tao-lingyang",
+          "work": "sanguozhi",
+          "source": "a04-051",
+          "paragraph": 12,
+          "from": "又從策討陵陽，生得祖郎等。",
+          "through": "又從策討陵陽，生得祖郎等。",
+          "citation": "《三國志·吳書六·宗室傳·孫輔傳》",
+          "quote": "又從策討陵陽，生得祖郎等。",
+          "reason": "孫輔傳正文續句，述輔又從策討陵陽、生得祖郎等，與袁術無關，排除。"
         }
       ],
       "unresolved": [],
