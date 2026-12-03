@@ -223134,8 +223134,8 @@
           "source": "a03-075",
           "paragraph": 11,
           "from": "璋言：「父子在州二十餘歲，無恩德以加百姓，而攻戰三載，肌膏草野者，以璋故也。何心能安！」遂開城出降，羣下莫不流涕。",
-          "through": "備遷璋於公安",
-          "citation": "《後漢書·劉焉袁術呂布列傳》"
+          "through": "備遷璋於公安，公安，今荊州縣。",
+          "citation": "《後漢書·列傳六十五 劉焉袁術呂布列傳 劉焉傳》"
         },
         {
           "id": "liuzhang-hhs-tianwen-214",
@@ -223584,7 +223584,7 @@
           "source": "a03-072",
           "paragraph": 36,
           "from": "聞備圍劉璋於成都",
-          "through": "璋即稽首",
+          "through": "璋即稽首。」",
           "citation": "《後漢書》卷七十二·董卓傳（注引蜀志）"
         },
         {
@@ -223766,6 +223766,51 @@
           "from": "初，璋長子循妻，龐羲女也",
           "through": "是以璋二子之後，分在吳、蜀",
           "citation": "《三國志·蜀書一 劉二牧傳》"
+        },
+        {
+          "id": "liuzhang-hhs-fucheng-hui-211",
+          "work": "houhanshu",
+          "source": "a03-075",
+          "paragraph": 11,
+          "from": "備自江陵馳至涪城，涪城故城今綿州城。璋率",
+          "through": "備不忍。",
+          "citation": "《後漢書·列傳六十五 劉焉袁術呂布列傳 劉焉傳》"
+        },
+        {
+          "id": "liuzhang-hhs-zhangsong-212",
+          "work": "houhanshu",
+          "source": "a03-075",
+          "paragraph": 11,
+          "from": "明年，出屯葭萌。松兄廣漢太守肅懼禍及己，",
+          "through": "勑諸關戍勿復通。",
+          "citation": "《後漢書·列傳六十五 劉焉袁術呂布列傳 劉焉傳》"
+        },
+        {
+          "id": "liuzhang-hhs-weicheng-214",
+          "work": "houhanshu",
+          "source": "a03-075",
+          "paragraph": 11,
+          "from": "備大怒，還兵擊璋，所在戰剋。十九年，進圍",
+          "through": "吏民咸欲拒戰。",
+          "citation": "《後漢書·列傳六十五 劉焉袁術呂布列傳 劉焉傳》"
+        },
+        {
+          "id": "liuzhang-hhs-bingzu-214",
+          "work": "houhanshu",
+          "source": "a03-075",
+          "paragraph": 11,
+          "from": "歸其財寶，後以病卒。",
+          "through": "歸其財寶，後以病卒。",
+          "citation": "《後漢書·列傳六十五 劉焉袁術呂布列傳 劉焉傳》"
+        },
+        {
+          "id": "liuzhang-hhs-shuzhi-zhigui",
+          "work": "houhanshu",
+          "source": "a03-075",
+          "paragraph": 11,
+          "from": "蜀志曰：「先主遷璋于公安南，猶佩振威將軍",
+          "through": "留住秭歸。」",
+          "citation": "《後漢書·列傳六十五 劉焉袁術呂布列傳 劉焉傳》（注引蜀志）"
         }
       ],
       "exclusions": [
@@ -223822,6 +223867,127 @@
           "term": "劉璋",
           "quote": "忠烈從事王累(新都人也見劉璋傳)",
           "reason": "華陽國志卷十二人物表僅以「見劉璋傳」注王累出處，兼以「劉氏世及二牧時」繫年，未載劉璋本人事實，排除。"
+        },
+        {
+          "id": "liuzhang-excl-hhs-han-214",
+          "work": "houhanshu",
+          "source": "a03-009",
+          "paragraph": 27,
+          "from": "十九年，夏四月，旱。",
+          "through": "十九年，夏四月，旱。",
+          "citation": "《後漢書·孝獻帝紀》",
+          "reason": "十九年夏四月旱情，紀年敘事，無劉璋字、非劉璋事實。",
+          "quote": "十九年，夏四月，旱。"
+        },
+        {
+          "id": "liuzhang-excl-hhs-songjian-fuhou-214",
+          "work": "houhanshu",
+          "source": "a03-009",
+          "paragraph": 27,
+          "from": "冬十月，曹操遣將夏侯淵討宋建于枹罕，獲之",
+          "through": "滅其族及二皇子。",
+          "citation": "《後漢書·孝獻帝紀》",
+          "reason": "冬十月夏侯淵討宋建于枹罕、枹罕縣注、魏志曰淵字妙才注、十一月曹操殺伏皇后滅其族：皆曹操、夏侯淵、伏后事，無劉璋字。",
+          "quote": "冬十月，曹操遣將夏侯淵討宋建于枹罕，獲之"
+        },
+        {
+          "id": "liuzhang-excl-hhs-shanyangong-214",
+          "work": "houhanshu",
+          "source": "a03-009",
+          "paragraph": 27,
+          "from": "山陽公載記曰：「劉備在蜀聞之，遂發喪。」",
+          "through": "遂發喪。」",
+          "citation": "《後漢書·孝獻帝紀》",
+          "reason": "山陽公載記曰注：劉備在蜀聞伏后被殺而發喪；所注正文（殺伏后）未摘錄，與劉璋無關。",
+          "quote": "山陽公載記曰：「劉備在蜀聞之，遂發喪。」"
+        },
+        {
+          "id": "liuzhang-excl-hhs-hansui-mateng",
+          "work": "houhanshu",
+          "source": "a03-072",
+          "paragraph": 36,
+          "from": "韓遂與馬騰自還涼州，更相戰爭，乃下隴據關",
+          "through": "留子超領其部曲。",
+          "citation": "《後漢書》卷七十二·董卓傳",
+          "reason": "韓遂、馬騰自還涼州更相戰爭、操拜騰征南將軍遂征西將軍、徵段煨病卒、徵馬騰為衞尉封槐里侯留子超領部曲：韓遂馬騰事，無劉璋字。",
+          "quote": "韓遂與馬騰自還涼州，更相戰爭，乃下隴據關"
+        },
+        {
+          "id": "liuzhang-excl-hhs-chao-weikang",
+          "work": "houhanshu",
+          "source": "a03-072",
+          "paragraph": 36,
+          "from": "十六年，超與韓遂舉關中背曹操，操擊破之，",
+          "through": "復據隴右。",
+          "citation": "《後漢書》卷七十二·董卓傳",
+          "reason": "十六年馬超與韓遂舉關中背曹操、操擊破之、騰坐夷三族、超攻殺涼州刺史韋康、復據隴右：馬超韓遂事，無劉璋字。",
+          "quote": "十六年，超與韓遂舉關中背曹操，操擊破之，"
+        },
+        {
+          "id": "liuzhang-excl-hhs-yangfu-pochao",
+          "work": "houhanshu",
+          "source": "a03-072",
+          "paragraph": 36,
+          "from": "十九年，天水人楊阜破超，魏志曰：「阜字義",
+          "through": "遂南奔張魯。」",
+          "citation": "《後漢書》卷七十二·董卓傳",
+          "reason": "十九年天水人楊阜破超：魏志曰注長引（阜字義山、守城拒超八月、歷城敘母罵超見殺、阜身被五創、超南奔張魯）：楊阜馬超事，無劉璋字。",
+          "quote": "十九年，天水人楊阜破超，魏志曰：「阜字義"
+        },
+        {
+          "id": "liuzhang-excl-hhs-chao-benhan",
+          "work": "houhanshu",
+          "source": "a03-072",
+          "paragraph": 36,
+          "from": "超奔漢中，降劉備。蜀志曰：「超字孟起。旣",
+          "through": "旣奔漢中，",
+          "citation": "《後漢書》卷七十二·董卓傳",
+          "reason": "超奔漢中，降劉備，蜀志曰標籤至超字孟起句：馬超事；末句止於逗號，句之收束在摘錄內（聞備圍劉璋於成都句）；蜀志曰開引號之閉合在摘錄末。",
+          "quote": "超奔漢中，降劉備。蜀志曰：「超字孟起。旣"
+        },
+        {
+          "id": "liuzhang-excl-hhs-hansui-si",
+          "work": "houhanshu",
+          "source": "a03-072",
+          "paragraph": 36,
+          "from": "韓遂走金城羌中，為其帳下所殺。",
+          "through": "韓遂走金城羌中，為其帳下所殺。",
+          "citation": "《後漢書》卷七十二·董卓傳",
+          "reason": "韓遂走金城羌中、為其帳下所殺：韓遂事，無劉璋字。",
+          "quote": "韓遂走金城羌中，為其帳下所殺。"
+        },
+        {
+          "id": "liuzhang-excl-hhs-zongjian-214",
+          "work": "houhanshu",
+          "source": "a03-072",
+          "paragraph": 36,
+          "from": "初，隴西人宗建在枹罕，自稱「河首平漢王」",
+          "through": "帥諸將討建，拔之。」",
+          "citation": "《後漢書》卷七十二·董卓傳",
+          "reason": "宗建自稱河首平漢王、署置百官、夏侯淵擊建斬之涼州悉平、魏志曰泉字妙才注：宗建夏侯淵事，無劉璋字。",
+          "quote": "初，隴西人宗建在枹罕，自稱「河首平漢王」"
+        },
+        {
+          "id": "liuzhang-excl-hhs-xingbei-212",
+          "work": "houhanshu",
+          "source": "a03-102",
+          "paragraph": 26,
+          "from": "十七年十二月，有星孛于五諸侯。周羣以為西",
+          "through": "皆將失土。",
+          "citation": "《後漢書·天文志》",
+          "reason": "十七年十二月星孛于五諸侯、周羣占辭（西方專據土地者皆將失土）：天文志本志敘事，無劉璋字，僅為下文引端。",
+          "quote": "十七年十二月，有星孛于五諸侯。周羣以為西"
+        },
+        {
+          "id": "liuzhang-excl-hhs-hanzhong-215",
+          "work": "houhanshu",
+          "source": "a03-102",
+          "paragraph": 26,
+          "from": "二十年秋，曹公攻漢中，魯降。",
+          "through": "二十年秋，曹公攻漢中，魯降。",
+          "citation": "《後漢書·天文志》",
+          "reason": "二十年秋曹公攻漢中、張魯降：張魯事，無劉璋字。",
+          "quote": "二十年秋，曹公攻漢中，魯降。"
         }
       ],
       "unresolved": []
