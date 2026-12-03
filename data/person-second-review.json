@@ -222009,7 +222009,7 @@
         },
         {
           "id": "liuyan-sgz-gongsunzan-yingxiongji-jianwei",
-          "work": "sanguozhi",
+          "work": "peizhu",
           "source": "a04-008",
           "paragraph": 2,
           "from": "英雄記曰：虞讓太尉，因薦衞尉趙謨、益州牧劉焉、豫州牧黃琬、南陽太守羊續，並任為公。",
@@ -222027,11 +222027,38 @@
         },
         {
           "id": "liuyan-sgz-liuyan-jianyi-mubo",
+          "work": "peizhu",
+          "source": "a04-031",
+          "paragraph": 1,
+          "from": "臣松之案：祝公，司徒祝恬也。",
+          "through": "舊典：傳車參駕，施赤為帷裳。",
+          "citation": "《三國志·蜀書一 劉焉傳》裴注"
+        },
+        {
+          "id": "liuyan-sgz-songzhi-lingdi-beng",
+          "work": "peizhu",
+          "source": "a04-031",
+          "paragraph": 1,
+          "from": "臣松之案：靈帝崩後",
+          "through": "扶亦求為蜀郡西部屬國都尉，及太倉令會巴西趙韙去官，俱隨焉。",
+          "citation": "《三國志·蜀書一 劉焉傳》裴注"
+        },
+        {
+          "id": "liuyan-sgz-yibu-dongfu",
+          "work": "peizhu",
+          "source": "a04-031",
+          "paragraph": 1,
+          "from": "陳壽益部耆舊傳曰：董扶字茂安",
+          "through": "後丞相諸葛亮問秦宓以扶所長，宓曰：「董扶襃秋毫之善，貶纖芥之惡。」",
+          "citation": "《三國志·蜀書一 劉焉傳》裴注引《益部耆舊傳》"
+        },
+        {
+          "id": "liuyan-sgz-liuyan-junlang",
           "work": "sanguozhi",
           "source": "a04-031",
           "paragraph": 1,
-          "from": "焉覩靈帝政治衰缺",
-          "through": "可選清名重臣以為牧伯，鎮安方夏。",
+          "from": "劉焉字君郎",
+          "through": "焉少仕州郡，以宗室拜中郎，後以師祝公喪去官。",
           "citation": "《三國志·蜀書一 劉焉傳》"
         },
         {
@@ -222039,9 +222066,45 @@
           "work": "sanguozhi",
           "source": "a04-031",
           "paragraph": 2,
-          "from": "焉徙治緜竹",
-          "through": "陰圖異計。",
+          "from": "是時梁州逆賊馬相",
+          "through": "焉徙治緜竹，撫納離叛，務行寬惠，陰圖異計。",
           "citation": "《三國志·蜀書一 劉焉傳》"
+        },
+        {
+          "id": "liuyan-sgz-liuyan-zhanglu-midao",
+          "work": "sanguozhi",
+          "source": "a04-031",
+          "paragraph": 2,
+          "from": "張魯母始以鬼道",
+          "through": "焉上書言米賊斷道，不得復通，又託他事殺州中豪強王咸、李權等十餘人，以立威刑。",
+          "citation": "《三國志·蜀書一 劉焉傳》"
+        },
+        {
+          "id": "liuyan-sgz-yibu-liquan",
+          "work": "peizhu",
+          "source": "a04-031",
+          "paragraph": 2,
+          "from": "益部耆舊雜記曰：李權字伯豫",
+          "through": "見犍為楊戲輔臣贊。",
+          "citation": "《三國志·蜀書一 劉焉傳》裴注引《益部耆舊雜記》"
+        },
+        {
+          "id": "liuyan-sgz-liuyan-sha-qilong",
+          "work": "sanguozhi",
+          "source": "a04-031",
+          "paragraph": 2,
+          "from": "犍為太守任岐及賈龍由此反攻焉",
+          "through": "犍為太守任岐及賈龍由此反攻焉，焉擊殺岐、龍。",
+          "citation": "《三國志·蜀書一 劉焉傳》"
+        },
+        {
+          "id": "liuyan-sgz-yingxiongji-baozhou",
+          "work": "peizhu",
+          "source": "a04-031",
+          "paragraph": 2,
+          "from": "英雄記曰：劉焉起兵",
+          "through": "岐、龍等皆蜀郡人。",
+          "citation": "《三國志·蜀書一 劉焉傳》裴注引《英雄記》"
         },
         {
           "id": "liuyan-sgz-muhuanghou-yizhi-nahou",
@@ -222054,7 +222117,7 @@
         },
         {
           "id": "liuyan-sgz-liuba-songzhi-zongzheng-taichang",
-          "work": "sanguozhi",
+          "work": "peizhu",
           "source": "a04-039",
           "paragraph": 5,
           "from": "臣松之案：劉焉在漢靈帝時已經宗正太常",
@@ -222072,7 +222135,7 @@
         },
         {
           "id": "liuyan-sgz-mengguang-rushu-keli",
-          "work": "sanguozhi",
+          "work": "peizhu",
           "source": "a04-042",
           "paragraph": 14,
           "from": "獻帝遷都長安，遂逃入蜀",
@@ -222162,12 +222225,21 @@
         },
         {
           "id": "liuyan-sgz-ping-yanxin-yitu",
+          "work": "peizhu",
+          "source": "a04-031",
+          "paragraph": 7,
+          "from": "臣松之以為今東人呼母為負",
+          "through": "張松、法正，雖有君臣之義不正，然固已委名附質，進不顯陳事勢，若韓嵩、劉先之說劉表，退不告絕奔亡，若陳平、韓信之去項羽，而兩端攜貳，為謀不忠，罪之次也。",
+          "citation": "《三國志·蜀書一 劉焉傳》裴注"
+        },
+        {
+          "id": "liuyan-sgz-pingyue-weibao",
           "work": "sanguozhi",
           "source": "a04-031",
           "paragraph": 7,
-          "from": "而劉焉聞董扶之辭則心存益土",
-          "through": "其惑甚矣。",
-          "citation": "《三國志·蜀書一 劉焉傳》"
+          "from": "評曰：昔魏豹",
+          "through": "評曰：昔魏豹聞許負之言則納薄姬於室，孔衍漢魏春秋曰：許負，河內溫縣之婦人，漢高祖封為明雌亭侯。",
+          "citation": "《三國志·蜀書一 劉二牧傳》評曰"
         },
         {
           "id": "liuyan-sgz-qinmi-zouji-jian-renan",
@@ -222224,22 +222296,49 @@
           "citation": "《三國志·蜀書一 劉焉傳》"
         },
         {
-          "id": "liuyan-sgz-tianhuo-xingping-zu",
+          "id": "liuyan-sgz-liubiao-biao-yan",
           "work": "sanguozhi",
           "source": "a04-031",
           "paragraph": 3,
-          "from": "時焉被天火燒城",
-          "through": "興平元年，癕疽發背而卒。",
+          "from": "荊州牧劉表表上焉",
+          "through": "荊州牧劉表表上焉有似子夏在西河疑聖人之論。",
           "citation": "《三國志·蜀書一 劉焉傳》"
         },
         {
-          "id": "liuyan-sgz-yingxiongji-fan-xi",
-          "work": "sanguozhi",
+          "id": "liuyan-sgz-tianhuo-xingping-zu",
+          "work": "peizhu",
           "source": "a04-031",
           "paragraph": 3,
-          "from": "英雄記曰：範父焉為益州牧",
-          "through": "惟小子別部司馬瑁素隨焉。",
+          "from": "英雄記曰：範從長安亡之",
+          "through": "州大吏趙韙等貪璋溫仁，共上璋為益州刺史，詔書因以為監軍使者，領益州牧，以韙為征東中郎將，率衆擊劉表。",
           "citation": "《三國志·蜀書一 劉焉傳》裴注引《英雄記》"
+        },
+        {
+          "id": "liuyan-sgz-yingxiongji-yansi-zhang",
+          "work": "peizhu",
+          "source": "a04-031",
+          "paragraph": 3,
+          "from": "英雄記曰：焉死，子璋代為刺史",
+          "through": "上蠢，下如振反。",
+          "citation": "《三國志·蜀書一 劉焉傳》裴注引《英雄記》"
+        },
+        {
+          "id": "liuyan-sgz-yingxiongji-fan-xi",
+          "work": "peizhu",
+          "source": "a04-031",
+          "paragraph": 3,
+          "from": "時焉子範為左中郎將",
+          "through": "獻帝使璋曉諭焉，焉留璋不遣。",
+          "citation": "《三國志·蜀書一 劉焉傳》裴注引《英雄記》"
+        },
+        {
+          "id": "liuyan-sgz-dianlue-teng-fan",
+          "work": "peizhu",
+          "source": "a04-031",
+          "paragraph": 3,
+          "from": "典略曰：時璋為奉車都尉",
+          "through": "範謀泄，奔槐里，騰敗，退還涼州，範應時見殺，於是收誕行刑。",
+          "citation": "《三國志·蜀書一 劉焉傳》裴注引《典略》"
         }
       ],
       "exclusions": [
