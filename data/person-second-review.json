@@ -224045,6 +224045,24 @@
           "from": "後璋將扶禁、向存等帥萬餘人由閬水上，攻圍峻，且一年，不能下。",
           "through": "峻城中兵纔數百人，伺其怠隙，選精銳出擊，大破之，即斬存首。",
           "citation": "《三國志·蜀書十一 霍王向張楊費傳第十一 霍峻傳》"
+        },
+        {
+          "id": "liuzhang-sgz-zhouqun-wuzhuhou",
+          "work": "peizhu",
+          "source": "a04-042",
+          "paragraph": 4,
+          "from": "十七年十二月，星孛于五諸侯，",
+          "through": "二十年秋，曹公攻漢中，張魯降。",
+          "citation": "《三國志·蜀書十二 周羣傳》裴松之注引《續漢書》"
+        },
+        {
+          "id": "liuzhang-sgz-zhangyu-siyu-yuyan",
+          "work": "sanguozhi",
+          "source": "a04-042",
+          "paragraph": 6,
+          "from": "裕又私語人曰：",
+          "through": "人密白其言。",
+          "citation": "《三國志·蜀書十二 周羣傳附張裕》"
         }
       ],
       "exclusions": [
@@ -225366,6 +225384,116 @@
           "citation": "《三國志·蜀書十一 楊洪傳》",
           "reason": "楊洪傳正文，洪為李嚴功曹、固諫徙郡治舍、論漢中為益州咽喉、領蜀郡太守、轉治中從事事，段內無「璋」字，整塊排除。",
           "quote": "先主定蜀，太守李嚴命為功曹。"
+        },
+        {
+          "id": "liuzhang-excl-feishi-ziji",
+          "work": "sanguozhi",
+          "source": "a04-041",
+          "paragraph": 18,
+          "from": "費詩字公舉，犍為南安人也。",
+          "through": "費詩字公舉，犍為南安人也。",
+          "citation": "《三國志·蜀書十一 費詩傳》",
+          "reason": "費詩傳正文起首，詩字公舉、犍為南安人也，段內無「璋」字，整句排除。",
+          "quote": "費詩字公舉，犍為南安人也。"
+        },
+        {
+          "id": "liuzhang-excl-feishi-dingshu-shiguan",
+          "work": "sanguozhi",
+          "source": "a04-041",
+          "paragraph": 18,
+          "from": "成都旣定，先主領益州牧，以詩為督軍從事，出為䍧牱太守，還為州前部司馬。",
+          "through": "成都旣定，先主領益州牧，以詩為督軍從事，出為䍧牱太守，還為州前部司馬。",
+          "citation": "《三國志·蜀書十一 費詩傳》",
+          "reason": "成都既定後費詩為督軍從事、䍧牱太守、州前部司馬事，定蜀後事，段內無「璋」字，整句排除。",
+          "quote": "成都旣定，先主領益州牧，以詩為督軍從事，出為䍧牱太守，還為州前部司馬。"
+        },
+        {
+          "id": "liuzhang-excl-feishi-bai-guanyu",
+          "work": "sanguozhi",
+          "source": "a04-041",
+          "paragraph": 18,
+          "from": "先主為漢中王，遣詩拜關羽為前將軍，羽聞黃忠為後將軍，羽怒曰：「大丈夫終不與老兵同列！」不肯受拜。",
+          "through": "羽大感悟，遽即受拜。",
+          "citation": "《三國志·蜀書十一 費詩傳》",
+          "reason": "先主為漢中王遣詩拜關羽，詩勸羽受拜事，定蜀後事，段內無「璋」字，整塊排除。",
+          "quote": "先主為漢中王，遣詩拜關羽為前將軍，羽聞黃忠為後將軍，羽怒曰：「大丈夫終不與老兵同列！」不肯受拜。"
+        },
+        {
+          "id": "liuzhang-excl-duwei-ziji-shicheng",
+          "work": "sanguozhi",
+          "source": "a04-042",
+          "paragraph": 1,
+          "from": "杜微字國輔，梓潼涪人也。少受學於廣漢任安。",
+          "through": "杜微字國輔，梓潼涪人也。少受學於廣漢任安。",
+          "citation": "《三國志·蜀書十二 杜微傳》",
+          "reason": "杜微傳正文起首，微字國輔、梓潼涪人、受學於廣漢任安，段內無「璋」字，整塊排除。",
+          "quote": "杜微字國輔，梓潼涪人也。少受學於廣漢任安。"
+        },
+        {
+          "id": "liuzhang-excl-duwei-chenglong-bimen",
+          "work": "sanguozhi",
+          "source": "a04-042",
+          "paragraph": 1,
+          "from": "及先主定蜀，微常稱聾，閉門不出。",
+          "through": "及先主定蜀，微常稱聾，閉門不出。",
+          "citation": "《三國志·蜀書十二 杜微傳》",
+          "reason": "先主定蜀後微常稱聾、閉門不出事，定蜀後事，段內無「璋」字，整句排除。",
+          "quote": "及先主定蜀，微常稱聾，閉門不出。"
+        },
+        {
+          "id": "liuzhang-excl-duwei-liangying-shu",
+          "work": "sanguozhi",
+          "source": "a04-042",
+          "paragraph": 1,
+          "from": "建興二年，丞相亮領益州牧，選迎皆妙簡舊德，以秦宓為別駕，五梁為功曹，微為主簿。",
+          "through": "拜為諫議大夫，以從其志。",
+          "citation": "《三國志·蜀書十二 杜微傳》",
+          "reason": "建興二年丞相亮迎微、亮與微兩書往來、拜微為諫議大夫事，皆建興後事，段內無「璋」字，整塊排除。",
+          "quote": "建興二年，丞相亮領益州牧，選迎皆妙簡舊德，以秦宓為別駕，五梁為功曹，微為主簿。"
+        },
+        {
+          "id": "liuzhang-excl-zhouqun-ziji-guantian",
+          "work": "sanguozhi",
+          "source": "a04-042",
+          "paragraph": 4,
+          "from": "周羣字仲直，巴西閬中人也。",
+          "through": "是以所言多中。",
+          "citation": "《三國志·蜀書十二 周羣傳》",
+          "reason": "周羣傳正文，羣字仲直、父舒學術、羣少受學、於庭作小樓候氣占驗事，段內無「璋」字，整塊排除。",
+          "quote": "周羣字仲直，巴西閬中人也。"
+        },
+        {
+          "id": "liuzhang-excl-zhouqun-xuhanshu-zhanyan-qian",
+          "work": "peizhu",
+          "source": "a04-042",
+          "paragraph": 4,
+          "from": "續漢書曰：建安七年，越嶲有男子化為女人，時羣言哀帝時亦有此，將易代之祥也。",
+          "through": "明年秋，劉表卒，曹公平荊州。",
+          "citation": "《三國志·蜀書十二 周羣傳》裴松之注引《續漢書》",
+          "reason": "裴注引續漢書前半，越嶲男子化女人、星孛鶉尾、羣言荊州牧將死失土、劉表卒曹公平荊州事，與劉璋無關，整塊排除。",
+          "quote": "續漢書曰：建安七年，越嶲有男子化為女人，時羣言哀帝時亦有此，將易代之祥也。"
+        },
+        {
+          "id": "liuzhang-excl-zhangyu-chaoxu",
+          "work": "sanguozhi",
+          "source": "a04-042",
+          "paragraph": 6,
+          "from": "其人饒鬚，先主嘲之曰：「昔吾居涿縣，特多毛姓，東西南北皆諸毛也，涿令稱曰『諸毛繞涿居乎』！」",
+          "through": "先主無鬚，故裕以此及之。",
+          "citation": "《三國志·蜀書十二 周羣傳附張裕》",
+          "reason": "裕饒鬚、先主以諸毛嘲之、裕以潞涿君荅之事，先主與裕嘲謔，段內無「璋」字，整塊排除。",
+          "quote": "其人饒鬚，先主嘲之曰：「昔吾居涿縣，特多毛姓，東西南北皆諸毛也，涿令稱曰『諸毛繞涿居乎』！」"
+        },
+        {
+          "id": "liuzhang-excl-zhangyu-xianfen-qishi",
+          "work": "sanguozhi",
+          "source": "a04-042",
+          "paragraph": 6,
+          "from": "先主常銜其不遜，加忿其漏言，乃顯裕諫爭漢中不驗，下獄，將誅之。",
+          "through": "又曉相術，每舉鏡視面，自知刑死，未甞不撲之于地也。",
+          "citation": "《三國志·蜀書十二 周羣傳附張裕》",
+          "reason": "先主銜裕不遜、諫爭漢中不驗下獄、亮表請罪、裕弃市、魏立先主薨皆如裕言、裕曉相術事，皆裕與先主事，段內無「璋」字，整塊排除（漏言所指預言已另立摘錄）。",
+          "quote": "先主常銜其不遜，加忿其漏言，乃顯裕諫爭漢中不驗，下獄，將誅之。"
         }
       ],
       "unresolved": []
