@@ -221996,7 +221996,7 @@
           "paragraph": 16,
           "from": "扶私謂太常劉焉曰：「京師將亂，益州分野有天子氣。」",
           "through": "焉信之，遂求出爲益州牧，扶亦爲蜀郡屬國都尉，相與入蜀。",
-          "citation": "《後漢書·方術列傳》"
+          "citation": "《後漢書·卷八十二下·方術列傳第七十二下 董扶傳》"
         },
         {
           "id": "liuyan-hhs-baiguan-zhoumu-yifu",
@@ -222139,8 +222139,8 @@
           "source": "a03-075",
           "paragraph": 17,
           "from": "論曰：劉焉覩時方艱",
-          "through": "吉之先見。",
-          "citation": "《後漢書·卷七十五·列傳第六十五》"
+          "through": "吉之先見。」",
+          "citation": "《後漢書·卷七十五·劉焉袁術呂布列傳第六十五》"
         },
         {
           "id": "liuyan-hhs-renan-biaojian",
@@ -222149,7 +222149,7 @@
           "paragraph": 14,
           "from": "州牧劉焉表薦之",
           "through": "詔命竟不至。",
-          "citation": "《後漢書·卷七十九上·儒林列傳第六十九上》"
+          "citation": "《後漢書·卷七十九上·儒林列傳第六十九上 任安傳》"
         },
         {
           "id": "liuyan-hhs-wuxing-xingping-huo",
@@ -222357,6 +222357,72 @@
           "citation": "《後漢書·王堂傳》",
           "reason": "王堂卒年八十六、遺令薄斂瓦棺以葬、子稺清行不仕，與劉焉無關；劉焉僅見於後句曾孫商為蜀郡太守（已立摘錄 liuyan-hhs-shujun-taishou）。",
           "quote": "年八十六卒。"
+        },
+        {
+          "id": "liuyan-excl-012",
+          "work": "houhanshu",
+          "source": "a03-075",
+          "paragraph": 17,
+          "from": "夫地廣則驕尊之心生，",
+          "through": "見豺而戰。」",
+          "citation": "《後漢書·卷七十五·劉焉袁術呂布列傳第六十五》",
+          "reason": "論曰後半（地廣驕尊、璋閉隘養力而遽輸利器、羊質虎皮）論劉璋及泛論，與劉焉無關；劉焉覩時方艱、見幾而作句已立摘錄 liuyan-hhs-lun-yiqi-houwang。",
+          "quote": "夫地廣則驕尊之心生，"
+        },
+        {
+          "id": "liuyan-excl-013",
+          "work": "houhanshu",
+          "source": "a03-079",
+          "paragraph": 14,
+          "from": "任安字定祖，廣漢綿竹人也。",
+          "through": "後太尉再辟，除博士，公車徵，皆稱疾不就。",
+          "citation": "《後漢書·卷七十九上·儒林列傳第六十九上 任安傳》",
+          "reason": "任安早年生平（遊太學、學圖讖、時人稱、還家敎授、初仕州郡、太尉再辟不就），與劉焉無關；劉焉表薦句已立摘錄 liuyan-hhs-renan-biaojian。",
+          "quote": "任安字定祖，廣漢綿竹人也。"
+        },
+        {
+          "id": "liuyan-excl-014",
+          "work": "houhanshu",
+          "source": "a03-079",
+          "paragraph": 14,
+          "from": "年七十九，建安七年，卒于家。",
+          "through": "年七十九，建安七年，卒于家。",
+          "citation": "《後漢書·卷七十九上·儒林列傳第六十九上 任安傳》",
+          "reason": "任安卒年句，與劉焉無關。",
+          "quote": "年七十九，建安七年，卒于家。"
+        },
+        {
+          "id": "liuyan-excl-015",
+          "work": "houhanshu",
+          "source": "a03-082b-ahcb",
+          "paragraph": 16,
+          "from": "靈帝時，大將軍何進薦扶，徵拜侍中，甚見器重。",
+          "through": "靈帝時，大將軍何進薦扶，徵拜侍中，甚見器重。",
+          "citation": "《後漢書·卷八十二下·方術列傳第七十二下 董扶傳》",
+          "reason": "董扶早年受薦拜侍中事，與劉焉無關；扶私謂太常劉焉天子氣句已立摘錄 liuyan-hhs-fangshu-tianziqi。",
+          "quote": "靈帝時，大將軍何進薦扶，徵拜侍中，甚見器重。"
+        },
+        {
+          "id": "liuyan-excl-016",
+          "work": "houhanshu",
+          "source": "a03-082b-ahcb",
+          "paragraph": 16,
+          "from": "去後一歲，帝崩，天下大亂，乃去官還家。",
+          "through": "年八十二卒。",
+          "citation": "《後漢書·卷八十二下·方術列傳第七十二下 董扶傳》",
+          "reason": "董扶去官還家、卒年事，與劉焉無關。",
+          "quote": "去後一歲，帝崩，天下大亂，乃去官還家。"
+        },
+        {
+          "id": "liuyan-excl-017",
+          "work": "houhanshu",
+          "source": "a03-104",
+          "paragraph": 25,
+          "from": "獻帝初平元年八月，霸橋災。",
+          "through": "其後三年，董卓見殺。",
+          "citation": "《後漢書·志第十四‧五行二》",
+          "reason": "初平元年霸橋災、董卓見殺紀事，與劉焉無關；臣昭案引劉焉傳天火句已立摘錄 liuyan-hhs-wuxing-xingping-huo。",
+          "quote": "獻帝初平元年八月，霸橋災。"
         }
       ],
       "unresolved": []
