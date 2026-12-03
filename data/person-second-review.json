@@ -223737,17 +223737,17 @@
           "source": "a04-031",
           "paragraph": 3,
           "from": "州大吏趙韙等貪璋溫仁",
-          "through": "領益州牧",
-          "citation": "《三國志·蜀書一 劉二牧傳》"
+          "through": "率衆擊劉表。",
+          "citation": "《三國志·蜀書一 劉二牧傳 劉焉傳》"
         },
         {
           "id": "liuzhang-sgz-zhanglu-chou",
           "work": "sanguozhi",
           "source": "a04-031",
           "paragraph": 4,
-          "from": "璋殺魯母及弟",
-          "through": "數為所破",
-          "citation": "《三國志·蜀書一 劉二牧傳》"
+          "from": "璋，字季玉，旣襲焉位，而張魯稍驕恣，不承順璋，璋殺魯母及弟，遂為讎敵。",
+          "through": "璋累遣龐羲等攻魯，數為所破。",
+          "citation": "《三國志·蜀書一 劉二牧傳 劉焉傳》"
         },
         {
           "id": "liuzhang-sgz-kaicheng-chujiang",
@@ -223755,8 +223755,8 @@
           "source": "a04-031",
           "paragraph": 5,
           "from": "璋言：「父子在州二十餘年",
-          "through": "盡歸其財物、故佩振威將軍印綬",
-          "citation": "《三國志·蜀書一 劉二牧傳》"
+          "through": "盡歸其財物、故佩振威將軍印綬。",
+          "citation": "《三國志·蜀書一 劉二牧傳 劉焉傳》"
         },
         {
           "id": "liuzhang-sgz-erzi-wushu",
@@ -223811,6 +223811,96 @@
           "from": "蜀志曰：「先主遷璋于公安南，猶佩振威將軍",
           "through": "留住秭歸。」",
           "citation": "《後漢書·列傳六十五 劉焉袁術呂布列傳 劉焉傳》（注引蜀志）"
+        },
+        {
+          "id": "liuzhang-sgz-yingxiongji-xiaoyu",
+          "work": "peizhu",
+          "source": "a04-031",
+          "paragraph": 3,
+          "from": "英雄記曰：範父焉為益州牧，董卓所徵發，皆不至。",
+          "through": "焉留璋不遣。",
+          "citation": "《三國志·蜀書一 劉二牧傳 劉焉傳》裴松之注引《英雄記》"
+        },
+        {
+          "id": "liuzhang-sgz-dianlue-liuzhang",
+          "work": "peizhu",
+          "source": "a04-031",
+          "paragraph": 3,
+          "from": "典略曰：時璋為奉車都尉，在京師。",
+          "through": "於是收誕行刑。",
+          "citation": "《三國志·蜀書一 劉二牧傳 劉焉傳》裴松之注引《典略》"
+        },
+        {
+          "id": "liuzhang-sgz-yingxiongji-zhangdai",
+          "work": "peizhu",
+          "source": "a04-031",
+          "paragraph": 3,
+          "from": "英雄記曰：焉死，子璋代為刺史。",
+          "through": "上蠢，下如振反。",
+          "citation": "《三國志·蜀書一 劉二牧傳 劉焉傳》裴松之注引《英雄記》"
+        },
+        {
+          "id": "liuzhang-sgz-yingxiongji-pangxi",
+          "work": "peizhu",
+          "source": "a04-031",
+          "paragraph": 4,
+          "from": "英雄記曰：龐羲與璋有舊，又免璋諸子於難，故璋厚德羲，以羲為巴西太守，遂專權勢。",
+          "through": "皆由璋明斷少而外言入故也。",
+          "citation": "《三國志·蜀書一 劉二牧傳 劉焉傳》裴松之注引《英雄記》"
+        },
+        {
+          "id": "liuzhang-sgz-yingxiongji-dongzhou",
+          "work": "peizhu",
+          "source": "a04-031",
+          "paragraph": 4,
+          "from": "英雄記曰：先是，南陽、三輔人流入益州數萬家，收以為兵，名曰東州兵。",
+          "through": "斬韙。",
+          "citation": "《三國志·蜀書一 劉二牧傳 劉焉傳》裴松之注引《英雄記》"
+        },
+        {
+          "id": "liuzhang-sgz-xiandichunqiu-niudan",
+          "work": "peizhu",
+          "source": "a04-031",
+          "paragraph": 4,
+          "from": "漢獻帝春秋曰：漢朝聞益州亂，遣五官中郎將牛亶為益州刺史；徵璋為卿，不至。",
+          "through": "瑁狂疾物故。",
+          "citation": "《三國志·蜀書一 劉二牧傳 劉焉傳》裴松之注引《漢獻帝春秋》"
+        },
+        {
+          "id": "liuzhang-sgz-songzhian-wugu",
+          "work": "peizhu",
+          "source": "a04-031",
+          "paragraph": 4,
+          "from": "臣松之案：魏臺訪「物故」之義，高堂隆荅曰：「聞之先師：物，無也；故，事也；言無復所能於事也。」",
+          "through": "然後分別。",
+          "citation": "《三國志·蜀書一 劉二牧傳 劉焉傳》裴松之注"
+        },
+        {
+          "id": "liuzhang-sgz-wushu-zisong",
+          "work": "peizhu",
+          "source": "a04-031",
+          "paragraph": 4,
+          "from": "吳書曰：璋以米二十萬斛，騎千匹，車千乘，繒絮錦帛，以資送劉備。",
+          "through": "吳書曰：璋以米二十萬斛，騎千匹，車千乘，繒絮錦帛，以資送劉備。",
+          "citation": "《三國志·蜀書一 劉二牧傳 劉焉傳》裴松之注引《吳書》"
+        },
+        {
+          "id": "liuzhang-sgz-xianzhu-weicheng",
+          "work": "sanguozhi",
+          "source": "a04-031",
+          "paragraph": 5,
+          "from": "明年，先主至葭萌，還兵南向，所在皆克。",
+          "through": "吏民咸欲死戰。",
+          "citation": "《三國志·蜀書一 劉二牧傳 劉焉傳》"
+        },
+        {
+          "id": "liuzhang-sgz-sunquan-yizhoumu",
+          "work": "sanguozhi",
+          "source": "a04-031",
+          "paragraph": 5,
+          "from": "孫權殺關羽，取荊州，以璋為益州牧，駐秭歸。",
+          "through": "後疾終於家。",
+          "citation": "《三國志·蜀書一 劉二牧傳 劉焉傳》"
         }
       ],
       "exclusions": [
@@ -224296,6 +224386,72 @@
           "citation": "《三國志·魏書一·武帝紀》",
           "reason": "十二月公自南鄭還留夏侯淵屯漢中、是行也侍中王粲作五言詩以美其事：還軍與王粲詩事，無劉璋字。",
           "quote": "十二月，公自南鄭還，留夏侯淵屯漢中。是行"
+        },
+        {
+          "id": "liuzhang-excl-weikai-zaonian",
+          "work": "sanguozhi",
+          "source": "a04-021",
+          "paragraph": 17,
+          "from": "衞覬字伯儒，河東安邑人也。",
+          "through": "關中諸將又中立。",
+          "citation": "《三國志·魏書二十一 王衛二劉傅傳 衛覬傳》",
+          "reason": "衞覬早年事，零劉璋提及，整塊排除。",
+          "quote": "衞覬字伯儒，河東安邑人也。"
+        },
+        {
+          "id": "liuzhang-excl-weikai-guanzhong",
+          "work": "sanguozhi",
+          "source": "a04-021",
+          "paragraph": 17,
+          "from": "至長安，道路不通，覬不得進，遂留鎮關中。",
+          "through": "稍遷尚書。",
+          "citation": "《三國志·魏書二十一 王衛二劉傅傳 衛覬傳》",
+          "reason": "衞覬關中／鹽官／鍾繇事，零劉璋提及，整塊排除。",
+          "quote": "至長安，道路不通，覬不得進，遂留鎮關中。"
+        },
+        {
+          "id": "liuzhang-excl-weikai-weishu",
+          "work": "peizhu",
+          "source": "a04-021",
+          "paragraph": 17,
+          "from": "魏書曰：初，漢朝遷移，臺閣舊事散亂。",
+          "through": "封陽吉亭侯。",
+          "citation": "《三國志·魏書二十一 王衛二劉傅傳 衛覬傳》裴松之注引《魏書》",
+          "reason": "魏書曰注，衞覬事，零劉璋提及，依 p0022 batch8 判例整塊排除。",
+          "quote": "魏書曰：初，漢朝遷移，臺閣舊事散亂。"
+        },
+        {
+          "id": "liuzhang-excl-liuyan-chengyu",
+          "work": "sanguozhi",
+          "source": "a04-031",
+          "paragraph": 3,
+          "from": "焉意漸盛，造作乘輿車具千餘乘。",
+          "through": "皆從獻帝在長安，",
+          "citation": "《三國志·蜀書一 劉二牧傳 劉焉傳》",
+          "reason": "主文為劉焉事（造乘輿車具、劉表表上焉），劉璋僅於三子官列中一見其官（奉車都尉），無生平事實；其在長安任職見於隨後英雄記／典略注摘錄。",
+          "quote": "焉意漸盛，造作乘輿車具千餘乘。"
+        },
+        {
+          "id": "liuzhang-excl-yingxiongji-fanmateng",
+          "work": "peizhu",
+          "source": "a04-031",
+          "paragraph": 3,
+          "from": "英雄記曰：範從長安亡之馬騰營，從焉求兵。",
+          "through": "興平元年，癕疽發背而卒。",
+          "citation": "《三國志·蜀書一 劉二牧傳 劉焉傳》裴松之注引《英雄記》",
+          "reason": "英雄記曰注，範亡馬騰營／焉被天火／焉死事，零劉璋提及，整塊排除。",
+          "quote": "英雄記曰：範從長安亡之馬騰營，從焉求兵。"
+        },
+        {
+          "id": "liuzhang-excl-zhanglu-baxi",
+          "work": "sanguozhi",
+          "source": "a04-031",
+          "paragraph": 4,
+          "from": "魯部曲多在巴西，故以羲為巴西太守，領兵禦魯。",
+          "through": "魯部曲多在巴西，故以羲為巴西太守，領兵禦魯。",
+          "citation": "《三國志·蜀書一 劉二牧傳 劉焉傳》",
+          "reason": "張魯部曲在巴西、龐羲為巴西太守事，零劉璋提及，整塊排除。",
+          "quote": "魯部曲多在巴西，故以羲為巴西太守，領兵禦魯。"
         }
       ],
       "unresolved": []
