@@ -221987,7 +221987,7 @@
           "paragraph": 36,
           "from": "曾孫商，益州牧劉焉以為蜀郡太守",
           "through": "有治聲。",
-          "citation": "《後漢書·卷三十一·列傳第二十一》"
+          "citation": "《後漢書·王堂傳》"
         },
         {
           "id": "liuyan-hhs-fangshu-tianziqi",
@@ -222131,7 +222131,7 @@
           "paragraph": 1,
           "from": "劉焉字君郎",
           "through": "稍遷南陽太守、宗正、太常。",
-          "citation": "《後漢書·卷七十五·列傳第六十五》"
+          "citation": "《後漢書·劉焉傳》"
         },
         {
           "id": "liuyan-hhs-lun-yiqi-houwang",
@@ -222269,6 +222269,94 @@
           "term": "劉焉",
           "quote": "用州牧劉焉談調之末",
           "reason": "僅以祝元靈與劉焉談笑為背景提及，無劉焉生平事實，排除。"
+        },
+        {
+          "id": "liuyan-excl-004",
+          "work": "houhanshu",
+          "source": "a03-009",
+          "paragraph": 7,
+          "from": "興平元年春正月辛酉，大赦天下，改元興平。",
+          "through": "左中郎將劉範、前益州刺史种劭戰歿。",
+          "citation": "《後漢書·孝獻帝紀》",
+          "reason": "興平元年春正月至三月紀事（改元、追尊皇妣、改葬、耕藉田）與劉焉無關；末句韓遂馬騰戰長平觀、劉範种劭戰歿為其子劉範事（依辨人規則與劉焉嚴格區分），謀襲長安事件之劉焉維度已見袁宏紀曰摘錄 liuyan-hhs-xingping-194。",
+          "quote": "興平元年春正月辛酉，大赦天下，改元興平。"
+        },
+        {
+          "id": "liuyan-excl-005",
+          "work": "houhanshu",
+          "source": "a03-009",
+          "paragraph": 7,
+          "from": "前書音義曰：「長平，阪名也，",
+          "through": "今涇水南原眭城是也。」",
+          "citation": "《後漢書·孝獻帝紀》",
+          "reason": "前書音義曰注：釋長平阪名地望，與劉焉無關；所注正文未摘錄。",
+          "quote": "前書音義曰：「長平，阪名也，"
+        },
+        {
+          "id": "liuyan-excl-006",
+          "work": "houhanshu",
+          "source": "a03-009",
+          "paragraph": 7,
+          "from": "夏六月丙子，分涼州河西四郡為廱州。",
+          "through": "帝疑賦卹有虛，乃親於御坐前量試作糜，乃知非實，",
+          "citation": "《後漢書·孝獻帝紀》",
+          "reason": "興平元年夏秋紀事（分涼州為廱州、地震日食大蝗、太尉更易、三輔大旱人相食、侯汶糜粥事起）與劉焉無關；末句止於逗號，逗號為袁宏紀曰注塊插入前的分隔，句之收束在注後紀文「使侍中劉艾出讓有司。」（同 yuanshu-excl-xunyu-fengying-du-xu 例）。",
+          "quote": "夏六月丙子，分涼州河西四郡為廱州。"
+        },
+        {
+          "id": "liuyan-excl-007",
+          "work": "houhanshu",
+          "source": "a03-009",
+          "paragraph": 7,
+          "from": "袁宏紀曰：「時勑侍中劉艾取米豆五升於御前作糜，得滿三盂，",
+          "through": "於是詔尚書曰：『米豆五升，得糜三盂，而人委頓，何也？』」",
+          "citation": "《後漢書·孝獻帝紀》",
+          "reason": "袁宏紀曰注：侯汶糜粥虛實、劉艾御前作糜事，與劉焉無關；所注正文未摘錄。",
+          "quote": "袁宏紀曰：「時勑侍中劉艾取米豆五升於御前作糜，得滿三盂，"
+        },
+        {
+          "id": "liuyan-excl-008",
+          "work": "houhanshu",
+          "source": "a03-009",
+          "paragraph": 7,
+          "from": "使侍中劉艾出讓有司。",
+          "through": "孫策遂據江東。",
+          "citation": "《後漢書·孝獻帝紀》",
+          "reason": "紀文續句（劉艾出讓有司、侯汶考實杖五十、馮翊羌叛、司徒更易、長安市門自壞、分安定扶風為新平郡、劉繇袁術孫策戰曲阿）與劉焉無關。",
+          "quote": "使侍中劉艾出讓有司。"
+        },
+        {
+          "id": "liuyan-excl-009",
+          "work": "houhanshu",
+          "source": "a03-009",
+          "paragraph": 7,
+          "from": "吳志曰：「孫策旣破繇，遂度兵據會稽，",
+          "through": "策自領會稽太守。」",
+          "citation": "《後漢書·孝獻帝紀》",
+          "reason": "吳志曰注：孫策破劉繇、度兵據會稽、自領會稽太守，與劉焉無關；所注正文（孫策遂據江東）未摘錄。",
+          "quote": "吳志曰：「孫策旣破繇，遂度兵據會稽，"
+        },
+        {
+          "id": "liuyan-excl-010",
+          "work": "houhanshu",
+          "source": "a03-009",
+          "paragraph": 7,
+          "from": "太傅馬日磾薨于壽春。",
+          "through": "壽春，縣名，屬九江郡，今壽春縣也。",
+          "citation": "《後漢書·孝獻帝紀》",
+          "reason": "紀文末句：太傅馬日磾薨于壽春及其地望注，與劉焉無關。",
+          "quote": "太傅馬日磾薨于壽春。"
+        },
+        {
+          "id": "liuyan-excl-011",
+          "work": "houhanshu",
+          "source": "a03-031",
+          "paragraph": 36,
+          "from": "年八十六卒。",
+          "through": "子稺，清行不仕。",
+          "citation": "《後漢書·王堂傳》",
+          "reason": "王堂卒年八十六、遺令薄斂瓦棺以葬、子稺清行不仕，與劉焉無關；劉焉僅見於後句曾孫商為蜀郡太守（已立摘錄 liuyan-hhs-shujun-taishou）。",
+          "quote": "年八十六卒。"
         }
       ],
       "unresolved": []
