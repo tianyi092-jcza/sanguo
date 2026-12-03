@@ -223116,7 +223116,8 @@
         "本輪收尾：共錄摘錄 72 條（《三國志》51 條、《後漢書》6 條、《華陽國志》11 條、《晉書》4 條），排除 6 條（《華陽國志》5 條、《晉書》1 條），未解決 0 條；向量候選已窮盡（以最新 covered 重跑 retrieve，候選 0 段）。",
         "本傳補齊：核對《三國志》劉二牧傳 a04-031 全 8 段，含「璋」者為第 3、4、5、6 段及評曰第 7 段，皆已覆蓋；第 0 段為篇名行，第 1、2 段純述其父劉焉事、全段無「璋」字，未硬湊無關段落。",
         "辨人：劉璋字季玉，劉焉子；與父劉焉、兄劉範等及同卷劉焉傳人物嚴格區分；單字「璋」須確認確指本人，劉焉段落不錄入劉璋名下。",
-        "生平繫年：襲父位為益州牧，與張魯結讎、累遣龐羲等攻魯不克；後迎劉備入蜀，備還兵南向，建安十九年圍成都數十日，璋出降，徙荊州；二子之後分在吳、蜀。"
+        "生平繫年：襲父位為益州牧，與張魯結讎、累遣龐羲等攻魯不克；後迎劉備入蜀，備還兵南向，建安十九年圍成都數十日，璋出降，徙荊州；二子之後分在吳、蜀。",
+        "層塊法回補完成（2026-12-03）：78 段全數核銷（《三國志》《後漢書》《華陽國志》《晉書》已覆蓋段落，向量候選 0 段），摘錄 72→115（+43）、排除 6→249（+243）；全量自查通過（78 段平鋪 0 缺口，唯換行符／U+3000 塊間分隔符豁免；引號配對，6 組跨 span 長引文合驗成對；字「季玉」見於摘錄 liuzhang-sgz-zhanglu-chou）；D1 已同步 115 行、生產 API 已核。"
       ],
       "excerpts": [
         {
@@ -224161,9 +224162,11 @@
           "work": "huayang",
           "source": "a06-012",
           "paragraph": 28,
-          "term": "劉璋",
           "quote": "忠謀從事鄭度(綿竹人也見劉璋傳)",
-          "reason": "華陽國志卷十二人物表僅以「見劉璋傳」注鄭度出處，未載劉璋本人事實，排除。"
+          "reason": "華陽國志卷十二人物表僅以「見劉璋傳」注鄭度出處，未載劉璋本人事實，排除。舊 QO 排除轉 span 排除（from＝quote，刪 term 字段）。",
+          "from": "忠謀從事鄭度(綿竹人也見劉璋傳)",
+          "through": "忠謀從事鄭度(綿竹人也見劉璋傳)",
+          "citation": "《華陽國志》卷十二·四部叢刊本"
         },
         {
           "id": "liuzhang-excl-jinshu-murongzhen",
@@ -224214,9 +224217,11 @@
           "work": "huayang",
           "source": "a06-012",
           "paragraph": 29,
-          "term": "劉璋",
           "quote": "忠烈從事王累(新都人也見劉璋傳)",
-          "reason": "華陽國志卷十二人物表僅以「見劉璋傳」注王累出處，兼以「劉氏世及二牧時」繫年，未載劉璋本人事實，排除。"
+          "reason": "華陽國志卷十二人物表僅以「見劉璋傳」注王累出處，兼以「劉氏世及二牧時」繫年，未載劉璋本人事實，排除。舊 QO 排除轉 span 排除（from＝quote，刪 term 字段）。",
+          "from": "忠烈從事王累(新都人也見劉璋傳)",
+          "through": "忠烈從事王累(新都人也見劉璋傳)",
+          "citation": "《華陽國志》卷十二·四部叢刊本"
         },
         {
           "id": "liuzhang-excl-hhs-han-214",
@@ -226670,6 +226675,226 @@
           "quote": "王化字伯逺廣漢郪人也漢将作大匠王堂後也祖",
           "citation": "《華陽國志》卷十一·四部叢刊本",
           "reason": "王化家世首句（廣漢郪人、漢將作大匠王堂之後、祖父字文表），零劉璋提及，整條排除。"
+        },
+        {
+          "id": "liuzhang-excl-huayang-zhougan-pengxie-gupu",
+          "work": "huayang",
+          "source": "a06-012",
+          "paragraph": 28,
+          "from": "周幹(廣漢人)彭勰(廣漢人)古朴(右三人儒學文才見蜀志及王啇傳/廣漢人)",
+          "through": "周幹(廣漢人)彭勰(廣漢人)古朴(右三人儒學文才見蜀志及王啇傳/廣漢人)",
+          "quote": "周幹(廣漢人)彭勰(廣漢人)古朴(右三人儒學文才見蜀志及王啇傳/廣漢人)",
+          "citation": "《華陽國志》卷十二·四部叢刊本",
+          "reason": "周幹、彭勰、古朴三人儒學文才（見蜀志及王啇傳），零劉璋提及，整條排除。"
+        },
+        {
+          "id": "liuzhang-excl-huayang-guoyu-fangshu",
+          "work": "huayang",
+          "source": "a06-012",
+          "paragraph": 28,
+          "from": "方術太醫丞郭玉字通直",
+          "through": "方術太醫丞郭玉字通直",
+          "quote": "方術太醫丞郭玉字通直",
+          "citation": "《華陽國志》卷十二·四部叢刊本",
+          "reason": "郭玉方術、太醫丞事，零劉璋提及，整條排除。"
+        },
+        {
+          "id": "liuzhang-excl-huayang-you-wushier-ren",
+          "work": "huayang",
+          "source": "a06-012",
+          "paragraph": 28,
+          "from": "右五十二人馳名漢丗",
+          "through": "右五十二人馳名漢丗",
+          "quote": "右五十二人馳名漢丗",
+          "citation": "《華陽國志》卷十二·四部叢刊本",
+          "reason": "右五十二人馳名漢丗，卷末小結句，零劉璋提及，整條排除。"
+        },
+        {
+          "id": "liuzhang-excl-huayang-lichao-biejia",
+          "work": "huayang",
+          "source": "a06-012",
+          "paragraph": 28,
+          "from": "别駕從事李朝字永南(郪人也)",
+          "through": "别駕從事李朝字永南(郪人也)",
+          "quote": "别駕從事李朝字永南(郪人也)",
+          "citation": "《華陽國志》卷十二·四部叢刊本",
+          "reason": "李朝别駕從事事，零劉璋提及，整條排除。"
+        },
+        {
+          "id": "liuzhang-excl-huayang-lishao-xicao",
+          "work": "huayang",
+          "source": "a06-012",
+          "paragraph": 28,
+          "from": "丞相西曺掾李邵字偉南(朝弟也)",
+          "through": "丞相西曺掾李邵字偉南(朝弟也)",
+          "quote": "丞相西曺掾李邵字偉南(朝弟也)",
+          "citation": "《華陽國志》卷十二·四部叢刊本",
+          "reason": "李邵丞相西曺掾事（朝弟），零劉璋提及，整條排除。"
+        },
+        {
+          "id": "liuzhang-excl-huayang-qinmi-danong",
+          "work": "huayang",
+          "source": "a06-012",
+          "paragraph": 28,
+          "from": "文才大司農秦宓字子敕(綿竹也)",
+          "through": "文才大司農秦宓字子敕(綿竹也)",
+          "quote": "文才大司農秦宓字子敕(綿竹也)",
+          "citation": "《華陽國志》卷十二·四部叢刊本",
+          "reason": "秦宓大司農事，零劉璋提及，整條排除。"
+        },
+        {
+          "id": "liuzhang-excl-huayang-wangshiyi-yizhou",
+          "work": "huayang",
+          "source": "a06-012",
+          "paragraph": 28,
+          "from": "益州太守王士義字彊(郪人王祐從弟也)",
+          "through": "益州太守王士義字彊(郪人王祐從弟也)",
+          "quote": "益州太守王士義字彊(郪人王祐從弟也)",
+          "citation": "《華陽國志》卷十二·四部叢刊本",
+          "reason": "王士義益州太守事，零劉璋提及，整條排除。"
+        },
+        {
+          "id": "liuzhang-excl-huayang-wangfu-guoshang",
+          "work": "huayang",
+          "source": "a06-012",
+          "paragraph": 28,
+          "from": "别駕從事王甫字國山(文表弟也)",
+          "through": "别駕從事王甫字國山(文表弟也)",
+          "quote": "别駕從事王甫字國山(文表弟也)",
+          "citation": "《華陽國志》卷十二·四部叢刊本",
+          "reason": "王甫别駕從事事，零劉璋提及，整條排除。"
+        },
+        {
+          "id": "liuzhang-excl-huayang-tancheng-tejin",
+          "work": "huayang",
+          "source": "a06-012",
+          "paragraph": 28,
+          "from": "優㳺特進太常關内侯鐔承字公文(郪人)",
+          "through": "優㳺特進太常關内侯鐔承字公文(郪人)",
+          "quote": "優㳺特進太常關内侯鐔承字公文(郪人)",
+          "citation": "《華陽國志》卷十二·四部叢刊本",
+          "reason": "鐔承特進太常關内侯事，零劉璋提及，整條排除。"
+        },
+        {
+          "id": "liuzhang-excl-huayang-pengyang-jiangyang",
+          "work": "huayang",
+          "source": "a06-012",
+          "paragraph": 28,
+          "from": "才雋江陽太守彭羕字年(廣漢人)",
+          "through": "才雋江陽太守彭羕字年(廣漢人)",
+          "quote": "才雋江陽太守彭羕字年(廣漢人)",
+          "citation": "《華陽國志》卷十二·四部叢刊本",
+          "reason": "彭羕才雋、江陽太守事，零劉璋提及；其在劉璋時事已見《三國志·彭羕傳》摘錄，整條排除。"
+        },
+        {
+          "id": "liuzhang-excl-huayang-you-jiuren-liushi",
+          "work": "huayang",
+          "source": "a06-012",
+          "paragraph": 29,
+          "from": "右九人在劉氏丗及二牧時",
+          "through": "右九人在劉氏丗及二牧時",
+          "quote": "右九人在劉氏丗及二牧時",
+          "citation": "《華陽國志》卷十二·四部叢刊本",
+          "reason": "右九人在劉氏丗及二牧時，卷末小結句（「二牧」指劉焉、劉璋父子，僅作繫年），未載劉璋本人事實，整條排除。"
+        },
+        {
+          "id": "liuzhang-excl-huayang-renan-mu-yao",
+          "work": "huayang",
+          "source": "a06-012",
+          "paragraph": 29,
+          "from": "聘士任安母姚(綿竹人也)",
+          "through": "聘士任安母姚(綿竹人也)",
+          "quote": "聘士任安母姚(綿竹人也)",
+          "citation": "《華陽國志》卷十二·四部叢刊本",
+          "reason": "任安母姚事，零劉璋提及，整條排除。"
+        },
+        {
+          "id": "liuzhang-excl-huayang-jiangshi-qi-pangxing",
+          "work": "huayang",
+          "source": "a06-012",
+          "paragraph": 29,
+          "from": "姜詩妻龎行(雒人也)",
+          "through": "姜詩妻龎行(雒人也)",
+          "quote": "姜詩妻龎行(雒人也)",
+          "citation": "《華陽國志》卷十二·四部叢刊本",
+          "reason": "姜詩妻龎行事，零劉璋提及，整條排除。"
+        },
+        {
+          "id": "liuzhang-excl-huayang-jiangpin-yijiu",
+          "work": "huayang",
+          "source": "a06-012",
+          "paragraph": 29,
+          "from": "姜嬪字義舊(綿竹也狄道長姜穆女司馬雅妻)",
+          "through": "姜嬪字義舊(綿竹也狄道長姜穆女司馬雅妻)",
+          "quote": "姜嬪字義舊(綿竹也狄道長姜穆女司馬雅妻)",
+          "citation": "《華陽國志》卷十二·四部叢刊本",
+          "reason": "姜嬪義舊事，零劉璋提及，整條排除。"
+        },
+        {
+          "id": "liuzhang-excl-huayang-liaobo-qi-yinjipei",
+          "work": "huayang",
+          "source": "a06-012",
+          "paragraph": 29,
+          "from": "廖伯妻殷紀配(廣漢人也)",
+          "through": "廖伯妻殷紀配(廣漢人也)",
+          "quote": "廖伯妻殷紀配(廣漢人也)",
+          "citation": "《華陽國志》卷十二·四部叢刊本",
+          "reason": "廖伯妻殷紀配事，零劉璋提及，整條排除。"
+        },
+        {
+          "id": "liuzhang-excl-huayang-bianjing-qi-wanghe",
+          "work": "huayang",
+          "source": "a06-012",
+          "paragraph": 29,
+          "from": "便敬妻王和(新)",
+          "through": "便敬妻王和(新)",
+          "quote": "便敬妻王和(新)",
+          "citation": "《華陽國志》卷十二·四部叢刊本",
+          "reason": "便敬妻王和事，零劉璋提及，整條排除。"
+        },
+        {
+          "id": "liuzhang-excl-huayang-lier-qi-jine",
+          "work": "huayang",
+          "source": "a06-012",
+          "paragraph": 29,
+          "from": "李珥妻進娥(郪人李氏女馮季宰妻也)",
+          "through": "李珥妻進娥(郪人李氏女馮季宰妻也)",
+          "quote": "李珥妻進娥(郪人李氏女馮季宰妻也)",
+          "citation": "《華陽國志》卷十二·四部叢刊本",
+          "reason": "李珥妻進娥事，零劉璋提及，整條排除。"
+        },
+        {
+          "id": "liuzhang-excl-huayang-wangfu-pengfei",
+          "work": "huayang",
+          "source": "a06-012",
+          "paragraph": 29,
+          "from": "王輔妻彭非(廣漢人也)",
+          "through": "王輔妻彭非(廣漢人也)",
+          "quote": "王輔妻彭非(廣漢人也)",
+          "citation": "《華陽國志》卷十二·四部叢刊本",
+          "reason": "王輔妻彭非事，零劉璋提及，整條排除。"
+        },
+        {
+          "id": "liuzhang-excl-huayang-liping-zhengliu",
+          "work": "huayang",
+          "source": "a06-012",
+          "paragraph": 29,
+          "from": "李平字正流(廣漢李元女楊文妻)",
+          "through": "李平字正流(廣漢李元女楊文妻)",
+          "quote": "李平字正流(廣漢李元女楊文妻)",
+          "citation": "《華陽國志》卷十二·四部叢刊本",
+          "reason": "李平字正流事，零劉璋提及，整條排除。"
+        },
+        {
+          "id": "liuzhang-excl-huayang-yuanzhi-qi-xiangwu",
+          "work": "huayang",
+          "source": "a06-012",
+          "paragraph": 29,
+          "from": "袁稚妻相烏(德陽人也)",
+          "through": "袁稚妻相烏(德陽人也)",
+          "quote": "袁稚妻相烏(德陽人也)",
+          "citation": "《華陽國志》卷十二·四部叢刊本",
+          "reason": "袁稚妻相烏事，零劉璋提及，整條排除。"
         }
       ],
       "unresolved": []
