@@ -223665,7 +223665,7 @@
           "source": "a04-041",
           "paragraph": 1,
           "from": "先主自葭萌南還襲劉璋",
-          "through": "留峻守葭萌城",
+          "through": "留峻守葭萌城。",
           "citation": "《三國志·蜀書十一 霍王向張楊費傳第十一 霍峻傳》"
         },
         {
@@ -223674,7 +223674,7 @@
           "source": "a04-041",
           "paragraph": 4,
           "from": "劉璋時入蜀",
-          "through": "為梓潼令",
+          "through": "為梓潼令。",
           "citation": "《三國志·蜀書十一 霍王向張楊費傳第十一 王連傳》"
         },
         {
@@ -224036,6 +224036,15 @@
           "from": "零陵先賢傳曰：巴入交阯，更姓為張。",
           "through": "」主簿請自送至州，見益州牧劉璋，璋父焉昔為巴父祥所舉孝廉，見巴驚喜，每大事輒以咨訪。",
           "citation": "《三國志·蜀書九 劉巴傳》裴松之注引《零陵先賢傳》"
+        },
+        {
+          "id": "liuzhang-sgz-huojun-zhangjiang-weigong",
+          "work": "sanguozhi",
+          "source": "a04-041",
+          "paragraph": 1,
+          "from": "後璋將扶禁、向存等帥萬餘人由閬水上，攻圍峻，且一年，不能下。",
+          "through": "峻城中兵纔數百人，伺其怠隙，選精銳出擊，大破之，即斬存首。",
+          "citation": "《三國志·蜀書十一 霍王向張楊費傳第十一 霍峻傳》"
         }
       ],
       "exclusions": [
@@ -225269,6 +225278,94 @@
           "quote": "建安十八年，署嚴為護軍，拒先主於緜竹。",
           "citation": "《三國志·蜀書十 劉彭廖李劉魏楊傳第十 李嚴傳》",
           "reason": "李嚴建安十八年護軍拒先主於緜竹、率衆降、為犍為太守、討馬秦高勝、救新道、加輔漢將軍事，零劉璋提及，整塊排除。"
+        },
+        {
+          "id": "liuzhang-excl-huojun-zaonian",
+          "work": "sanguozhi",
+          "source": "a04-041",
+          "paragraph": 1,
+          "from": "霍峻字仲邈，南郡枝江人也。",
+          "through": "表卒，峻率衆歸先主，先主以峻為中郎將。",
+          "citation": "《三國志·蜀書十一 霍王向張楊費傳第十一 霍峻傳》",
+          "reason": "霍峻傳正文，峻字仲邈、兄篤部曲、劉表令攝衆、歸先主為中郎將事，段內無「璋」字，整塊排除。",
+          "quote": "霍峻字仲邈，南郡枝江人也。"
+        },
+        {
+          "id": "liuzhang-excl-huojun-yangbo-youjun",
+          "work": "sanguozhi",
+          "source": "a04-041",
+          "paragraph": 1,
+          "from": "張魯遣將楊帛誘峻，求共守城，峻曰：「小人頭可得，城不可得。」",
+          "through": "帛乃退去。",
+          "citation": "《三國志·蜀書十一 霍王向張楊費傳第十一 霍峻傳》",
+          "reason": "霍峻傳正文，張魯遣楊帛誘峻、峻拒守、帛退去事，段內無「璋」字，整塊排除。",
+          "quote": "張魯遣將楊帛誘峻，求共守城，峻曰：「小人頭可得，城不可得。」"
+        },
+        {
+          "id": "liuzhang-excl-huojun-dingshu-yihou",
+          "work": "sanguozhi",
+          "source": "a04-041",
+          "paragraph": 1,
+          "from": "先主定蜀，嘉峻之功，乃分廣漢為梓潼郡，以峻為梓潼太守、裨將軍。",
+          "through": "遂親率群僚臨會弔祭，因留宿墓上，當時榮之。",
+          "citation": "《三國志·蜀書十一 霍王向張楊費傳第十一 霍峻傳》",
+          "reason": "霍峻傳正文，先主定蜀嘉峻功、分廣漢為梓潼郡、峻為太守、卒葬成都、亮率僚臨會弔祭事，段內無「璋」字，整塊排除。",
+          "quote": "先主定蜀，嘉峻之功，乃分廣漢為梓潼郡，以峻為梓潼太守、裨將軍。"
+        },
+        {
+          "id": "liuzhang-excl-wanglian-zishi",
+          "work": "sanguozhi",
+          "source": "a04-041",
+          "paragraph": 4,
+          "from": "王連字文儀，南陽人也。",
+          "through": "王連字文儀，南陽人也。",
+          "citation": "《三國志·蜀書十一 霍王向張楊費傳第十一 王連傳》",
+          "reason": "王連傳正文起首，連字文儀、南陽人也，段內無「璋」字，整句排除。",
+          "quote": "王連字文儀，南陽人也。"
+        },
+        {
+          "id": "liuzhang-excl-wanglian-bicheng-yihou",
+          "work": "sanguozhi",
+          "source": "a04-041",
+          "paragraph": 4,
+          "from": "先主起事葭萌，進軍來南，連閉城不降，先主義之，不彊偪也。",
+          "through": "子山嗣，官至江陽太守。",
+          "citation": "《三國志·蜀書十一 霍王向張楊費傳第十一 王連傳》",
+          "reason": "王連傳正文，連閉城不降、成都平定後歷官鹽府、諫亮南征、卒、子山嗣事，段內無「璋」字，整塊排除。",
+          "quote": "先主起事葭萌，進軍來南，連閉城不降，先主義之，不彊偪也。"
+        },
+        {
+          "id": "liuzhang-excl-zhangyi-zishi",
+          "work": "sanguozhi",
+          "source": "a04-041",
+          "paragraph": 9,
+          "from": "張裔字君嗣，蜀郡成都人也。",
+          "through": "汝南許文休入蜀，謂裔幹理敏捷，是中夏鍾元常之倫也。",
+          "citation": "《三國志·蜀書十一 張裔傳》",
+          "reason": "張裔傳正文，裔字君嗣、治公羊春秋、許文休稱裔為鍾元常之倫事，段內無「璋」字，整塊排除。",
+          "quote": "張裔字君嗣，蜀郡成都人也。"
+        },
+        {
+          "id": "liuzhang-excl-zhangyi-bajun-yihou",
+          "work": "sanguozhi",
+          "source": "a04-041",
+          "paragraph": 9,
+          "from": "先主以裔為巴郡太守，還為司金中郎將，典作農戰之器。",
+          "through": "於是遂送裔於權。",
+          "citation": "《三國志·蜀書十一 張裔傳》",
+          "reason": "張裔傳正文，裔為巴郡太守、司金中郎將、益州太守、雍闓假鬼教縛送於權事，段內無「璋」字，整塊排除。",
+          "quote": "先主以裔為巴郡太守，還為司金中郎將，典作農戰之器。"
+        },
+        {
+          "id": "liuzhang-excl-yanghong-dingshu-yihou",
+          "work": "sanguozhi",
+          "source": "a04-041",
+          "paragraph": 13,
+          "from": "先主定蜀，太守李嚴命為功曹。",
+          "through": "頃之，轉為益州治中從事。",
+          "citation": "《三國志·蜀書十一 楊洪傳》",
+          "reason": "楊洪傳正文，洪為李嚴功曹、固諫徙郡治舍、論漢中為益州咽喉、領蜀郡太守、轉治中從事事，段內無「璋」字，整塊排除。",
+          "quote": "先主定蜀，太守李嚴命為功曹。"
         }
       ],
       "unresolved": []
