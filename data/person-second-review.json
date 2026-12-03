@@ -223718,7 +223718,7 @@
           "work": "huayang",
           "source": "a06-010",
           "paragraph": 40,
-          "from": "州牧劉璋辟爲治中試守蜀郡太守",
+          "from": "多聞州牧劉璋辟爲治中試守蜀郡太守",
           "through": "啇勸璋攬竒枝雋甚善",
           "citation": "《華陽國志》卷十·四部叢刊本"
         },
@@ -223728,7 +223728,7 @@
           "source": "a06-010",
           "paragraph": 50,
           "from": "先主自葭萌南攻說牧璋曰",
-          "through": "璋不納",
+          "through": "言雖天亦由\n璋之愚",
           "citation": "《華陽國志》卷十·四部叢刊本"
         },
         {
@@ -224203,9 +224203,11 @@
           "work": "huayang",
           "source": "a06-011",
           "paragraph": 14,
-          "term": "劉璋",
           "quote": "州牧劉璋時爲蜀太守",
-          "reason": "本段主述王化，劉璋僅作其祖父王商任蜀太守時的繫年標記，未載劉璋本人事蹟，排除。"
+          "reason": "本段主述王化家世與治學，劉璋僅見於「州牧劉璋時爲蜀太守」一句、用以標識其祖父任官時代，未載劉璋本人事蹟，整段排除；舊 QO 排除轉 span 排除（from＝quote，刪 term 字段）。",
+          "from": "州牧劉璋時爲蜀太守",
+          "through": "化治毛詩三禮春秋公羊傳郡命功曺州辟從事光",
+          "citation": "《華陽國志》卷十一·四部叢刊本"
         },
         {
           "id": "liuzhang-excl-huayang-wanglei",
@@ -226547,6 +226549,127 @@
           "citation": "《華陽國志》卷八·四部叢刊本",
           "reason": "五月李流降于孫阜、舉兵襲阜、宋岱病卒、雄逼攻尚、雄渡攻殺汶山太守據郫城、流盡移營、三蜀民流迸、徐輿求為汶山太守叛降雄，皆李雄之亂事，無劉璋本人事蹟，排除。末「九」字為下段「九月」首字，段界截句。",
           "quote": "五月李流降于孫阜遣子爲質"
+        },
+        {
+          "id": "liuzhang-excl-huayang-zhaoyi-shenfen",
+          "work": "huayang",
+          "source": "a06-010",
+          "paragraph": 27,
+          "from": "昭儀殉身　昭儀新繁張氏女廣漢朱叔賢妻也賢",
+          "through": "爲郡督郵",
+          "quote": "昭儀殉身　昭儀新繁張氏女廣漢朱叔賢妻也賢",
+          "citation": "《華陽國志》卷十·四部叢刊本",
+          "reason": "昭儀身份背景（新繁張氏女、廣漢朱叔賢妻、賢爲郡督郵），零劉璋提及；其後建安十九年璋逼昭儀自殺事已立摘錄。"
+        },
+        {
+          "id": "liuzhang-excl-huayang-zhaoyi-sanjun-aitan",
+          "work": "huayang",
+          "source": "a06-010",
+          "paragraph": 27,
+          "from": "三軍莫",
+          "through": "不哀歎",
+          "quote": "三軍莫",
+          "citation": "《華陽國志》卷十·四部叢刊本",
+          "reason": "昭儀自殺後三軍哀歎，零劉璋提及，整條排除。"
+        },
+        {
+          "id": "liuzhang-excl-huayang-sanyao-jianling",
+          "work": "huayang",
+          "source": "a06-010",
+          "paragraph": 27,
+          "from": "三姚見靈　廣柔長郫姚超二女姚妣饒未許嫁隨",
+          "through": "郡縣圗象府廷",
+          "quote": "三姚見靈　廣柔長郫姚超二女姚妣饒未許嫁隨",
+          "citation": "《華陽國志》卷十·四部叢刊本",
+          "reason": "三姚見靈事（姚超二女誓不辱自沈水中、見夢告兄），零劉璋提及，整塊排除。"
+        },
+        {
+          "id": "liuzhang-excl-huayang-shinu-zan",
+          "work": "huayang",
+          "source": "a06-010",
+          "paragraph": 27,
+          "from": "峨峨㳤媛表圗銘旌　㳤善媛婉娩也言此十二女",
+          "through": "皆圗像列傳",
+          "quote": "峨峨㳤媛表圗銘旌　㳤善媛婉娩也言此十二女",
+          "citation": "《華陽國志》卷十·四部叢刊本",
+          "reason": "卷末士女讚結句，零劉璋提及，整條排除。"
+        },
+        {
+          "id": "liuzhang-excl-huayang-wangshang-jianzhi",
+          "work": "huayang",
+          "source": "a06-010",
+          "paragraph": 40,
+          "from": "厈捄薦致名士安漢趙韙及陳實盛先墊江龔揚",
+          "through": "又爲嚴李主祠正諸祀典在官一十年而卒",
+          "quote": "厈捄薦致名士安漢趙韙及陳實盛先墊江龔揚",
+          "citation": "《華陽國志》卷十·四部叢刊本",
+          "reason": "其薦致名士、主祠正祀典、在官十年而卒事，零劉璋提及，整塊排除。"
+        },
+        {
+          "id": "liuzhang-excl-huayang-liuchong-shixin",
+          "work": "huayang",
+          "source": "a06-010",
+          "paragraph": 40,
+          "from": "超類㧞萃寔惟世信　劉寵字世信綿竹人也出自",
+          "through": "衣𬞞食儉以爲教居郡九年乘之而還吏人爲之",
+          "quote": "超類㧞萃寔惟世信　劉寵字世信綿竹人也出自",
+          "citation": "《華陽國志》卷十·四部叢刊本",
+          "reason": "劉寵小傳（歷成都、郫、郪、安漢令，遷牂柯太守，居郡九年而還），零劉璋提及，整塊排除；段末截句，句之後半「立銘」在下段 a06-010:41。"
+        },
+        {
+          "id": "liuzhang-excl-huayang-wanglei-ziwen",
+          "work": "huayang",
+          "source": "a06-010",
+          "paragraph": 50,
+          "from": "從事以諫不入乃自刎州門以眀不可",
+          "through": "從事以諫不入乃自刎州門以眀不可",
+          "quote": "從事以諫不入乃自刎州門以眀不可",
+          "citation": "《華陽國志》卷十·四部叢刊本",
+          "reason": "王累諫不納自刎州門事（上段 a06-010:49 王累傳之續），零劉璋提及，整條排除。"
+        },
+        {
+          "id": "liuzhang-excl-huayang-zhengdu-zan",
+          "work": "huayang",
+          "source": "a06-010",
+          "paragraph": 50,
+          "from": "鄭度進䂓忠謀莫受雖云天時抑由人咎　度綿竹",
+          "through": "人也",
+          "quote": "鄭度進䂓忠謀莫受雖云天時抑由人咎　度綿竹",
+          "citation": "《華陽國志》卷十·四部叢刊本",
+          "reason": "鄭度讚句與身份（綿竹人也），零劉璋提及；其後說牧璋建言事已立摘錄。"
+        },
+        {
+          "id": "liuzhang-excl-huayang-pengyang-xiaozhuan",
+          "work": "huayang",
+          "source": "a06-010",
+          "paragraph": 50,
+          "from": "永年負才自喪丗主　彭羕字永年廣漢人有俊才",
+          "through": "難可保勸先主因事誅之",
+          "quote": "永年負才自喪丗主　彭羕字永年廣漢人有俊才",
+          "citation": "《華陽國志》卷十·四部叢刊本",
+          "reason": "彭羕小傳（劉璋時坐事爲徒，及先主入自託、左遷江陽太守、望諸葛亮、勸先主誅之），劉璋僅作「劉璋時」繫年標記，坐事爲徒事已見《三國志·彭羕傳》摘錄，其餘皆彭羕在先主時事，整塊排除。"
+        },
+        {
+          "id": "liuzhang-excl-huayang-heshi-fuzi",
+          "work": "huayang",
+          "source": "a06-011",
+          "paragraph": 14,
+          "from": "亦號夷中　何江陽杜景文何興仁皆爲作傳",
+          "through": "稱當時",
+          "quote": "亦號夷中　何江陽杜景文何興仁皆爲作傳",
+          "citation": "《華陽國志》卷十一·四部叢刊本",
+          "reason": "何氏父子事（長子觀歷南安令、安遠護軍、巴郡太守，次子爲治中從事），零劉璋提及，整段排除。"
+        },
+        {
+          "id": "liuzhang-excl-huayang-wanghua-jiashi",
+          "work": "huayang",
+          "source": "a06-011",
+          "paragraph": 14,
+          "from": "王化字伯逺廣漢郪人也漢将作大匠王堂後也祖",
+          "through": "父啇字文表",
+          "quote": "王化字伯逺廣漢郪人也漢将作大匠王堂後也祖",
+          "citation": "《華陽國志》卷十一·四部叢刊本",
+          "reason": "王化家世首句（廣漢郪人、漢將作大匠王堂之後、祖父字文表），零劉璋提及，整條排除。"
         }
       ],
       "unresolved": []
