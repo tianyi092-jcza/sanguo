@@ -223161,7 +223161,7 @@
           "source": "a04-001",
           "paragraph": 35,
           "from": "劉備襲劉璋",
-          "through": "取益州，",
+          "through": "取益州，遂據巴中；遣張郃擊之。",
           "citation": "《三國志·魏書一 武帝紀》"
         },
         {
@@ -223593,7 +223593,7 @@
           "source": "a03-113",
           "paragraph": 7,
           "from": "建安六年，劉璋分巴",
-          "through": "以墊江為巴西郡",
+          "through": "以墊江為巴西郡。」",
           "citation": "《後漢書·郡國志（引譙周巴記）》"
         },
         {
@@ -223602,7 +223602,7 @@
           "source": "a03-113",
           "paragraph": 13,
           "from": "劉璋分立江陽郡",
-          "through": "劉璋分立江陽郡",
+          "through": "劉璋分立江陽郡。",
           "citation": "《後漢書·郡國志》"
         },
         {
@@ -223988,6 +223988,314 @@
           "citation": "《後漢書·天文志》",
           "reason": "二十年秋曹公攻漢中、張魯降：張魯事，無劉璋字。",
           "quote": "二十年秋，曹公攻漢中，魯降。"
+        },
+        {
+          "id": "liuzhang-excl-hhs-bajun-qian",
+          "work": "houhanshu",
+          "source": "a03-113",
+          "paragraph": 7,
+          "from": "巴郡秦置。雒陽西三千七百里。譙周巴記曰：",
+          "through": "，安漢以下為永寧郡。",
+          "citation": "《後漢書·郡國志》",
+          "reason": "巴郡秦置、雒陽西三千七百里、譙周巴記曰趙穎分巴為二郡事：郡置沿革，無劉璋字；譙周巴記曰開引號之閉合在摘錄末（劉璋分巴句）。",
+          "quote": "巴郡秦置。雒陽西三千七百里。譙周巴記曰："
+        },
+        {
+          "id": "liuzhang-excl-hhs-shudufu-tongliang",
+          "work": "houhanshu",
+          "source": "a03-113",
+          "paragraph": 7,
+          "from": "蜀都賦注云：「銅梁山在巴東。」",
+          "through": "蜀都賦注云：「銅梁山在巴東。」",
+          "citation": "《後漢書·郡國志》",
+          "reason": "蜀都賦注云銅梁山在巴東：山川注，無劉璋字。",
+          "quote": "蜀都賦注云：「銅梁山在巴東。」"
+        },
+        {
+          "id": "liuzhang-excl-hhs-ganbao-soushen",
+          "work": "houhanshu",
+          "source": "a03-113",
+          "paragraph": 7,
+          "from": "干寶搜神記曰：「有澤水，民謂神龍，不可鳴",
+          "through": "口百八萬六千四十九。",
+          "citation": "《後漢書·郡國志》",
+          "reason": "干寶搜神記曰澤水神龍注、蜀都賦曰潛龍注、巴郡十四城戶口數：神異志怪與戶口統計，無劉璋字。",
+          "quote": "干寶搜神記曰：「有澤水，民謂神龍，不可鳴"
+        },
+        {
+          "id": "liuzhang-excl-hhs-jianwei-qian",
+          "work": "houhanshu",
+          "source": "a03-113",
+          "paragraph": 13,
+          "from": "犍為郡武帝置。雒陽西三千二百七十里。",
+          "through": "犍為郡武帝置。雒陽西三千二百七十里。",
+          "citation": "《後漢書·郡國志》",
+          "reason": "犍為郡武帝置、雒陽西三千二百七十里：郡置沿革，無劉璋字。",
+          "quote": "犍為郡武帝置。雒陽西三千二百七十里。"
+        },
+        {
+          "id": "liuzhang-excl-hhs-jianwei-hukou",
+          "work": "houhanshu",
+          "source": "a03-113",
+          "paragraph": 13,
+          "from": "九城，戶十三萬七千七百一十三，口四十一萬",
+          "through": "，口四十一萬一千三百七十八。",
+          "citation": "《後漢書·郡國志》",
+          "reason": "犍為郡九城戶口數：戶口統計，無劉璋字。",
+          "quote": "九城，戶十三萬七千七百一十三，口四十一萬"
+        },
+        {
+          "id": "liuzhang-excl-wudi-xuanwuchi",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 23,
+          "from": "十三年春正月，公還鄴，作玄武池以肄舟師。",
+          "through": "夏六月，以公為丞相。",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "reason": "十三年春正月公還鄴作玄武池肄舟師、三蒼曰肄習也注、漢罷三公置丞相御史大夫、夏六月以公為丞相：曹操事，無劉璋字。",
+          "quote": "十三年春正月，公還鄴，作玄武池以肄舟師。"
+        },
+        {
+          "id": "liuzhang-excl-wudi-xuqiu-shouyin",
+          "work": "peizhu",
+          "source": "a04-001",
+          "paragraph": 23,
+          "from": "獻帝起居注曰：使太常徐璆即授印綬。御史大",
+          "through": "置長史一人。",
+          "citation": "《三國志·魏書一·武帝紀》裴松之注引《獻帝起居注》",
+          "reason": "獻帝起居注曰使太常徐璆即授印綬、御史大夫不領中丞置長史一人：徐璆授官注，無劉璋字。",
+          "quote": "獻帝起居注曰：使太常徐璆即授印綬。御史大"
+        },
+        {
+          "id": "liuzhang-excl-wudi-xuqiu-xingzhuang",
+          "work": "peizhu",
+          "source": "a04-001",
+          "paragraph": 23,
+          "from": "先賢行狀曰：璆字孟平，廣陵人。少履清爽，",
+          "through": "公為丞相，以位讓璆焉。",
+          "citation": "《三國志·魏書一·武帝紀》裴松之注引《先賢行狀》",
+          "reason": "先賢行狀曰徐璆字孟平歷任三郡、為袁術所劫不屈、得術璽致漢朝、公為丞相以位讓璆：徐璆小傳注，無劉璋字。",
+          "quote": "先賢行狀曰：璆字孟平，廣陵人。少履清爽，"
+        },
+        {
+          "id": "liuzhang-excl-wudi-nanzheng-jingzhou",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 23,
+          "from": "秋七月，公南征劉表。八月，表卒，其子琮代",
+          "through": "引用荊州名士韓嵩、鄧義等。",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "reason": "秋七月公南征劉表、表卒子琮代降、公進軍江陵論荊州服從之功、文聘為江夏太守、引用荊州名士韓嵩鄧義等：赤壁前荊州事，無劉璋字。",
+          "quote": "秋七月，公南征劉表。八月，表卒，其子琮代"
+        },
+        {
+          "id": "liuzhang-excl-wudi-weiheng-shuti",
+          "work": "peizhu",
+          "source": "a04-001",
+          "paragraph": 23,
+          "from": "衞恒四體書勢序曰：上谷王次仲善隷書，始為",
+          "through": "魏宮殿題署，皆鵠書也。",
+          "citation": "《三國志·魏書一·武帝紀》裴松之注引《衞恒四體書勢序》",
+          "reason": "衞恒四體書勢序曰王次仲善隷書、師宜官梁鵠書法事、鵠後依劉表及荊州平署軍假司馬：書法注，無劉璋字。",
+          "quote": "衞恒四體書勢序曰：上谷王次仲善隷書，始為"
+        },
+        {
+          "id": "liuzhang-excl-wudi-wangjun-yishi",
+          "work": "peizhu",
+          "source": "a04-001",
+          "paragraph": 23,
+          "from": "皇甫謐逸士傳曰：汝南王儁，字子文，少為范",
+          "through": "表為先賢也。",
+          "citation": "《三國志·魏書一·武帝紀》裴松之注引《皇甫謐逸士傳》",
+          "reason": "皇甫謐逸士傳曰汝南王儁字子文、公為布衣特愛儁、儁謂劉表釋近就遠、儁壽終武陵公迎喪改葬：王儁小傳注，無劉璋字。",
+          "quote": "皇甫謐逸士傳曰：汝南王儁，字子文，少為范"
+        },
+        {
+          "id": "liuzhang-excl-wudi-chibi-houzhi",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 23,
+          "from": "十二月，孫權為備攻合肥。公自江陵征備，至",
+          "through": "備遂有荊州、江南諸郡。",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "reason": "十二月孫權為備攻合肥、公自江陵征備至巴丘遣張憙救合肥、公至赤壁與備戰不利大疫引軍還、備遂有荊州江南諸郡：赤壁戰後事，無劉璋字。",
+          "quote": "十二月，孫權為備攻合肥。公自江陵征備，至"
+        },
+        {
+          "id": "liuzhang-excl-wudi-shanyangong-huarong",
+          "work": "peizhu",
+          "source": "a04-001",
+          "paragraph": 23,
+          "from": "山陽公載記曰：公船艦為備所燒，引軍從華容",
+          "through": "備尋亦放火而無所及。",
+          "citation": "《三國志·魏書一·武帝紀》裴松之注引《山陽公載記》",
+          "reason": "山陽公載記曰公船艦為備所燒、引軍從華容道步歸遇泥濘、公曰劉備吾儔也但得計少晚、備尋亦放火而無所及：華容道事，無劉璋字。",
+          "quote": "山陽公載記曰：公船艦為備所燒，引軍從華容"
+        },
+        {
+          "id": "liuzhang-excl-wudi-sunsheng-yitong",
+          "work": "peizhu",
+          "source": "a04-001",
+          "paragraph": 23,
+          "from": "孫盛異同評曰：案吳志，劉備先破公軍，然後",
+          "through": "吳志為是。",
+          "citation": "《三國志·魏書一·武帝紀》裴松之注引《孫盛異同評》",
+          "reason": "孫盛異同評曰案吳志劉備先破公軍然後權攻合肥、此記云權先攻合肥後有赤壁之事、二者不同吳志為是：孫盛考異評，無劉璋字。",
+          "quote": "孫盛異同評曰：案吳志，劉備先破公軍，然後"
+        },
+        {
+          "id": "liuzhang-excl-wudi-xinxingjun",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 35,
+          "from": "二十年春正月，天子立公中女為皇后。省雲中",
+          "through": "、蔣石等共斬送韓遂首。",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "reason": "二十年春正月天子立公中女為皇后、省雲中定襄五原朔方合為新興郡、三月公西征張魯至陳倉、夏四月公自陳倉出散關至河池、五月攻屠氐王竇茂、西平金城諸將共斬送韓遂首：曹操西征事，無劉璋字。",
+          "quote": "二十年春正月，天子立公中女為皇后。省雲中"
+        },
+        {
+          "id": "liuzhang-excl-wudi-dianlue-hansui",
+          "work": "peizhu",
+          "source": "a04-001",
+          "paragraph": 35,
+          "from": "典略曰：遂字文約，始與同郡邊章俱著名西州",
+          "through": "至是乃死，年七十餘矣。",
+          "citation": "《三國志·魏書一·武帝紀》裴松之注引《典略》",
+          "reason": "典略曰韓遂字文約與邊章俱著名西州、遂說何進使誅諸閹人、涼州宋揚北宮玉等反舉章遂為主、遂阻兵為亂積三十二年至是乃死：韓遂小傳注，無劉璋字。",
+          "quote": "典略曰：遂字文約，始與同郡邊章俱著名西州"
+        },
+        {
+          "id": "liuzhang-excl-wudi-liuai-lingdi",
+          "work": "peizhu",
+          "source": "a04-001",
+          "paragraph": 35,
+          "from": "劉艾靈帝紀曰：章，一名元。",
+          "through": "劉艾靈帝紀曰：章，一名元。",
+          "citation": "《三國志·魏書一·武帝紀》裴松之注引《劉艾靈帝紀》",
+          "reason": "劉艾靈帝紀曰邊章一名元：邊章名號注，無劉璋字。",
+          "quote": "劉艾靈帝紀曰：章，一名元。"
+        },
+        {
+          "id": "liuzhang-excl-wudi-yangping-zhanglu",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 35,
+          "from": "秋七月，公至陽平。張魯使弟衞與將楊昂等據",
+          "through": "，盡得魯府庫珍寶。",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "reason": "秋七月公至陽平、張魯使弟衞與楊昂等據陽平關、公引軍還賊守備解散、公密遣高祚等乘險夜襲大破之、魯潰奔巴中公軍入南鄭盡得魯府庫珍寶：陽平關戰事，無劉璋字。",
+          "quote": "秋七月，公至陽平。張魯使弟衞與將楊昂等據"
+        },
+        {
+          "id": "liuzhang-excl-wudi-weishu-wudu",
+          "work": "peizhu",
+          "source": "a04-001",
+          "paragraph": 35,
+          "from": "魏書曰：軍自武都山行千里，升降險阻，軍人",
+          "through": "分錫、上庸郡，置都尉。",
+          "citation": "《三國志·魏書一·武帝紀》裴松之注引《魏書》",
+          "reason": "魏書曰軍自武都山行千里升降險阻、公大饗莫不忘其勞、巴漢皆降、復漢寧郡為漢中、分漢中安陽西城為西城郡、分錫上庸郡置都尉：魏書行軍注，無劉璋字。",
+          "quote": "魏書曰：軍自武都山行千里，升降險阻，軍人"
+        },
+        {
+          "id": "liuzhang-excl-wudi-bayi-laifu",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 35,
+          "from": "八月，孫權圍合肥，張遼、李典擊破之。九月",
+          "through": "九月，巴七姓夷王朴胡、賨邑侯杜濩舉巴夷、賨民來附，",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "reason": "八月孫權圍合肥張遼李典擊破之、九月巴七姓夷王朴胡賨邑侯杜濩舉巴夷賨民來附：孫權合肥與巴夷來附事，無劉璋字；末句止於逗號，句之收束在孫盛曰注塊之後正文「於是分巴郡，以胡為巴東太守，濩為巴西太守，皆封列侯。」內。",
+          "quote": "八月，孫權圍合肥，張遼、李典擊破之。九月"
+        },
+        {
+          "id": "liuzhang-excl-wudi-sunsheng-bayin",
+          "work": "peizhu",
+          "source": "a04-001",
+          "paragraph": 35,
+          "from": "孫盛曰：朴音浮。濩音戶。",
+          "through": "孫盛曰：朴音浮。濩音戶。",
+          "citation": "《三國志·魏書一·武帝紀》裴松之注引《孫盛曰》",
+          "reason": "孫盛曰朴音浮濩音戶：音注，無劉璋字。",
+          "quote": "孫盛曰：朴音浮。濩音戶。"
+        },
+        {
+          "id": "liuzhang-excl-wudi-fenbajun",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 35,
+          "from": "於是分巴郡，以胡為巴東太守，濩為巴西太守",
+          "through": "天子命公承制封拜諸侯守相。",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "reason": "於是分巴郡以胡為巴東太守濩為巴西太守皆封列侯、天子命公承制封拜諸侯守相：分巴郡事，無劉璋字。",
+          "quote": "於是分巴郡，以胡為巴東太守，濩為巴西太守"
+        },
+        {
+          "id": "liuzhang-excl-wudi-kongyan-zhao",
+          "work": "peizhu",
+          "source": "a04-001",
+          "paragraph": 35,
+          "from": "孔衍漢魏春秋曰：天子以公典任于外，臨事之",
+          "through": "勿有疑焉。」",
+          "citation": "《三國志·魏書一·武帝紀》裴松之注引《孔衍漢魏春秋》",
+          "reason": "孔衍漢魏春秋曰天子以公典任于外臨事之賞或宜速疾、乃命公得承制封拜諸侯守相、詔曰夫軍之大事在茲賞罰勸善懲惡宜不旋時、引司馬法及鄧禹來歙承制拜官事：承制封拜詔注，無劉璋字。",
+          "quote": "孔衍漢魏春秋曰：天子以公典任于外，臨事之"
+        },
+        {
+          "id": "liuzhang-excl-wudi-minghao-hou",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 35,
+          "from": "冬十月，始置名號侯至五大夫，與舊列侯、關",
+          "through": "侯凡六等，以賞軍功。",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "reason": "冬十月始置名號侯至五大夫與舊列侯關內侯凡六等以賞軍功：置爵制事，無劉璋字。",
+          "quote": "冬十月，始置名號侯至五大夫，與舊列侯、關"
+        },
+        {
+          "id": "liuzhang-excl-wudi-weishu-minghao",
+          "work": "peizhu",
+          "source": "a04-001",
+          "paragraph": 35,
+          "from": "魏書曰：置名號侯爵十八級，關中侯爵十七級",
+          "through": "與舊列侯關內侯凡六等。",
+          "citation": "《三國志·魏書一·武帝紀》裴松之注引《魏書》",
+          "reason": "魏書曰置名號侯爵十八級關中侯爵十七級皆金印紫綬、又置關內外侯十六級銅印龜紐墨綬、五大夫十五級銅印環紐亦墨綬皆不食租、與舊列侯關內侯凡六等：爵級注，無劉璋字。",
+          "quote": "魏書曰：置名號侯爵十八級，關中侯爵十七級"
+        },
+        {
+          "id": "liuzhang-excl-wudi-songzhi-xufeng",
+          "work": "peizhu",
+          "source": "a04-001",
+          "paragraph": 35,
+          "from": "臣松之以為今之虛封蓋自此始。",
+          "through": "臣松之以為今之虛封蓋自此始。",
+          "citation": "《三國志·魏書一·武帝紀》裴松之注",
+          "reason": "臣松之以為今之虛封蓋自此始：松之評，無劉璋字。",
+          "quote": "臣松之以為今之虛封蓋自此始。"
+        },
+        {
+          "id": "liuzhang-excl-wudi-luxiang",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 35,
+          "from": "十一月，魯自巴中將其餘衆降。封魯及五子皆",
+          "through": "。封魯及五子皆為列侯。",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "reason": "十一月魯自巴中將其餘衆降、封魯及五子皆為列侯：張魯降事，無劉璋字。",
+          "quote": "十一月，魯自巴中將其餘衆降。封魯及五子皆"
+        },
+        {
+          "id": "liuzhang-excl-wudi-nanzheng-wangcan",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 35,
+          "from": "十二月，公自南鄭還，留夏侯淵屯漢中。是行",
+          "through": "願獲無違。」",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "reason": "十二月公自南鄭還留夏侯淵屯漢中、是行也侍中王粲作五言詩以美其事：還軍與王粲詩事，無劉璋字。",
+          "quote": "十二月，公自南鄭還，留夏侯淵屯漢中。是行"
         }
       ],
       "unresolved": []
