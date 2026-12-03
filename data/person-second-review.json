@@ -223964,6 +223964,69 @@
           "from": "亮荅曰；「君知其一，未知其二。秦以無道，政苛民怨，匹夫大呼，天下土崩，高祖因之，可以弘濟。劉璋闇弱，自焉已來有累世之恩，文法羈縻，互相承奉，德政不舉，威刑不肅。蜀土人士，專權自恣，君臣之道，漸以陵替；寵之以位，位極則賤，順之以恩，恩竭則慢。所以致弊，實由於此。吾今威之以法，法行則知恩，限之以爵，爵加則知榮；榮恩並濟，上下有節。為治之要，於斯而著。」",
           "through": "亮荅曰；「君知其一，未知其二。秦以無道，政苛民怨，匹夫大呼，天下土崩，高祖因之，可以弘濟。劉璋闇弱，自焉已來有累世之恩，文法羈縻，互相承奉，德政不舉，威刑不肅。蜀土人士，專權自恣，君臣之道，漸以陵替；寵之以位，位極則賤，順之以恩，恩竭則慢。所以致弊，實由於此。吾今威之以法，法行則知恩，限之以爵，爵加則知榮；榮恩並濟，上下有節。為治之要，於斯而著。」",
           "citation": "《三國志·蜀書五 諸葛亮傳》裴松之注"
+        },
+        {
+          "id": "liuzhang-sgz-yunbiezhuan-fenshe",
+          "work": "peizhu",
+          "source": "a04-036",
+          "paragraph": 22,
+          "from": "雲別傳曰：益州旣定，時議欲以成都中屋舍及城外園地桑田分賜諸將。",
+          "through": "先主即從之。",
+          "citation": "《三國志·蜀書六 趙雲傳》裴松之注引《雲別傳》"
+        },
+        {
+          "id": "liuzhang-sgz-xizaochi-xiduo-zhangtu",
+          "work": "peizhu",
+          "source": "a04-037",
+          "paragraph": 5,
+          "from": "習鑿齒曰：夫霸王者，必體仁義以為本，杖信順以為宗，一物不具，則其道乖矣。",
+          "through": "能成業濟務者，未之有也。",
+          "citation": "《三國志·蜀書七 龐統傳》裴松之注引習鑿齒曰"
+        },
+        {
+          "id": "liuzhang-sgz-songzhi-xizhang-mou",
+          "work": "peizhu",
+          "source": "a04-037",
+          "paragraph": 5,
+          "from": "臣松之以為謀襲劉璋，計雖出於統，然違義成功，本由詭道，心旣內疚，則歡情自戢，故聞備稱樂之言，不覺率爾而對也。",
+          "through": "習氏所論，雖大旨無乖，然推演之辭，近為流宕也。",
+          "citation": "《三國志·蜀書七 龐統傳》裴松之注"
+        },
+        {
+          "id": "liuzhang-sgz-fazheng-rushu-mimou",
+          "work": "sanguozhi",
+          "source": "a04-037",
+          "paragraph": 8,
+          "from": "建安初，天下饑荒，正與同郡孟達俱入蜀依劉璋，乆之為新都令，後召署軍議校尉。",
+          "through": "正旣還，為松稱說先主有雄略，密謀協規，願共戴奉，而未有緣。",
+          "citation": "《三國志·蜀書七 法正傳》"
+        },
+        {
+          "id": "liuzhang-sgz-xujing-zhaojing-rushu",
+          "work": "sanguozhi",
+          "source": "a04-038",
+          "paragraph": 7,
+          "from": "後劉璋遂使使招靖，靖來入蜀。璋以靖為巴郡、廣漢太守。",
+          "through": "後劉璋遂使使招靖，靖來入蜀。璋以靖為巴郡、廣漢太守。",
+          "citation": "《三國志·蜀書八 許靖傳》"
+        },
+        {
+          "id": "liuzhang-sgz-yizhoujiujiu-wangshang",
+          "work": "peizhu",
+          "source": "a04-038",
+          "paragraph": 7,
+          "from": "益州耆舊傳曰：商字文表，廣漢人，以才學稱，聲問著於州里。",
+          "through": "至騰子超復與璋相聞，有連蜀之意。",
+          "citation": "《三國志·蜀書八 許靖傳》裴松之注引《益州耆舊傳》"
+        },
+        {
+          "id": "liuzhang-sgz-wangshang-shujun-taishou",
+          "work": "sanguozhi",
+          "source": "a04-038",
+          "paragraph": 7,
+          "from": "璋以商為蜀郡太守。",
+          "through": "在郡十載，卒於官，許靖代之。",
+          "citation": "《三國志·蜀書八 許靖傳》"
         }
       ],
       "exclusions": [
@@ -224889,6 +224952,127 @@
           "citation": "《三國志·蜀書六 黃忠傳》",
           "reason": "黃忠傳後段，益州既平拜討虜將軍、定軍山斬夏侯淵、遷征西將軍、先主為漢中王欲用忠為後將軍、忠卒追謚剛侯事，零劉璋提及，整塊排除。",
           "quote": "益州旣定，拜為討虜將軍。"
+        },
+        {
+          "id": "liuzhang-excl-zhaoyun-chengdu-yijun",
+          "work": "sanguozhi",
+          "source": "a04-036",
+          "paragraph": 22,
+          "from": "成都旣定，以雲為翊軍將軍。",
+          "through": "成都旣定，以雲為翊軍將軍。",
+          "citation": "《三國志·蜀書六 趙雲傳》",
+          "reason": "趙雲傳正文，雲拜翊軍將軍事，段內無「璋」字，整句排除。",
+          "quote": "成都旣定，以雲為翊軍將軍。"
+        },
+        {
+          "id": "liuzhang-excl-zhaoyun-hanzhong-jigu",
+          "work": "sanguozhi",
+          "source": "a04-036",
+          "paragraph": 22,
+          "from": "夏侯淵敗，曹公爭漢中地，運米北山下，數千萬囊。",
+          "through": "軍退，貶為鎮軍將軍。",
+          "citation": "《三國志·蜀書六 趙雲傳》",
+          "reason": "趙雲傳正文，雲隨忠取米、拒曹公於漢中、諫止東征、隨亮駐漢中、箕谷失利貶鎮軍將軍事，全段無「璋」字，整塊排除。",
+          "quote": "夏侯淵敗，曹公爭漢中地，運米北山下，數千萬囊。"
+        },
+        {
+          "id": "liuzhang-excl-yunbiezhuan-jigu",
+          "work": "peizhu",
+          "source": "a04-036",
+          "paragraph": 22,
+          "from": "雲別傳曰：亮曰：「街亭軍退，兵將不復相錄，箕谷軍退，兵將初不相失，何故？」",
+          "through": "亮大善之。",
+          "citation": "《三國志·蜀書六 趙雲傳》裴松之注引《雲別傳》",
+          "reason": "雲別傳曰注，載亮問街亭、箕谷軍退、雲對以斷後、亮使分賜軍資餘絹事，緊前正文未摘錄，與劉璋無涉，整塊排除。",
+          "quote": "雲別傳曰：亮曰：「街亭軍退，兵將不復相錄，箕谷軍退，兵將初不相失，何故？」"
+        },
+        {
+          "id": "liuzhang-excl-pangtong-fuhui-yanyin",
+          "work": "sanguozhi",
+          "source": "a04-037",
+          "paragraph": 5,
+          "from": "於涪大會，置酒作樂，謂統曰：「今日之會，可謂樂矣。」",
+          "through": "先主大笑，宴樂如初。",
+          "citation": "《三國志·蜀書七 龐統傳》",
+          "reason": "龐統傳正文，涪會宴飲、統以伐人之國為歡諫先主、先主怒而尋悔事，段內無「璋」字，整塊排除。",
+          "quote": "於涪大會，置酒作樂，謂統曰：「今日之會，可謂樂矣。」"
+        },
+        {
+          "id": "liuzhang-excl-fazheng-jiashi",
+          "work": "sanguozhi",
+          "source": "a04-037",
+          "paragraph": 8,
+          "from": "法正字孝直，右扶風郿人也。祖父真，有清節高名。",
+          "through": "法正字孝直，右扶風郿人也。祖父真，有清節高名。",
+          "citation": "《三國志·蜀書七 法正傳》",
+          "reason": "法正傳正文起首，法正家世事，段內無「璋」字，整句排除。",
+          "quote": "法正字孝直，右扶風郿人也。祖父真，有清節高名。"
+        },
+        {
+          "id": "liuzhang-excl-sanfujuelu-fazheng-zhen",
+          "work": "peizhu",
+          "source": "a04-037",
+          "paragraph": 8,
+          "from": "三輔決錄注曰：真字高卿，少明五經，兼通讖緯，學無常師，名有高才。",
+          "through": "年八十九，中平五年卒。",
+          "citation": "《三國志·蜀書七 法正傳》裴松之注引《三輔決錄注》",
+          "reason": "三輔決錄注曰注，載法正祖父真明經知人、前後徵辟不就事，緊前正文未摘錄，與劉璋無涉，整塊排除。",
+          "quote": "三輔決錄注曰：真字高卿，少明五經，兼通讖緯，學無常師，名有高才。"
+        },
+        {
+          "id": "liuzhang-excl-fazheng-fuyan",
+          "work": "sanguozhi",
+          "source": "a04-037",
+          "paragraph": 8,
+          "from": "正父衍，字季謀，司徒掾、廷尉左監。",
+          "through": "正父衍，字季謀，司徒掾、廷尉左監。",
+          "citation": "《三國志·蜀書七 法正傳》",
+          "reason": "法正傳正文，法正父衍官歷事，段內無「璋」字，整句排除。",
+          "quote": "正父衍，字季謀，司徒掾、廷尉左監。"
+        },
+        {
+          "id": "liuzhang-excl-songzhongzi-jian-wangshang",
+          "work": "sanguozhi",
+          "source": "a04-038",
+          "paragraph": 7,
+          "from": "南陽宋仲子於荊州與蜀郡太守王商書曰：「文休倜儻瑰瑋，有當世之具，足下當以為指南。」",
+          "through": "南陽宋仲子於荊州與蜀郡太守王商書曰：「文休倜儻瑰瑋，有當世之具，足下當以為指南。」",
+          "citation": "《三國志·蜀書八 許靖傳》",
+          "reason": "許靖傳正文，南陽宋仲子遺書王商薦許靖事，段內無「璋」字，整句排除。",
+          "quote": "南陽宋仲子於荊州與蜀郡太守王商書曰：「文休倜儻瑰瑋，有當世之具，足下當以為指南。」"
+        },
+        {
+          "id": "liuzhang-excl-liubiao-songzhong-yishu",
+          "work": "sanguozhi",
+          "source": "a04-038",
+          "paragraph": 7,
+          "from": "荊州牧劉表及儒者宋忠咸聞其名，遺書與商切致殷勤。",
+          "through": "許靖號為臧否，至蜀，見商而稱之曰：「設使商生於華夏，雖王景興無以加也。」",
+          "citation": "《三國志·蜀書八 許靖傳》",
+          "reason": "許靖傳正文，劉表、宋忠遺書王商、許靖稱商事，段內無「璋」字，整塊排除。",
+          "quote": "荊州牧劉表及儒者宋忠咸聞其名，遺書與商切致殷勤。"
+        },
+        {
+          "id": "liuzhang-excl-xujing-zhuan-shujun",
+          "work": "sanguozhi",
+          "source": "a04-038",
+          "paragraph": 7,
+          "from": "建安十六年，轉在蜀郡。",
+          "through": "建安十六年，轉在蜀郡。",
+          "citation": "《三國志·蜀書八 許靖傳》",
+          "reason": "許靖傳正文，建安十六年許靖轉蜀郡事，段內無「璋」字，整句排除。",
+          "quote": "建安十六年，轉在蜀郡。"
+        },
+        {
+          "id": "liuzhang-excl-shanyangong-huangzi-fengwang",
+          "work": "peizhu",
+          "source": "a04-038",
+          "paragraph": 7,
+          "from": "山陽公載記曰：建安十七年，漢立皇子熈為濟陰王，懿為山陽王，敦為東海王。",
+          "through": "君其勗哉！秉德無怠，稱朕意焉。」",
+          "citation": "《三國志·蜀書八 許靖傳》裴松之注引《山陽公載記》",
+          "reason": "山陽公載記曰注，載建安十七年皇子封王、十九年先主克蜀以靖為左將軍長史、先主為漢中王及即尊號策靖事，緊前正文未摘錄，與劉璋無涉，整塊排除。",
+          "quote": "山陽公載記曰：建安十七年，漢立皇子熈為濟陰王，懿為山陽王，敦為東海王。"
         }
       ],
       "unresolved": []
