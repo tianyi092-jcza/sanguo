@@ -239352,6 +239352,141 @@
           "from": "典略曰：備遣軍謀掾韓冉齎書弔，并貢錦布。",
           "through": "備得報書，遂稱制。",
           "citation": "《三國志·蜀書二·先主傳》裴注引《典略》"
+        },
+        {
+          "id": "liubei-pei-songzhi-an-zongmiao",
+          "work": "peizhu",
+          "source": "a04-032",
+          "paragraph": 22,
+          "from": "臣松之以為先主雖云出自孝景，而世數悠遠，昭穆難明，旣紹漢祚，不知以何帝為元祖以立親廟。",
+          "through": "于時英賢作輔，儒生在官，宗廟制度必有憲章，而載記闕略，良可恨哉！",
+          "citation": "《三國志·蜀書二·先主傳》裴松之按語"
+        },
+        {
+          "id": "liubei-sg-zhangwu-lihou-fengwang",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 22,
+          "from": "五月，立皇后吳氏，子禪為皇太子。",
+          "through": "六月，以子永為魯王，理為梁王。",
+          "citation": "《三國志·蜀書二·先主傳》"
+        },
+        {
+          "id": "liubei-sg-zhangwu-zhangfei-hai",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 22,
+          "from": "車騎將軍張飛為其左右所害。",
+          "through": "車騎將軍張飛為其左右所害。",
+          "citation": "《三國志·蜀書二·先主傳》"
+        },
+        {
+          "id": "liubei-sg-zhangwu-dongzheng-fawu",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 22,
+          "from": "初，先主忿孫權之襲關羽，將東征，秋七月，遂帥諸軍伐吳。",
+          "through": "孫權遣書請和，先主盛怒不許，吳將陸議、李異、劉阿等屯巫、秭歸；將軍吳班、馮習自巫攻破異等，軍次秭歸，武陵五谿蠻夷遣使請兵。",
+          "citation": "《三國志·蜀書二·先主傳》"
+        },
+        {
+          "id": "liubei-sg-yiling-jun-huan-zigui",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 23,
+          "from": "二年春正月，先主軍還秭歸，將軍吳班、陳式水軍屯夷陵，夾江東西岸。",
+          "through": "二年春正月，先主軍還秭歸，將軍吳班、陳式水軍屯夷陵，夾江東西岸。",
+          "citation": "《三國志·蜀書二·先主傳》"
+        },
+        {
+          "id": "liubei-sg-yiling-jinjun-xiaoting",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 23,
+          "from": "二月，先主自秭歸率諸將進軍，緣山截嶺，於夷道猇亭猇，許交反。",
+          "through": "鎮北將軍黃權督江北諸軍，與吳軍相拒於夷陵道。",
+          "citation": "《三國志·蜀書二·先主傳》"
+        },
+        {
+          "id": "liubei-sg-yiling-wu-zhuibing",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 23,
+          "from": "吳遣將軍李異、劉阿等踵躡先主軍，屯駐南山。",
+          "through": "秋八月，收兵還巫。",
+          "citation": "《三國志·蜀書二·先主傳》"
+        },
+        {
+          "id": "liubei-sg-zhangwu-zhao-liang-yingjiao",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 23,
+          "from": "冬十月，詔丞相亮營南北郊於成都。",
+          "through": "冬十月，詔丞相亮營南北郊於成都。",
+          "citation": "《三國志·蜀書二·先主傳》"
+        },
+        {
+          "id": "liubei-sg-yiling-quan-qinghe",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 23,
+          "from": "孫權聞先主住白帝，甚懼，遣使請和。",
+          "through": "先主許之，遣太中大夫宗瑋報命。",
+          "citation": "《三國志·蜀書二·先主傳》"
+        },
+        {
+          "id": "liubei-sg-zhangwu-huangyuan-jushou",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 23,
+          "from": "冬十二月，漢嘉太守黃元聞先主疾不豫，舉兵拒守。",
+          "through": "冬十二月，漢嘉太守黃元聞先主疾不豫，舉兵拒守。",
+          "citation": "《三國志·蜀書二·先主傳》"
+        },
+        {
+          "id": "liubei-sg-zhangwu-liang-dao-yongan",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 24,
+          "from": "三年春二月，丞相亮自成都到永安。",
+          "through": "三年春二月，丞相亮自成都到永安。",
+          "citation": "《三國志·蜀書二·先主傳》"
+        },
+        {
+          "id": "liubei-sg-zhangwu-chenxi-tao-huangyuan",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 24,
+          "from": "三月，黃元進兵攻臨卭縣。",
+          "through": "討元，元軍敗，順流下江，為其親兵所縛，生致成都，斬之。",
+          "citation": "《三國志·蜀書二·先主傳》"
+        },
+        {
+          "id": "liubei-sg-yizhao-houzhu",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 24,
+          "from": "諸葛亮集載先主遺詔勑後主曰：「朕初疾但下痢耳，後轉雜他病，殆不自濟。人五十不稱夭，年已六十有餘，何所復恨，不復自傷，但以卿兄弟為念。射君到，說丞相歎卿智量，甚大增脩，過於所望，審能如此，吾復何憂！勉之，勉之！勿以惡小而為之，勿以善小而不為。惟賢惟德，能服於人。汝父德薄，勿效之。可讀漢書、禮記，閑暇歷觀諸子及六韜、商君書，益人意智。聞丞相為寫申、韓、管子、六韜一通已畢，未送，道亡，可自更求聞達。」",
+          "through": "諸葛亮集載先主遺詔勑後主曰：「朕初疾但下痢耳，後轉雜他病，殆不自濟。人五十不稱夭，年已六十有餘，何所復恨，不復自傷，但以卿兄弟為念。射君到，說丞相歎卿智量，甚大增脩，過於所望，審能如此，吾復何憂！勉之，勉之！勿以惡小而為之，勿以善小而不為。惟賢惟德，能服於人。汝父德薄，勿效之。可讀漢書、禮記，閑暇歷觀諸子及六韜、商君書，益人意智。聞丞相為寫申、韓、管子、六韜一通已畢，未送，道亡，可自更求聞達。」",
+          "citation": "《三國志·蜀書二·先主傳》"
+        },
+        {
+          "id": "liubei-sg-linzhong-yu-luwang",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 24,
+          "from": "臨終時，呼魯王與語：「吾亡之後，汝兄弟父事丞相，令卿與丞相共事而已。」",
+          "through": "臨終時，呼魯王與語：「吾亡之後，汝兄弟父事丞相，令卿與丞相共事而已。」",
+          "citation": "《三國志·蜀書二·先主傳》"
+        },
+        {
+          "id": "liubei-pei-shenxian-liyiqi-yuyan",
+          "work": "peizhu",
+          "source": "a04-032",
+          "paragraph": 25,
+          "from": "葛洪神仙傳曰：仙人李意其，蜀人也。",
+          "through": "而由出軍征吳大敗還，忿恥發病死，衆人乃知意其畫作大人而埋之者，即是言先主死意。",
+          "citation": "《三國志·蜀書二·先主傳》裴注引《神仙傳》"
         }
       ],
       "exclusions": [
@@ -239930,15 +240065,6 @@
           "term": "劉備",
           "quote": "劉備託身國家委將軍以疆埸之任",
           "reason": "此段主述孟達叛魏歸蜀、宣王喻達，劉備僅在宣王致孟達書中以「昔棄劉備」一語追述孟達歸魏背景；同文已於晉書本排除（a05-001-ahcb 第 16 段、a05-001 第 8 段），未載劉備本人新事實，不重複摘錄。"
-        },
-        {
-          "id": "liubei-excl-sg-shenxian-liyiqi-yuyan",
-          "work": "sanguozhi",
-          "source": "a04-032",
-          "paragraph": 25,
-          "term": "先主",
-          "quote": "先主欲伐吳，遣人迎意其",
-          "reason": "葛洪《神仙傳》所載李意其方士預言軼事（畫兵馬器仗裂壞、畫大人埋地以寓先主死），屬神仙家後世附會，非正史實錄；先主伐吳大敗、病死永安事實已於本傳第 24 段摘錄，不重複摘錄。"
         },
         {
           "id": "liubei-excl-jianan19-xiasi-han",
@@ -244174,6 +244300,16 @@
           "quote": "援亦少有名行，太尉皇甫嵩賢其才而以女妻之，丞相諸葛亮以援為祭酒，遷從事中郎，卒官。",
           "citation": "《三國志·蜀書二·先主傳》裴松之注引《三輔決錄注》",
           "reason": "射援仕歷（皇甫嵩妻女、諸葛亮祭酒、從事中郎），零劉備提及，整塊排除。"
+        },
+        {
+          "id": "liubei-excl-sg-xujing-zu",
+          "source": "a04-032",
+          "paragraph": 23,
+          "from": "司徒許靖卒。",
+          "through": "司徒許靖卒。",
+          "quote": "司徒許靖卒。",
+          "citation": "《三國志·蜀書二·先主傳》",
+          "reason": "司徒許靖卒於章武二年秋八月，與先主本人事蹟無關，整句排除。"
         }
       ],
       "unresolved": []
