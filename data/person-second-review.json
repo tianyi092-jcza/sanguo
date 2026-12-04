@@ -237523,7 +237523,7 @@
           "source": "a04-009",
           "paragraph": 36,
           "from": "以偏將軍將兵擊劉備別將於下辯，破之",
-          "through": "督徐晃等破劉備別將高詳於陽平",
+          "through": "督徐晃等破劉備別將高詳於陽平。",
           "citation": "《三國志·魏書九·曹真傳》"
         },
         {
@@ -237999,7 +237999,7 @@
           "work": "sanguozhi",
           "source": "a04-009",
           "paragraph": 17,
-          "from": "紹遣劉備徇㶏彊諸縣，多舉衆應之。",
+          "from": "太祖與袁紹乆相持於官渡，紹遣劉備徇㶏彊諸縣，多舉衆應之。",
           "through": "仁盡復收諸叛縣而還。",
           "citation": "《三國志·魏書九·曹仁傳》"
         },
@@ -241977,6 +241977,127 @@
           "quote": "自孫堅死，子策復領其部曲，術遣擊楊州刺史劉繇，破之，策因據江東。",
           "citation": "《後漢書·卷七十五·袁術傳》",
           "reason": "與《後漢書》卷七十五 a03-075:22 同段異本，內容重複，已於 a03-075:22 排除，不重複計入。"
+        },
+        {
+          "id": "liubei-excl-sgz-caoren-hanxun-shihuan",
+          "work": "sanguozhi",
+          "source": "a04-009",
+          "paragraph": 17,
+          "from": "紹遣別將韓荀鈔斷西道，仁擊荀於雞洛山，大破之。",
+          "through": "復與史渙等鈔紹運車，燒其糧穀。",
+          "quote": "紹遣別將韓荀鈔斷西道，仁擊荀於雞洛山，大破之。",
+          "citation": "《三國志·魏書九·曹仁傳》",
+          "reason": "紹遣別將韓荀鉄斷西道、仁擊荀於鷄洛山及與史渙鉄紹運車事，皆曹仁拒袁紹戰事，無劉備事蹟，不作摘錄。"
+        },
+        {
+          "id": "liubei-excl-sgz-caochun-zhengwen-tou",
+          "work": "sanguozhi",
+          "source": "a04-009",
+          "paragraph": 23,
+          "from": "仁弟純，",
+          "through": "仁弟純，",
+          "quote": "仁弟純，",
+          "citation": "《三國志·魏書九·曹純傳》",
+          "reason": "「仁弟純，」僅係曹純傳起句，止於逗號，句之收束在後英雄記曰註塊內（純字子和），同 zhanghe-excl-218 例；無劉備事蹟，不作摘錄。"
+        },
+        {
+          "id": "liubei-excl-sgz-caochun-yingxiongji-qian",
+          "work": "sanguozhi",
+          "source": "a04-009",
+          "paragraph": 23,
+          "from": "英雄記曰：純字子和。",
+          "through": "以前後功封高陵亭侯，邑三百戶。",
+          "quote": "英雄記曰：純字子和。",
+          "citation": "《三國志·魏書九·曹純傳》",
+          "reason": "英雄記曰註前半述曹純家世、綱紀督御、從征、封高陵亭侯事，主體係曹純，無劉備事蹟，不作摘錄。"
+        },
+        {
+          "id": "liubei-excl-sgz-caochun-yingxiongji-hou",
+          "work": "sanguozhi",
+          "source": "a04-009",
+          "paragraph": 23,
+          "from": "進降江陵，從還譙。",
+          "through": "文帝即位，追謚曰威侯。",
+          "quote": "進降江陵，從還譙。",
+          "citation": "《三國志·魏書九·曹純傳》",
+          "reason": "英雄記曰註後半述曹純進降江陵、從還譙、建安十五年薚、追诚威侯事，主體係曹純，無劉備事蹟；長坂追備句已另立摘錄，不作摘錄。"
+        },
+        {
+          "id": "liubei-excl-sgz-caochun-weishu-hubaoyan",
+          "work": "sanguozhi",
+          "source": "a04-009",
+          "paragraph": 23,
+          "from": "魏書曰：純所督虎豹騎，皆天下驍銳，或從百人將補之，太祖難其帥。",
+          "through": "演薨，子亮嗣。",
+          "quote": "魏書曰：純所督虎豹騎，皆天下驍銳，或從百人將補之，太祖難其帥。",
+          "citation": "《三國志·魏書九·曹純傳》",
+          "reason": "魏書曰註述曹純所督虎豹騎、太祖難其帥及子演絹事，主體係曹純，無劉備事蹟；所註正文未摘錄，依規則 4 不作摘錄。"
+        },
+        {
+          "id": "liubei-excl-sgz-caozhen-zhengwen-tou",
+          "work": "sanguozhi",
+          "source": "a04-009",
+          "paragraph": 36,
+          "from": "曹真字子丹，太祖族子也。",
+          "through": "太祖起兵，真父邵募徒衆，為州郡所殺。",
+          "quote": "曹真字子丹，太祖族子也。",
+          "citation": "《三國志·魏書九·曹真傳》",
+          "reason": "正文頭述曹真字子丹、太祖族子、真父邵募徒眾見殺於州郡事，主體係曹真，無劉備事蹟，不作摘錄。"
+        },
+        {
+          "id": "liubei-excl-sgz-caozhen-weilue-bonan",
+          "work": "sanguozhi",
+          "source": "a04-009",
+          "paragraph": 36,
+          "from": "魏略曰：真本姓秦，養曹氏。",
+          "through": "由此太祖思其功，故變其姓。",
+          "quote": "魏略曰：真本姓秦，養曹氏。",
+          "citation": "《三國志·魏書九·曹真傳》",
+          "reason": "魏略曰註述真本姓秦、養曹氏、伯南開門受太祖見害事，主體係曹真家世，無劉備事蹟；所註正文未摘錄，依規則 4 不作摘錄。"
+        },
+        {
+          "id": "liubei-excl-sgz-caozhen-weishu-qian",
+          "work": "sanguozhi",
+          "source": "a04-009",
+          "paragraph": 36,
+          "from": "魏書曰：邵以忠篤有才智，為太祖所親信。",
+          "through": "討靈丘賊，拔之，封靈壽亭侯。",
+          "quote": "魏書曰：邵以忠篤有才智，為太祖所親信。",
+          "citation": "《三國志·魏書九·曹真傳》",
+          "reason": "魏書曰註前半述邵忠篤有才智、太祖收養真、真射虎、討靈丘賊、封靈壽亭侯事，主體係曹真，無劉備事蹟，不作摘錄。"
+        },
+        {
+          "id": "liubei-excl-sgz-caozhen-weishu-hou",
+          "work": "sanguozhi",
+          "source": "a04-009",
+          "paragraph": 36,
+          "from": "太祖自至漢中，拔出諸軍，使真至武都迎曹洪等還屯陳倉。",
+          "through": "明帝即位，進封邵陵侯，",
+          "quote": "太祖自至漢中，拔出諸軍，使真至武都迎曹洪等還屯陳倉。",
+          "citation": "《三國志·魏書九·曹真傳》",
+          "reason": "魏書曰註後半述真至武都迎曹洪、鎮西將軍、討酒泉、上軍大將軍、征孫權、受遺詔輔政、進封邵陵侯事，末句止於逗號，句之收束在後恢復正文「遷大將軍。」（中隔臣松之案註塊），同 yuanshu-excl-weishu-zhen-shaoling-hou 例；主體係曹真，無劉備事蹟，不作摘錄。"
+        },
+        {
+          "id": "liubei-excl-sgz-caozhen-songzhi-fushao",
+          "work": "sanguozhi",
+          "source": "a04-009",
+          "paragraph": 36,
+          "from": "臣松之案：真父名邵。",
+          "through": "封邵陵侯，若非書誤，則事不可論。",
+          "quote": "臣松之案：真父名邵。",
+          "citation": "《三國志·魏書九·曹真傳》",
+          "reason": "臣松之案註辨真父名邵、封邵陵侯若非書誤則事不可論，主體係曹真家世考辨，無劉備事蹟；所註正文未摘錄，依規則 4 不作摘錄。"
+        },
+        {
+          "id": "liubei-excl-sgz-caozhen-qian-dajiangjun",
+          "work": "sanguozhi",
+          "source": "a04-009",
+          "paragraph": 36,
+          "from": "遷大將軍。",
+          "through": "遷大將軍。",
+          "quote": "遷大將軍。",
+          "citation": "《三國志·魏書九·曹真傳》",
+          "reason": "「遷大將軍。」係魏書曰註恢復正文，述曹真遷大將軍，無劉備事蹟，不作摘錄。"
         }
       ],
       "unresolved": []
