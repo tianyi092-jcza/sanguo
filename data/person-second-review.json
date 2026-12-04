@@ -238704,6 +238704,51 @@
           "from": "山陽公載記曰：「劉備在蜀聞之，遂發喪。」",
           "through": "山陽公載記曰：「劉備在蜀聞之，遂發喪。」",
           "citation": "《後漢書·卷九·孝獻帝紀第九》"
+        },
+        {
+          "id": "liubei-houhan-jianan19-po-liuzhang-ju-yizhou-ahcb",
+          "work": "houhanshu",
+          "source": "a03-009-ahcb",
+          "paragraph": 27,
+          "from": "五月，雨水。劉備破劉璋，據益州。",
+          "through": "五月，雨水。劉備破劉璋，據益州。",
+          "citation": "《後漢書·卷九·孝獻帝紀第九》"
+        },
+        {
+          "id": "liubei-houhan-jianan19-shanyang-fasang-ahcb",
+          "work": "houhanshu",
+          "source": "a03-009-ahcb",
+          "paragraph": 27,
+          "from": "山陽公載記曰：「劉備在蜀聞之，遂發喪。」",
+          "through": "山陽公載記曰：「劉備在蜀聞之，遂發喪。」",
+          "citation": "《後漢書·卷九·孝獻帝紀第九》"
+        },
+        {
+          "id": "liubei-houhan-jianan23-gengji-nanyuan-ahcb",
+          "work": "houhanshu",
+          "source": "a03-009-ahcb",
+          "paragraph": 31,
+          "from": "三輔決錄曰：「時有京兆全禕，字德偉，自以代爲漢臣，乃發憤，與耿紀、韋晃欲挾天子以攻魏，南援劉備。事敗，夷三族。」",
+          "through": "三輔決錄曰：「時有京兆全禕，字德偉，自以代爲漢臣，乃發憤，與耿紀、韋晃欲挾天子以攻魏，南援劉備。事敗，夷三族。」",
+          "citation": "《後漢書·卷九·孝獻帝紀第九》"
+        },
+        {
+          "id": "liubei-houhan-jianan24-qu-hanzhong-cheng-wang-ahcb",
+          "work": "houhanshu",
+          "source": "a03-009-ahcb",
+          "paragraph": 32,
+          "from": "夏五月，劉備取漢中。",
+          "through": "秋七月庚子，劉備自稱漢中王。",
+          "citation": "《後漢書·卷九·孝獻帝紀第九》"
+        },
+        {
+          "id": "liubei-houhan-zhangwu1-chengdi-yu-shu-ahcb",
+          "work": "houhanshu",
+          "source": "a03-009-ahcb",
+          "paragraph": 34,
+          "from": "明年，劉備稱帝于蜀，孫權亦自王於吳，於是天下遂三分矣。",
+          "through": "明年，劉備稱帝于蜀，孫權亦自王於吳，於是天下遂三分矣。",
+          "citation": "《後漢書·卷九·孝獻帝紀第九》"
         }
       ],
       "exclusions": [
@@ -239297,6 +239342,72 @@
           "id": "liubei-excl-jianan24-shuiyi-sunquan",
           "work": "houhanshu",
           "source": "a03-009",
+          "paragraph": 32,
+          "from": "八月，漢水溢。冬十一月，孫權取荊州。",
+          "through": "八月，漢水溢。冬十一月，孫權取荊州。",
+          "quote": "八月，漢水溢。冬十一月，孫權取荊州。",
+          "citation": "《後漢書·卷九·孝獻帝紀第九》",
+          "reason": "八月漢水溢、冬十一月孫權取荊州，皆水災與孫權事，與劉備無關，不作摘錄。"
+        },
+        {
+          "id": "liubei-excl-jianan19-xiasi-han-ahcb",
+          "work": "houhanshu",
+          "source": "a03-009-ahcb",
+          "paragraph": 27,
+          "from": "十九年，夏四月，旱。",
+          "through": "十九年，夏四月，旱。",
+          "quote": "十九年，夏四月，旱。",
+          "citation": "《後漢書·卷九·孝獻帝紀第九》",
+          "reason": "十九年夏四月旱，天象災異記，無劉備事蹟，不作摘錄。"
+        },
+        {
+          "id": "liubei-excl-jianan19-songjian-fuhou-ahcb",
+          "work": "houhanshu",
+          "source": "a03-009-ahcb",
+          "paragraph": 27,
+          "from": "冬十月，曹操遣將夏侯淵討宋建于枹罕，獲之。枹罕，縣，屬金城郡，今河州縣也。魏志曰：「淵字妙才，沛國譙人。」十一月丁卯，曹操殺皇后伏氏，滅其族及二皇子。",
+          "through": "冬十月，曹操遣將夏侯淵討宋建于枹罕，獲之。枹罕，縣，屬金城郡，今河州縣也。魏志曰：「淵字妙才，沛國譙人。」十一月丁卯，曹操殺皇后伏氏，滅其族及二皇子。",
+          "quote": "冬十月，曹操遣將夏侯淵討宋建于枹罕，獲之。枹罕，縣，屬金城郡，今河州縣也。魏志曰：「淵字妙才，沛國譙人。」十一月丁卯，曹操殺皇后伏氏，滅其族及二皇子。",
+          "citation": "《後漢書·卷九·孝獻帝紀第九》",
+          "reason": "冬十月曹操遣夏侯淵討宋建、枹罕縣注、魏志曰夏侯淵字妙才、十一月曹操殺伏皇后滅其族，皆曹操、夏侯淵、伏皇后事，與劉備無關，不作摘錄。"
+        },
+        {
+          "id": "liubei-excl-jianan23-gengji-qibing-ahcb",
+          "work": "houhanshu",
+          "source": "a03-009-ahcb",
+          "paragraph": 31,
+          "from": "二十三年春正月甲子，少府耿紀、丞相司直韋晃起兵誅曹操，不克，夷三族。",
+          "through": "二十三年春正月甲子，少府耿紀、丞相司直韋晃起兵誅曹操，不克，夷三族。",
+          "quote": "二十三年春正月甲子，少府耿紀、丞相司直韋晃起兵誅曹操，不克，夷三族。",
+          "citation": "《後漢書·卷九·孝獻帝紀第九》",
+          "reason": "二十三年春正月耿紀、韋晃起兵誅曹操、不克夷三族，耿紀等起兵事，無劉備本人事蹟，不作摘錄。"
+        },
+        {
+          "id": "liubei-excl-jianan23-xingbei-duyu-ahcb",
+          "work": "houhanshu",
+          "source": "a03-009-ahcb",
+          "paragraph": 31,
+          "from": "三月，有星孛于東方。杜預注左傳云「平旦，衆星皆沒，而孛星乃見」，故不言所在之次。",
+          "through": "三月，有星孛于東方。杜預注左傳云「平旦，衆星皆沒，而孛星乃見」，故不言所在之次。",
+          "quote": "三月，有星孛于東方。杜預注左傳云「平旦，衆星皆沒，而孛星乃見」，故不言所在之次。",
+          "citation": "《後漢書·卷九·孝獻帝紀第九》",
+          "reason": "三月星孛于東方及杜預注左傳解孛星，天象注釋，無劉備事蹟，不作摘錄。"
+        },
+        {
+          "id": "liubei-excl-jianan24-rishi-ahcb",
+          "work": "houhanshu",
+          "source": "a03-009-ahcb",
+          "paragraph": 32,
+          "from": "二十四年春二月壬子晦，日有食之。",
+          "through": "二十四年春二月壬子晦，日有食之。",
+          "quote": "二十四年春二月壬子晦，日有食之。",
+          "citation": "《後漢書·卷九·孝獻帝紀第九》",
+          "reason": "二十四年春二月日食，天象記，無劉備事蹟，不作摘錄。"
+        },
+        {
+          "id": "liubei-excl-jianan24-shuiyi-sunquan-ahcb",
+          "work": "houhanshu",
+          "source": "a03-009-ahcb",
           "paragraph": 32,
           "from": "八月，漢水溢。冬十一月，孫權取荊州。",
           "through": "八月，漢水溢。冬十一月，孫權取荊州。",
