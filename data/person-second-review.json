@@ -233958,9 +233958,11 @@
           "work": "jinshu",
           "source": "a05-018-ahcb",
           "paragraph": 40,
-          "term": "士燮",
           "quote": "交會差率，七十二萬三千七百四十九。",
-          "reason": "本段為晉書曆志曆法推算文字，全段未提及士燮，與士燮生平無關，不單立為燮摘錄。"
+          "reason": "本段為晉書曆志曆法推算文字，全段未提及士燮，與士燮生平無關，不單立為燮摘錄。",
+          "from": "交會差率，七十二萬三千七百四十九。",
+          "through": "交會差率，七十二萬三千七百四十九。",
+          "citation": "《晉書·卷十八·志第八》"
         },
         {
           "id": "shixie-excl-jinshu-lifa-xiaofen-wuguan",
@@ -234009,9 +234011,11 @@
           "work": "jinshu",
           "source": "a05-018-ahcb",
           "paragraph": 44,
-          "term": "士燮",
           "quote": "交會差率，三萬七千二百四十九。",
-          "reason": "本段為晉書曆法推算文字，全段未提及士燮，與士燮生平無關，不單立為燮摘錄。"
+          "reason": "本段為晉書曆法推算文字，全段未提及士燮，與士燮生平無關，不單立為燮摘錄。",
+          "from": "交會差率，三萬七千二百四十九。",
+          "through": "交會差率，三萬七千二百四十九。",
+          "citation": "《晉書·卷十八·志第八》"
         },
         {
           "id": "shixie-excl-jinshu-lifa-jiaohuicha-p36-wuguan",
@@ -234106,9 +234110,11 @@
           "work": "jinshu",
           "source": "a05-018-ahcb",
           "paragraph": 48,
-          "term": "士燮",
           "quote": "交會差率，十四萬八百五十九。",
-          "reason": "本段為晉書曆法推算文字，全段未提及士燮，與士燮生平無關，不單立為燮摘錄。"
+          "reason": "本段為晉書曆法推算文字，全段未提及士燮，與士燮生平無關，不單立為燮摘錄。",
+          "from": "交會差率，十四萬八百五十九。",
+          "through": "交會差率，十四萬八百五十九。",
+          "citation": "《晉書·卷十八·志第八》"
         },
         {
           "id": "shixie-excl-jinshu-zhoujunchanchi-p083",
@@ -234137,9 +234143,11 @@
           "work": "jinshu",
           "source": "a05-018-ahcb",
           "paragraph": 271,
-          "term": "士燮",
           "quote": "入交限，一萬一百四。",
-          "reason": "本段為晉書曆法推算文字，全段未提及士燮，與士燮生平無關，不單立為燮摘錄。"
+          "reason": "本段為晉書曆法推算文字，全段未提及士燮，與士燮生平無關，不單立為燮摘錄。",
+          "from": "入交限，一萬一百四。",
+          "through": "入交限，一萬一百四。",
+          "citation": "《晉書·卷十八·志第八》"
         },
         {
           "id": "shixie-excl-jinshu-dili-liangguo-p60",
