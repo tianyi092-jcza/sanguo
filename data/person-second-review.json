@@ -238878,18 +238878,22 @@
           "work": "houhanshu",
           "source": "a03-074b-ahcb",
           "paragraph": 24,
-          "term": "劉備",
-          "quote": "以劉備而敵曹公，不當也",
-          "reason": "本段主體為傅巽說劉琮歸降，劉備僅作比較對象出現於論證中，無劉備本人行動或新事實，不摘錄。"
+          "quote": "琮曰：「今與諸君據全楚之地，守先君之業，以觀天下，何爲不可？」",
+          "reason": "本段主體為傅巽說劉琮歸降，劉備僅作比較對象出現於論證中，無劉備本人行動或新事實，不摘錄。",
+          "from": "琮曰：「今與諸君據全楚之地，守先君之業，以觀天下，何爲不可？」",
+          "through": "巽曰：「誠以劉備不足禦曹公，則雖全楚不能以自存也。誠以劉備足禦曹公，則備不爲將軍下也。願將軍勿疑。」",
+          "citation": "《後漢書·卷七十四下·劉表傳》"
         },
         {
           "id": "liubei-excl-hhs-liucong-jiang-bei-ben-xiakou-yilu",
           "work": "houhanshu",
           "source": "a03-074b-ahcb",
           "paragraph": 25,
-          "term": "劉備",
-          "quote": "琮舉州請降，劉備奔夏口。",
-          "reason": "劉琮降、劉備奔夏口一事已另錄三國志 a04-006 第 36 段及 a04-001 第 23 段摘錄，本段僅為後漢書劉表傳同事件異文，附夏口地注，無劉備新事實，不重複摘錄。"
+          "quote": "及操軍到襄陽，琮舉州請降，劉備奔夏口。",
+          "reason": "劉琮降、劉備奔夏口一事已另錄三國志 a04-006 第 36 段及 a04-001 第 23 段摘錄，本段僅為後漢書劉表傳同事件異文，附夏口地注，無劉備新事實，不重複摘錄。",
+          "from": "及操軍到襄陽，琮舉州請降，劉備奔夏口。",
+          "through": "及操軍到襄陽，琮舉州請降，劉備奔夏口。",
+          "citation": "《後漢書·卷七十四下·劉表傳》"
         },
         {
           "id": "liubei-excl-hhs-sunce-jian-shu-xuande-zhengmeng",
@@ -239759,6 +239763,83 @@
           "quote": "在荊州幾二十年，家無餘積。",
           "citation": "《後漢書·卷七十四下·劉表傳》",
           "reason": "在荊州幾二十年家無餘積，劉表在荊州事，與劉備無關，不作摘錄。"
+        },
+        {
+          "id": "liubei-excl-hhs-biao-bing-qi-gui-cong-si",
+          "work": "houhanshu",
+          "source": "a03-074b-ahcb",
+          "paragraph": 24,
+          "from": "及表病甚，琦歸省疾，素慈孝，允等恐其見表而父子相感，更有託後之意，乃謂琦曰：「將軍命君撫臨江夏，其任至重。今釋衆擅來，必見譴怒。傷親之歡，重增其疾，非孝敬之道也。」",
+          "through": "蒯越、韓嵩及東曹掾傅巽等說琮歸降。",
+          "quote": "及表病甚，琦歸省疾，素慈孝，允等恐其見表而父子相感，更有託後之意，乃謂琦曰：「將軍命君撫臨江夏，其任至重。今釋衆擅來，必見譴怒。傷親之歡，重增其疾，非孝敬之道也。」",
+          "citation": "《後漢書·卷七十四下·劉表傳》",
+          "reason": "表病甚、琦歸省疾、琮為嗣、琦走江南、說琮歸降，皆劉表父子事，無劉備事蹟，不作摘錄。"
+        },
+        {
+          "id": "liubei-excl-hhs-fuzi-xun-zhuan",
+          "work": "houhanshu",
+          "source": "a03-074b-ahcb",
+          "paragraph": 24,
+          "from": "傅子曰：「巽字公悌，瓌瑋博達，有知人監識。」",
+          "through": "傅子曰：「巽字公悌，瓌瑋博達，有知人監識。」",
+          "quote": "傅子曰：「巽字公悌，瓌瑋博達，有知人監識。」",
+          "citation": "《後漢書·卷七十四下·劉表傳》",
+          "reason": "傅子曰注傅巽小傳，無劉備事蹟，不作摘錄。"
+        },
+        {
+          "id": "liubei-excl-hhs-xiakou-dizhu",
+          "work": "houhanshu",
+          "source": "a03-074b-ahcb",
+          "paragraph": 25,
+          "from": "夏口，城，今之鄂州也。",
+          "through": "杜預注曰：「漢水入江，今夏口也。」",
+          "quote": "夏口，城，今之鄂州也。",
+          "citation": "《後漢書·卷七十四下·劉表傳》",
+          "reason": "夏口地名注（左傳、杜預注），無劉備事蹟，不作摘錄。"
+        },
+        {
+          "id": "liubei-excl-hhs-cao-feng-cong-yue-song-yi",
+          "work": "houhanshu",
+          "source": "a03-074b-ahcb",
+          "paragraph": 25,
+          "from": "操以琮爲青州刺史，封列侯。",
+          "through": "其餘多至大官。",
+          "quote": "操以琮爲青州刺史，封列侯。",
+          "citation": "《後漢書·卷七十四下·劉表傳》",
+          "reason": "操封琮為青州刺史、蒯越韓嵩鄧義等受官，皆降者受官事，無劉備事蹟，不作摘錄。"
+        },
+        {
+          "id": "liubei-excl-hhs-cao-bai-chibi",
+          "work": "houhanshu",
+          "source": "a03-074b-ahcb",
+          "paragraph": 26,
+          "from": "操後敗於赤壁，赤壁，山名也，在今鄂州蒲圻縣。",
+          "through": "操後敗於赤壁，赤壁，山名也，在今鄂州蒲圻縣。",
+          "quote": "操後敗於赤壁，赤壁，山名也，在今鄂州蒲圻縣。",
+          "citation": "《後漢書·卷七十四下·劉表傳》",
+          "reason": "操敗於赤壁及赤壁地注，無劉備本人行動，不作摘錄。"
+        },
+        {
+          "id": "liubei-excl-hhs-qi-zu-mingnian",
+          "work": "houhanshu",
+          "source": "a03-074b-ahcb",
+          "paragraph": 26,
+          "from": "明年卒。",
+          "through": "明年卒。",
+          "quote": "明年卒。",
+          "citation": "《後漢書·卷七十四下·劉表傳》",
+          "reason": "琦明年卒，無劉備事蹟，不作摘錄。"
+        },
+        {
+          "id": "liubei-excl-hhs-cao-zheng-jingzhou-zhangsong-yi-cao",
+          "work": "houhanshu",
+          "source": "a03-075",
+          "paragraph": 9,
+          "from": "十三年，曹操自將征荊州，璋乃遣使致敬。",
+          "through": "璋因遣別駕從事張松詣操，而操不相接禮。",
+          "quote": "十三年，曹操自將征荊州，璋乃遣使致敬。",
+          "citation": "《後漢書·卷七十五·劉焉列傳（附劉璋傳）》",
+          "reason": "操自將征荊州、璋遣使致敬、松詣操不相接禮，皆操璋事，劉備僅見於已摘後句「勸璋絕曹氏，而結好劉備」，不重複摘錄。"
         }
       ],
       "unresolved": []
