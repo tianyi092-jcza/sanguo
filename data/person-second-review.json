@@ -242142,6 +242142,50 @@
           "quote": "術遣將紀靈等步騎三萬以攻備，備求救於布。",
           "citation": "《後漢書·卷七十五·袁術傳》",
           "reason": "與《後漢書》卷七十五 a03-075:33 同段異本，內容重複，已於 a03-075:33 摘錄，不重複計入。"
+        },
+        {
+          "id": "liubei-excl-hhs-lubu-attack-pei-mirror",
+          "work": "houhanshu",
+          "source": "a03-075-ahcb",
+          "paragraph": 37,
+          "quote": "建安二年，布遂復從袁術，遣順攻劉備於沛，破之。",
+          "reason": "與《後漢書》卷七十五 a03-075:38 同段異本，內容重複，已於 a03-075:38 摘錄與排除，不重複計入。",
+          "from": "建安二年，布遂復從袁術，遣順攻劉備於沛，破之。",
+          "through": "術亦不能救。",
+          "citation": "《後漢書·卷七十五·呂布傳》"
+        },
+        {
+          "id": "liubei-excl-hhs-lubu-baimen-mirror",
+          "work": "houhanshu",
+          "source": "a03-075-ahcb",
+          "paragraph": 38,
+          "quote": "曹操壍圍之，壅沂、泗以灌其城，三月，上下離心。",
+          "reason": "與《後漢書》卷七十五 a03-075:39 同段異本，內容重複，已於 a03-075:39 摘錄與排除，不重複計入。",
+          "from": "曹操壍圍之，壅沂、泗以灌其城，三月，上下離心。",
+          "through": "布及宮、順皆縊殺之，傳首許市。",
+          "citation": "《後漢書·卷七十五·呂布傳》"
+        },
+        {
+          "id": "liubei-excl-hhs-zhangsong-jiehao-mirror",
+          "work": "houhanshu",
+          "source": "a03-075-ahcb",
+          "paragraph": 8,
+          "quote": "十三年，曹操自將征荊州，璋乃遣使致敬。",
+          "reason": "與《後漢書》卷七十五 a03-075:9 同段異本，內容重複，已於 a03-075:9 摘錄與排除，不重複計入。",
+          "from": "十三年，曹操自將征荊州，璋乃遣使致敬。",
+          "through": "璋從之。",
+          "citation": "《後漢書·卷七十五·劉焉列傳（附劉璋傳）》"
+        },
+        {
+          "id": "liubei-excl-hhs-liuzhang-ying-bei-mirror",
+          "work": "houhanshu",
+          "source": "a03-075-ahcb",
+          "paragraph": 9,
+          "quote": "十六年，璋聞曹操當遣兵向漢中討張魯，內懷恐懼，松復說璋迎劉備以拒操。",
+          "reason": "與《後漢書》卷七十五 a03-075:10 同段異本，內容重複，已於 a03-075:10 摘錄與排除，不重複計入。",
+          "from": "十六年，璋聞曹操當遣兵向漢中討張魯，內懷恐懼，松復說璋迎劉備以拒操。",
+          "through": "璋一無所納。",
+          "citation": "《後漢書·卷七十五·劉焉列傳（附劉璋傳）》"
         }
       ],
       "unresolved": []
