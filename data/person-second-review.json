@@ -237351,7 +237351,7 @@
           "work": "sanguozhi",
           "source": "a04-001",
           "paragraph": 14,
-          "from": "公遣劉備、朱靈要之。會術病死。程昱、郭嘉聞公遣備，言於公曰：「劉備不可縱。」公悔，追之不及。備之未東也，陰與董承等謀反，至下邳，遂殺徐州刺史車胄，舉兵屯沛。遣劉岱、王忠擊之，不克。",
+          "from": "術欲從下邳北過，公遣劉備、朱靈要之。會術病死。程昱、郭嘉聞公遣備，言於公曰：「劉備不可縱。」公悔，追之不及。備之未東也，陰與董承等謀反，至下邳，遂殺徐州刺史車胄，舉兵屯沛。遣劉岱、王忠擊之，不克。",
           "through": "公遣劉備、朱靈要之。會術病死。程昱、郭嘉聞公遣備，言於公曰：「劉備不可縱。」公悔，追之不及。備之未東也，陰與董承等謀反，至下邳，遂殺徐州刺史車胄，舉兵屯沛。遣劉岱、王忠擊之，不克。",
           "citation": "《三國志·魏書一·武帝紀》"
         },
@@ -238812,6 +238812,69 @@
           "from": "蜀志曰：「備顧自見其耳。」",
           "through": "蜀志曰：「備顧自見其耳。」",
           "citation": "《後漢書·卷七十五·呂布傳》"
+        },
+        {
+          "id": "liubei-sg-chengyu-advise-kill-bei",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 10,
+          "from": "程昱說公曰：「觀劉備有雄才而甚得衆心，終不為人下，不如早圖之。」",
+          "through": "公曰：「方今收英雄時也，殺一人而失天下之心，不可。」",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-pei-bei-yu-daideng",
+          "work": "peizhu",
+          "source": "a04-001",
+          "paragraph": 14,
+          "from": "獻帝春秋曰：備謂岱等曰：「使汝百人來，其無如我何；曹公自來，未可知耳！」",
+          "through": "獻帝春秋曰：備謂岱等曰：「使汝百人來，其無如我何；曹公自來，未可知耳！」",
+          "citation": "裴注引《獻帝春秋》"
+        },
+        {
+          "id": "liubei-sg-gong-yue-bei-renjie",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 15,
+          "from": "五年春正月，董承等謀泄，皆伏誅。",
+          "through": "公曰：「夫劉備，人傑也，今不擊，必為後患。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-pei-sunsheng-bei-renjie",
+          "work": "peizhu",
+          "source": "a04-001",
+          "paragraph": 15,
+          "from": "孫盛魏氏春秋云：荅諸將曰：「劉備，人傑也，將生憂寡人。」",
+          "through": "孫盛魏氏春秋云：荅諸將曰：「劉備，人傑也，將生憂寡人。」",
+          "citation": "裴注引孫盛《魏氏春秋》"
+        },
+        {
+          "id": "liubei-pei-songzhi-ping-sunsheng",
+          "work": "peizhu",
+          "source": "a04-001",
+          "paragraph": 15,
+          "from": "臣松之以為史之記言，旣多潤色，故前載所述有非實者矣，後之作者又生意改之，於失實也，不亦彌遠乎！",
+          "through": "袁紹雖有大志，而見事遟，必不動也。」",
+          "citation": "裴松之按語"
+        },
+        {
+          "id": "liubei-sg-guanyu-return-liubei",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 15,
+          "from": "關羽亡歸劉備。",
+          "through": "關羽亡歸劉備。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-sg-shao-shi-bei-zhu-pi",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 15,
+          "from": "汝南降賊劉辟等叛應紹，略許下。",
+          "through": "備走，遂破辟屯。",
+          "citation": "《三國志·魏書一·武帝紀》"
         }
       ],
       "exclusions": [
@@ -240303,6 +240366,237 @@
           "quote": "秋八月，圍雍丘。",
           "citation": "《三國志·魏書一·武帝紀》",
           "reason": "秋八月圍雍丘、冬十月天子拜太祖兖州牧、十二月雍丘潰超自殺夷邈三族、邈詣袁術請救被殺兖州平遂東略陳地、是歲長安亂天子東遷敗于曹陽渡河幸安邑，皆太祖平兖州與天子東遷事，未提劉備，不作摘錄。"
+        },
+        {
+          "id": "liubei-excl-wudi-ying-tianzi-liupi",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 10,
+          "from": "建安元年春正月，太祖軍臨武平，袁術所置陳相袁嗣降。",
+          "through": "秋七月，楊奉、韓暹以天子還洛陽，",
+          "quote": "建安元年春正月，太祖軍臨武平，袁術所置陳相袁嗣降。",
+          "reason": "建安元年太祖迎天子、討黃巾劉辟事。劉辟為汝南、潁川黃巾賊，非劉備；餘皆太祖迎天子事，與劉備無關。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-wudi-xiandi-tianzi-huanluo",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 10,
+          "from": "獻帝春秋曰：天子初至洛陽，幸城西故中常侍趙忠宅。",
+          "through": "獻帝紀曰：又領司隷校尉。",
+          "quote": "獻帝春秋曰：天子初至洛陽，幸城西故中常侍趙忠宅。",
+          "reason": "獻帝春秋曰、獻帝紀曰注：天子還洛陽、太祖假節鉞錄尚書事、領司隷校尉，未提劉備。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-wudi-luoyang-canpo-du-xu",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 10,
+          "from": "洛陽殘破，董昭等勸太祖都許。",
+          "through": "自天子西遷，朝廷日亂，至是宗廟社稷制度始立。",
+          "quote": "洛陽殘破，董昭等勸太祖都許。",
+          "reason": "洛陽殘破、董昭勸都許、車駕出轘轅、宗廟社稷制度始立，皆太祖／朝廷事，未提劉備。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-wudi-zhangfan-hanji-tianzi",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 10,
+          "from": "張璠漢紀曰：初，天子敗於曹陽，欲浮河東下。",
+          "through": "是歲用棗祗、韓浩等議，始興屯田。",
+          "quote": "張璠漢紀曰：初，天子敗於曹陽，欲浮河東下。",
+          "reason": "張璠漢紀曰注：天子敗於曹陽、王立言天命、公征奉拔梁屯、紹為太尉、拜公司空、棗祗韓浩屯田，未提劉備。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-wudi-weishu-tuntian",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 10,
+          "from": "魏書曰：自遭荒亂，率乏糧穀。",
+          "through": "征伐四方，無運糧之勞，遂兼滅羣賊，克平天下。",
+          "quote": "魏書曰：自遭荒亂，率乏糧穀。",
+          "reason": "魏書曰注：荒亂乏糧、太祖屯田許下得穀百萬斛，未提劉備。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-wudi-zhangji-nanyang",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 10,
+          "from": "張濟自關中走南陽。",
+          "through": "濟死，從子繡領其衆。",
+          "quote": "張濟自關中走南陽。",
+          "reason": "張濟自關中走南陽、從子繡領其衆，未提劉備。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-wudi-huan-xu-zhangxiu",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 12,
+          "from": "三年春正月，公還許，初置軍師祭酒。",
+          "through": "夏五月，劉表遣兵救繡，以絕軍後。",
+          "quote": "三年春正月，公還許，初置軍師祭酒。",
+          "reason": "公還許置軍師祭酒、圍張繡、劉表遣兵救繡，未提劉備。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-wudi-xiandichunqiu-tianfeng-anzhong",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 12,
+          "from": "獻帝春秋曰：袁紹叛卒詣公云：「田豐使紹早襲許，若挾天子以令諸侯，四海可指麾而定。」",
+          "through": "公曰：「虜遏吾歸師，而與吾死地戰，吾是以知勝矣。」",
+          "quote": "獻帝春秋曰：袁紹叛卒詣公云：「田豐使紹早襲許，若挾天子以令諸侯，四海可指麾而定。」",
+          "reason": "獻帝春秋曰注：田豐使紹早襲許、公解繡圍、安衆破繡、荀彧問策，未提劉備。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-wudi-dongzheng-bu-zangba",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 12,
+          "from": "九月，公東征布。",
+          "through": "布敗，獲霸等，公厚納待，遂割青、徐二州附于海以委焉，分琅邪、東海、北海為城陽、利城、昌慮郡。",
+          "quote": "九月，公東征布。",
+          "reason": "公東征布、屠彭城、下邳破布、臧霸等聚衆從布。布之破劉備也僅為霸等從布之背景，布破備已見他摘錄。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-wudi-zhangyang-weisang-yuan-shao",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 14,
+          "from": "四年春二月，公還至昌邑。",
+          "through": "袁術自敗於陳，稍困，袁譚自青州遣迎之。",
+          "quote": "四年春二月，公還至昌邑。",
+          "reason": "張楊楊醜眭固、魏种、袁紹并公孫瓚、公進軍黎陽、張繡降、公軍官渡、袁術自敗，未提劉備。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-wudi-weishigushi-liudai",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 14,
+          "from": "魏武故事曰：岱字公山，沛國人。",
+          "through": "以司空長史從征伐有功，封列侯。",
+          "quote": "魏武故事曰：岱字公山，沛國人。",
+          "reason": "魏武故事曰注：劉岱字公山事。劉岱非劉備。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-wudi-weilue-wangzhong-liuxun",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 14,
+          "from": "魏略曰：王忠，扶風人，少為亭長。",
+          "through": "廬江太守劉勳率衆降，封為列侯。",
+          "quote": "魏略曰：王忠，扶風人，少為亭長。",
+          "reason": "魏略曰注：王忠噉人事、劉勳率衆降，未提劉備。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-wudi-guandu-zhanyi-qian",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 15,
+          "from": "公還官渡，紹卒不出。",
+          "through": "紹進保陽武。",
+          "quote": "公還官渡，紹卒不出。",
+          "reason": "官渡前哨：公還官渡、紹攻白馬、荀攸說公、白馬延津之戰。文醜與劉備將五六千騎僅為戰況附帶，未成劉備事件。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-wudi-guandu-lianying",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 15,
+          "from": "八月，紹連營稍前，依沙塠為屯，東西數十里。",
+          "through": "公亦分營與相當，合戰不利。",
+          "quote": "八月，紹連營稍前，依沙塠為屯，東西數十里。",
+          "reason": "紹連營稍前、公分營相當合戰不利，未提劉備。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-wudi-hanjinchunqiu-xuyou",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 15,
+          "from": "羽鑿齒漢晉春秋曰：許攸說紹曰：「公無與操相攻也。急分諸軍持之，而徑從他道迎天子，則事立濟矣。」",
+          "through": "時公兵不滿萬，傷者十二三。",
+          "quote": "羽鑿齒漢晉春秋曰：許攸說紹曰：「公無與操相攻也。急分諸軍持之，而徑從他道迎天子，則事立濟矣。」",
+          "reason": "漢晉春秋曰注：許攸說紹迎天子、紹不從、公兵不滿萬，未提劉備。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-wudi-songzhi-ping-bingli",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 15,
+          "from": "臣松之以為魏武初起兵，已有衆五千，自後百戰百勝，敗者十二三而已矣。",
+          "through": "本紀及世語並云公時有騎六百餘匹，繇馬為安在哉？",
+          "quote": "臣松之以為魏武初起兵，已有衆五千，自後百戰百勝，敗者十二三而已矣。",
+          "reason": "臣松之按語：魏武兵力考辨（初起五千、破黃巾降卒三十餘萬、紹衆十餘萬、鍾繇送馬），未涉劉備事。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-wudi-shao-jin-guandu-sunce",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 15,
+          "from": "紹復進臨官渡，起土山地道。",
+          "through": "孫策聞公與紹相持，乃謀襲許，未發，為刺客所殺。",
+          "quote": "紹復進臨官渡，起土山地道。",
+          "reason": "紹復進臨官渡、荀彧勸公勿還許、孫策謀襲許被殺，未提劉備。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-wudi-yun-gu-wuchao",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 15,
+          "from": "袁紹運穀車數千乘至，公用荀攸計，遣徐晃、史渙邀擊，大破之，盡燒其車。",
+          "through": "士卒皆殊死戰，大破瓊等，皆斬之。",
+          "quote": "袁紹運穀車數千乘至，公用荀攸計，遣徐晃、史渙邀擊，大破之，盡燒其車。",
+          "reason": "袁紹運穀、烏巢之戰、公破瓊等，未提劉備。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-wudi-caomanzhuan-xuyou-ben",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 15,
+          "from": "曹瞞傳曰：公聞攸來，跣出迎之，撫掌笑曰：「子卿遠來，吾事濟矣！」",
+          "through": "追之不及，盡收其輜重圖書珎寶，虜其衆。",
+          "quote": "曹瞞傳曰：公聞攸來，跣出迎之，撫掌笑曰：「子卿遠來，吾事濟矣！」",
+          "reason": "曹瞞傳曰注：許攸來奔、烏巢焚糧、紹衆大潰，未提劉備。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-wudi-xiandiju-shao-liyu",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 15,
+          "from": "獻帝起居注曰：公上言「大將軍鄴侯袁紹前與兾州牧韓馥立故大司馬劉虞，刻作金璽，遣故任長畢瑜詣虞，為說命錄之數。又紹與臣書云：『可都鄄城，當有所立。』擅鑄金銀印，孝廉計吏，皆往詣紹。從弟濟陰太守敘與紹書云：『今海內喪敗，天意實在我家，神應有徵，當在尊兄。南兄臣下欲使即位，南兄言，以年則北兄長，以位則北兄重。便欲送璽，會曹操斷道。』紹宗族累世受國重恩，而凶逆無道，乃至於此。輙勒兵馬，與戰官渡，乘聖朝之威，得斬紹大將淳于瓊等八人首，遂大破潰。紹與子譚輕身迸走。凡斬首七萬餘級，輜重財物巨億。」",
+          "through": "公收紹書中，得許下及軍中人書，皆焚之。",
+          "quote": "獻帝起居注曰：公上言「大將軍鄴侯袁紹前與兾州牧韓馥立故大司馬劉虞，刻作金璽，遣故任長畢瑜詣虞，為說命錄之數。又紹與臣書云：『可都鄄城，當有所立。』擅鑄金銀印，孝廉計吏，皆往詣紹。從弟濟陰太守敘與紹書云：『今海內喪敗，天意實在我家，神應有徵，當在尊兄。南兄臣下欲使即位，南兄言，以年則北兄長，以位則北兄重。便欲送璽，會曹操斷道。』紹宗族累世受國重恩，而凶逆無道，乃至於此。輙勒兵馬，與戰官渡，乘聖朝之威，得斬紹大將淳于瓊等八人首，遂大破潰。紹與子譚輕身迸走。凡斬首七萬餘級，輜重財物巨億。」",
+          "reason": "獻帝起居注曰注：紹立劉虞金璽、公收紹書焚之，未提劉備。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-wudi-weishichunqiu-po-shao",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 15,
+          "from": "魏氏春秋曰：公云：「當紹之彊，孤猶不能自保，而況衆人乎！」",
+          "through": "至是凡五十年，而公破紹，天下莫敵矣。",
+          "quote": "魏氏春秋曰：公云：「當紹之彊，孤猶不能自保，而況衆人乎！」",
+          "reason": "魏氏春秋曰注：公云當紹之彊、殷馗天文、公破紹，未提劉備。",
+          "citation": "《三國志·魏書一·武帝紀》"
         }
       ],
       "unresolved": []
