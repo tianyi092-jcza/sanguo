@@ -241889,6 +241889,50 @@
           "quote": "暹矜功恣睢，恣睢，自任用之貌。",
           "citation": "《後漢書·卷七十二·列傳第六十二 董卓傳》",
           "reason": "與《後漢書》卷七十二 a03-072:32 同段異本，內容重複，已於 a03-072:32 摘錄與排除，不重複計入。"
+        },
+        {
+          "id": "liubei-excl-hhs-dongcheng-yidai-mirror",
+          "work": "houhanshu",
+          "source": "a03-072-ahcb",
+          "paragraph": 34,
+          "from": "自都許之後，權歸曹氏，天子緫己，百官備員而已。",
+          "through": "事泄，承、服、輯、碩皆爲操所誅。",
+          "quote": "自都許之後，權歸曹氏，天子緫己，百官備員而已。",
+          "citation": "《後漢書·卷七十二·列傳第六十二 董卓傳》",
+          "reason": "與《後漢書》卷七十二 a03-072:35 同段異本，內容重複，已於 a03-072:35 摘錄與排除，不重複計入。"
+        },
+        {
+          "id": "liubei-excl-hhs-hansui-mateng-mirror",
+          "work": "houhanshu",
+          "source": "a03-072-ahcb",
+          "paragraph": 35,
+          "from": "韓遂與馬騰自還涼州，更相戰爭，乃下隴據關中。",
+          "through": "魏志曰：「泉字妙才，沛國人也，爲征西護軍，魏太祖使帥諸將討建，拔之。」",
+          "quote": "韓遂與馬騰自還涼州，更相戰爭，乃下隴據關中。",
+          "citation": "《後漢書·卷七十二·列傳第六十二 董卓傳》",
+          "reason": "與《後漢書》卷七十二 a03-072:36 同段異本，內容重複，已於 a03-072:36 摘錄與排除，不重複計入。"
+        },
+        {
+          "id": "liubei-excl-hhs-tianfeng-shuo-shao-mirror",
+          "work": "houhanshu",
+          "source": "a03-074-ahcb",
+          "paragraph": 25,
+          "from": "五年，左將軍劉備殺徐州刺史車胄，據沛以背曹操。",
+          "through": "紹聞而怒之，從此遂疏焉。",
+          "quote": "五年，左將軍劉備殺徐州刺史車胄，據沛以背曹操。",
+          "citation": "《後漢書·卷七十四上·列傳第六十四上 袁紹傳》",
+          "reason": "與《後漢書》卷七十四上 a03-074:26 同段異本，內容重複，已於 a03-074:26 摘錄與排除，不重複計入。"
+        },
+        {
+          "id": "liubei-excl-hhs-tianfeng-jian-shao-mirror",
+          "work": "houhanshu",
+          "source": "a03-074-ahcb",
+          "paragraph": 26,
+          "from": "曹操畏紹過河，乃急擊備，遂破之。",
+          "through": "乃先宣檄曰：",
+          "quote": "曹操畏紹過河，乃急擊備，遂破之。",
+          "citation": "《後漢書·卷七十四上·列傳第六十四上 袁紹傳》",
+          "reason": "與《後漢書》卷七十四上 a03-074:27 同段異本，內容重複，已於 a03-074:27 摘錄與排除，不重複計入。"
         }
       ],
       "unresolved": []
