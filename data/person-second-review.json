@@ -235396,6 +235396,15 @@
           "from": "二月，韓暹攻衞將軍董承。",
           "through": "二月，韓暹攻衞將軍董承。",
           "citation": "《後漢書·卷九·孝獻帝紀第九》"
+        },
+        {
+          "id": "dongcheng-hhs-dongzhuo-anji",
+          "work": "houhanshu",
+          "source": "a03-072",
+          "paragraph": 29,
+          "from": "又以故牛輔部曲董承為安集將軍。",
+          "through": "汜等並侍送乘輿。",
+          "citation": "《後漢書·卷七十二·董卓傳》"
         }
       ],
       "exclusions": [
@@ -235806,6 +235815,105 @@
           "from": "夏六月，袁術死。",
           "through": "續漢志曰：「女子李娥，年六十餘死，瘞於城外。有行人聞冢中有聲，告家人出之。」",
           "citation": "《後漢書·卷九·孝獻帝紀第九》"
+        },
+        {
+          "id": "dongcheng-excl-xiandi-p13-zhengwen-hou",
+          "work": "houhanshu",
+          "source": "a03-009",
+          "paragraph": 13,
+          "from": "秋七月，立皇子馮為南陽王。",
+          "through": "權字仲謀。",
+          "quote": "秋七月，立皇子馮為南陽王。",
+          "citation": "《後漢書·卷九·孝獻帝紀第九》",
+          "reason": "建安五年秋七月至冬紀事（立皇子馮、日食、詔舉至孝、官渡之戰、孫策死、孫權襲業），未提董承。"
+        },
+        {
+          "id": "dongcheng-excl-huanghou-p42-qian",
+          "work": "houhanshu",
+          "source": "a03-010b-full",
+          "paragraph": 42,
+          "from": "初平元年，從大駕西遷長安，后時入掖庭為貴人。",
+          "through": "鄭玄注曰：「六宮之人，夫人以下，分居后之六宮者。」",
+          "quote": "初平元年，從大駕西遷長安，后時入掖庭為貴人。",
+          "citation": "《後漢書·卷十下·皇后紀第十下》",
+          "reason": "伏后入掖庭、立為皇后、帝東歸曹陽、水經曰潛度所、六宮步行、周禮鄭玄注，皆未提董承。"
+        },
+        {
+          "id": "dongcheng-excl-huanghou-p42-zhong",
+          "work": "houhanshu",
+          "source": "a03-010b-full",
+          "paragraph": 42,
+          "from": "后手持縑數匹，",
+          "through": "后手持縑數匹，",
+          "quote": "后手持縑數匹，",
+          "citation": "《後漢書·卷十下·皇后紀第十下》",
+          "reason": "后手持縑數匹句首殘句（句之收束「董承使符節令孫徽以刃脅奪之，殺傍侍者，血濺后衣。」在後摘錄 span 內，同 zhanghe-excl-218 例）；本殘句述后持縑，未提董承。"
+        },
+        {
+          "id": "dongcheng-excl-huanghou-p42-hou",
+          "work": "houhanshu",
+          "source": "a03-010b-full",
+          "paragraph": 42,
+          "from": "濺音子見反。",
+          "through": "十四年卒，子典嗣。",
+          "quote": "濺音子見反。",
+          "citation": "《後漢書·卷十下·皇后紀第十下》",
+          "reason": "濺音訓詁、至安邑御服穿敝棗栗為糧、拜完輔國將軍、完上印綬遷屯騎校尉、卒子典嗣，皆未提董承。"
+        },
+        {
+          "id": "dongcheng-excl-zhaoqi-p37-qian",
+          "work": "houhanshu",
+          "source": "a03-064",
+          "paragraph": 37,
+          "from": "興平元年，詔書徵歧，會帝當還洛陽，",
+          "through": "興平元年，詔書徵歧，會帝當還洛陽，",
+          "quote": "興平元年，詔書徵歧，會帝當還洛陽，",
+          "citation": "《後漢書·卷六十四·趙岐傳》",
+          "reason": "興平元年詔書徵歧句首殘句（句之收束「先遣衞將軍董承修理宮室。」在後摘錄 span 內，同 zhanghe-excl-218 例）；本殘句述詔徵趙岐，未提董承。"
+        },
+        {
+          "id": "dongcheng-excl-zhaoqi-p37-hou",
+          "work": "houhanshu",
+          "source": "a03-064",
+          "paragraph": 37,
+          "from": "歧至，劉表即遣兵詣洛陽助修宮室，軍資委輸，前後不絕。",
+          "through": "歧以老病，遂留荊州。",
+          "quote": "歧至，劉表即遣兵詣洛陽助修宮室，軍資委輸，前後不絕。",
+          "citation": "《後漢書·卷六十四·趙岐傳》",
+          "reason": "趙岐至荊州、劉表遣兵助修宮室、孫嵩寓表、歧以老病留荊州，皆未提董承。"
+        },
+        {
+          "id": "dongcheng-excl-dongzhuo-p29-zhengwen",
+          "work": "houhanshu",
+          "source": "a03-072",
+          "paragraph": 29,
+          "from": "張濟自陝來和解二人，仍欲遷帝權幸弘農。",
+          "through": "車駕即日發邁。",
+          "quote": "張濟自陝來和解二人，仍欲遷帝權幸弘農。",
+          "citation": "《後漢書·卷七十二·董卓傳》",
+          "reason": "正文塊（張濟和解二人、帝思舊京敦請傕東歸、袁宏紀曰宣諭十反、車駕發邁），未提董承。"
+        },
+        {
+          "id": "dongcheng-excl-dongzhuo-p29-zhu-qian",
+          "work": "houhanshu",
+          "source": "a03-072",
+          "paragraph": 29,
+          "from": "獻帝起居注曰：「初，天子出，到宣平門，當度橋，汜兵數百人遮橋曰：『是天子非？』車不得前。傕兵數百人皆持大戟在乘輿車前，侍中劉艾大呼云：『是天子也！』使侍中楊琦高舉車帷。帝言諸兵：『汝却，何敢迫近至尊邪！』汜等兵乃却。旣度橋，士衆咸稱萬歲。」",
+          "through": "遷郭汜車騎將軍，楊定後將軍，楊奉興義將軍。",
+          "quote": "獻帝起居注曰：「初，天子出，到宣平門，當度橋，汜兵數百人遮橋曰：『是天子非？』車不得前。傕兵數百人皆持大戟在乘輿車前，侍中劉艾大呼云：『是天子也！』使侍中楊琦高舉車帷。帝言諸兵：『汝却，何敢迫近至尊邪！』汜等兵乃却。旣度橋，士衆咸稱萬歲。」",
+          "citation": "《後漢書·卷七十二·董卓傳》",
+          "reason": "獻帝起居注曰注（天子出宣平門度橋、李傕出屯曹陽、張濟為驃騎將軍、遷郭汜車騎將軍等拜官），未提董承。"
+        },
+        {
+          "id": "dongcheng-excl-dongzhuo-p29-zhu-hou",
+          "work": "houhanshu",
+          "source": "a03-072",
+          "paragraph": 29,
+          "from": "車駕進至華陰。",
+          "through": "而煨猶奉給御膳，稟贍百官，終無二意。",
+          "quote": "車駕進至華陰。",
+          "citation": "《後漢書·卷七十二·董卓傳》",
+          "reason": "注塊後半（車駕進華陰、帝王紀曰郭溥喻汜、段煨具服御請帝幸營、楊定誣煨欲反、袁宏紀曰煨迎乘輿事、煨奉給御膳；袁宏紀曰 quote 內董承、楊定言郭汜將入煨營僅一語附帶記董承，句主體為段煨，同 p0042 excl-017 例）。"
         }
       ],
       "unresolved": []
