@@ -242098,6 +242098,50 @@
           "quote": "遷大將軍。",
           "citation": "《三國志·魏書九·曹真傳》",
           "reason": "「遷大將軍。」係魏書曰註恢復正文，述曹真遷大將軍，無劉備事蹟，不作摘錄。"
+        },
+        {
+          "id": "liubei-excl-hhs-yuanshu-si-shouchun-mirror",
+          "work": "houhanshu",
+          "source": "a03-075-ahcb",
+          "paragraph": 24,
+          "from": "術因欲北至青州從袁譚，曹操使劉備徼之，不得過，復走還壽春。",
+          "through": "孫策破勳，復見收視，術女入孫權宮，子曜仕吳爲郎中。",
+          "quote": "術因欲北至青州從袁譚，曹操使劉備徼之，不得過，復走還壽春。",
+          "citation": "《後漢書·卷七十五·袁術傳》",
+          "reason": "與《後漢書》卷七十五 a03-075:25 同段異本，內容重複，已於 a03-075:25 摘錄與排除，不重複計入。"
+        },
+        {
+          "id": "liubei-excl-hhs-lubu-benbei-mirror",
+          "work": "houhanshu",
+          "source": "a03-075-ahcb",
+          "paragraph": 30,
+          "from": "曹操聞而引軍擊布，累戰，相持百餘日。",
+          "through": "邈未至壽春，爲其兵所害。",
+          "quote": "曹操聞而引軍擊布，累戰，相持百餘日。",
+          "citation": "《後漢書·卷七十五·袁術傳》",
+          "reason": "與《後漢書》卷七十五 a03-075:31 同段異本，內容重複，已於 a03-075:31 摘錄與排除，不重複計入。"
+        },
+        {
+          "id": "liubei-excl-hhs-yuanshu-shu-bu-xiapi-mirror",
+          "work": "houhanshu",
+          "source": "a03-075-ahcb",
+          "paragraph": 31,
+          "from": "時劉備領徐州，居下邳，與袁術相拒於淮上。",
+          "through": "術懼布爲己害，爲子求婚，布復許之。",
+          "quote": "時劉備領徐州，居下邳，與袁術相拒於淮上。",
+          "citation": "《後漢書·卷七十五·袁術傳》",
+          "reason": "與《後漢書》卷七十五 a03-075:32 同段異本，內容重複，已於 a03-075:32 摘錄與排除，不重複計入。"
+        },
+        {
+          "id": "liubei-excl-hhs-jiling-gong-bei-mirror",
+          "work": "houhanshu",
+          "source": "a03-075-ahcb",
+          "paragraph": 32,
+          "from": "術遣將紀靈等步騎三萬以攻備，備求救於布。",
+          "through": "明日復歡會，然後各罷。",
+          "quote": "術遣將紀靈等步騎三萬以攻備，備求救於布。",
+          "citation": "《後漢書·卷七十五·袁術傳》",
+          "reason": "與《後漢書》卷七十五 a03-075:33 同段異本，內容重複，已於 a03-075:33 摘錄，不重複計入。"
         }
       ],
       "unresolved": []
