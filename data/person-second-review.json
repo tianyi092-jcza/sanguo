@@ -239226,6 +239226,51 @@
           "from": "先主復領益州牧，諸葛亮為股肱，法正為謀主，關羽、張飛、馬超為爪牙，許靖、麋笁、簡雍為賔友。",
           "through": "有志之士無不競勸。",
           "citation": "《三國志·蜀書二·先主傳》"
+        },
+        {
+          "id": "liubei-sg-huangquan-zhanglu-zhangfei-wakou",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 15,
+          "from": "遣黃權將兵迎張魯，張魯已降曹公。",
+          "through": "先主亦還成都。",
+          "citation": "《三國志·蜀書二·先主傳》"
+        },
+        {
+          "id": "liubei-sg-liufeng-mengda-gong-shendan-shangyong",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 17,
+          "from": "遣劉封、孟達、李平等攻申耽於上庸。",
+          "through": "遣劉封、孟達、李平等攻申耽於上庸。",
+          "citation": "《三國志·蜀書二·先主傳》"
+        },
+        {
+          "id": "liubei-sg-biao-hanzhongwang-qunxia-qian",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 18,
+          "from": "秋，羣下上先主為漢中王，表於漢帝曰：「平西將軍都亭侯臣馬超、左將軍長史領鎮軍將軍臣許靖、營司馬臣龐羲、議曹從事中郎軍議中郎將臣射援、",
+          "through": "秋，羣下上先主為漢中王，表於漢帝曰：「平西將軍都亭侯臣馬超、左將軍長史領鎮軍將軍臣許靖、營司馬臣龐羲、議曹從事中郎軍議中郎將臣射援、",
+          "citation": "《三國志·蜀書二·先主傳》"
+        },
+        {
+          "id": "liubei-sg-biao-hanzhongwang-qunxia-hou",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 18,
+          "from": "軍師將軍臣諸葛亮、盪寇將軍漢壽亭侯臣關羽、征虜將軍新亭侯臣張飛、征西將軍臣黃忠、鎮遠將軍臣賴恭、揚武將軍臣法正、興業將軍臣李嚴等一百二十人上言曰：昔唐堯至聖而四凶在朝，周成仁賢而四國作難，高后稱制而諸呂竊命，孝昭幼冲而上官逆謀，皆馮世寵，藉履國權，窮凶極亂，社稷幾危。",
+          "through": "然後功成事立，臣等退伏矯罪，雖死無恨。」",
+          "citation": "《三國志·蜀書二·先主傳》"
+        },
+        {
+          "id": "liubei-pei-sanfu-shejian-dai-zhang-taishou",
+          "work": "peizhu",
+          "source": "a04-032",
+          "paragraph": 18,
+          "from": "劉備代璋，以堅為廣漢、蜀郡太守。",
+          "through": "劉備代璋，以堅為廣漢、蜀郡太守。",
+          "citation": "《三國志·蜀書二·先主傳》裴松之注引《三輔決錄注》"
         }
       ],
       "exclusions": [
@@ -244015,6 +244060,39 @@
           "through": "君子是以知曹操之不能遂兼天下者也。",
           "citation": "《三國志·蜀書一·劉璋傳》裴注",
           "reason": "臣松之案前半：魏臺訪物故之義、璋遣張肅送叟兵於曹公、張松詣曹公不存錄以此怨、漢書春秋曰張松見曹公自矜伐勸璋自絕、習鑿齒曰曹操暫自驕伐而天下三分論曹操不能遂兼天下事，劉備未提及，不摘錄；後半因說璋遣法正連好先主已擴入舊摘 liubei-sg-liuzhang-welcome-fu-211。"
+        },
+        {
+          "id": "liubei-excl-sanfu-sheyu-jia-shi",
+          "work": "peizhu",
+          "source": "a04-032",
+          "paragraph": 18,
+          "from": "三輔決錄注曰：援字文雄，扶風人也。",
+          "through": "獻帝之初，三輔飢亂，",
+          "quote": "三輔決錄注曰：援字文雄，扶風人也。",
+          "citation": "《三國志·蜀書二·先主傳》裴松之注引《三輔決錄注》",
+          "reason": "三輔決錄注前段，射援家世（本姓謝、改姓射、兄堅字文固、辟公府、三輔飢亂），零劉備提及，整塊排除。逗號結尾：句之收束在後排除 span（堅去官，與弟援南入蜀依劉璋，璋以堅為長史。）內，同 zhanghe-excl-218 例。"
+        },
+        {
+          "id": "liubei-excl-sanfu-shejian-nanshu-yizhang",
+          "work": "peizhu",
+          "source": "a04-032",
+          "paragraph": 18,
+          "from": "堅去官，與弟援南入蜀依劉璋，璋以堅為長史。",
+          "through": "堅去官，與弟援南入蜀依劉璋，璋以堅為長史。",
+          "quote": "堅去官，與弟援南入蜀依劉璋，璋以堅為長史。",
+          "citation": "《三國志·蜀書二·先主傳》裴松之注引《三輔決錄注》",
+          "reason": "射堅南入蜀依劉璋、璋以堅為長史事，零劉備提及，整塊排除。"
+        },
+        {
+          "id": "liubei-excl-sanfu-sheyuan-shili",
+          "work": "peizhu",
+          "source": "a04-032",
+          "paragraph": 18,
+          "from": "援亦少有名行，太尉皇甫嵩賢其才而以女妻之，丞相諸葛亮以援為祭酒，遷從事中郎，卒官。",
+          "through": "援亦少有名行，太尉皇甫嵩賢其才而以女妻之，丞相諸葛亮以援為祭酒，遷從事中郎，卒官。",
+          "quote": "援亦少有名行，太尉皇甫嵩賢其才而以女妻之，丞相諸葛亮以援為祭酒，遷從事中郎，卒官。",
+          "citation": "《三國志·蜀書二·先主傳》裴松之注引《三輔決錄注》",
+          "reason": "射援仕歷（皇甫嵩妻女、諸葛亮祭酒、從事中郎），零劉備提及，整塊排除。"
         }
       ],
       "unresolved": []
