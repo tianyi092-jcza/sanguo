@@ -238929,6 +238929,24 @@
           "from": "漢晉春秋曰：太祖之始征柳城，劉備說表使襲許，表不從。",
           "through": "建安十三年，太祖征表，未至，表病死。",
           "citation": "裴注引《漢晉春秋》"
+        },
+        {
+          "id": "liubei-pei-yingxiongji-bu-jian-bei",
+          "work": "peizhu",
+          "source": "a04-007",
+          "paragraph": 7,
+          "from": "英雄記曰：布見備，甚敬之，謂備曰：「我與卿同邊地人也。布見關東起兵，欲誅董卓。布殺卓東出，關東諸將無安布者，皆欲殺布耳。」",
+          "through": "邈詣袁術請救未至，自為其兵所殺。",
+          "citation": "裴注引《英雄記》"
+        },
+        {
+          "id": "liubei-pei-yingxiongji-bu-jiu-bei-sheji",
+          "work": "peizhu",
+          "source": "a04-007",
+          "paragraph": 8,
+          "from": "英雄記曰：布水陸東下，軍到下邳西四十里。",
+          "through": "明日復歡會，然後各罷。",
+          "citation": "裴注引《英雄記》"
         }
       ],
       "exclusions": [
@@ -241739,6 +241757,94 @@
           "quote": "融負其高氣，志在靖難，而才踈意廣，迄無成功。",
           "citation": "《後漢書·卷七十·列傳第六十 孔融傳》",
           "reason": "與《後漢書》卷七十 a03-070:13 同段異本，內容重複，已於 a03-070:13 摘錄，不重複計入。"
+        },
+        {
+          "id": "liubei-excl-sgz-chendeng-xiaozhuan-kaitou",
+          "work": "sanguozhi",
+          "source": "a04-007",
+          "paragraph": 14,
+          "from": "陳登者，字元龍，在廣陵有威名。",
+          "through": "又掎角呂布有功，加伏波將軍，年三十九卒。",
+          "quote": "陳登者，字元龍，在廣陵有威名。",
+          "citation": "《三國志·魏書七·陳登傳》",
+          "reason": "陳登小傳開頭（字元龍、在廣陵有威名、掎角呂布有功），陳登事，無劉備事蹟，不作摘錄。"
+        },
+        {
+          "id": "liubei-excl-sgz-chendeng-xianxianxingzhuang",
+          "work": "sanguozhi",
+          "source": "a04-007",
+          "paragraph": 14,
+          "from": "先賢行狀曰：登忠亮高爽，沈深有大略，少有扶世濟民之志。",
+          "through": "文帝追美登功，拜登息肅為郎中。",
+          "quote": "先賢行狀曰：登忠亮高爽，沈深有大略，少有扶世濟民之志。",
+          "citation": "《三國志·魏書七·陳登傳》",
+          "reason": "先賢行狀曰注為陳登傳記（登忠亮高爽、廣陵治績、拒孫策、文帝追美登功），主體為陳登，無劉備事蹟；雖緊隨已摘正文，惟不注已摘之劉備論元龍句，依 p0007 界限不適用隨注，不作摘錄。"
+        },
+        {
+          "id": "liubei-excl-sgz-zhangmiao-ying-lubu-pan",
+          "work": "sanguozhi",
+          "source": "a04-007",
+          "paragraph": 7,
+          "from": "呂布之捨袁紹從張楊也，過邈臨別，把手共誓。",
+          "through": "是時歲旱、蟲蝗、少穀，百姓相食，布東屯山陽。",
+          "quote": "呂布之捨袁紹從張楊也，過邈臨別，把手共誓。",
+          "citation": "《三國志·魏書七·張邈傳》",
+          "reason": "張邈迎呂布叛太祖、據濮陽、與布戰於濮陽事，皆呂布、張邈、太祖事，無劉備事蹟，不作摘錄。"
+        },
+        {
+          "id": "liubei-excl-sgz-zhangmiao-xiandichunqiu-jian",
+          "work": "sanguozhi",
+          "source": "a04-007",
+          "paragraph": 7,
+          "from": "獻帝春秋曰：袁術議稱尊號，邈謂術曰：「漢據火德，絕而復揚，德澤豐流，誕生明公。公居軸處中，入則享于上席，出則為衆目之所屬，華、霍不能增其高，淵泉不能同其量，可謂巍巍蕩蕩，無與為貳。何為捨此而欲稱制？恐福不盈眥，禍將溢世。莊周之稱郊祭犧牛，養飼經年，衣以文繡，宰執鸞刀，以入廟門，當此之時，求為孤犢不可得也！」",
+          "through": "而此云諫稱尊號，未詳孰是。",
+          "quote": "獻帝春秋曰：袁術議稱尊號，邈謂術曰：「漢據火德，絕而復揚，德澤豐流，誕生明公。公居軸處中，入則享于上席，出則為衆目之所屬，華、霍不能增其高，淵泉不能同其量，可謂巍巍蕩蕩，無與為貳。何為捨此而欲稱制？恐福不盈眥，禍將溢世。莊周之稱郊祭犧牛，養飼經年，衣以文繡，宰執鸞刀，以入廟門，當此之時，求為孤犢不可得也！」",
+          "citation": "《三國志·魏書七·張邈傳》",
+          "reason": "獻帝春秋曰注為張邈諫袁術稱尊號事，主體為張邈、袁術，無劉備事蹟；雖緊隨已摘正文，惟不注已摘之布東奔劉備句，依 p0007 界限不適用隨注，不作摘錄。"
+        },
+        {
+          "id": "liubei-excl-sgz-lubu-zicheng-xuzhou-cishi",
+          "work": "sanguozhi",
+          "source": "a04-007",
+          "paragraph": 8,
+          "from": "布自稱徐州刺史。",
+          "through": "布自稱徐州刺史。",
+          "quote": "布自稱徐州刺史。",
+          "citation": "《三國志·魏書七·呂布傳》",
+          "reason": "布自稱徐州刺史，呂布事，無劉備事蹟，不作摘錄。"
+        },
+        {
+          "id": "liubei-excl-sgz-lubu-yingxiongji-shu-baoshu",
+          "work": "sanguozhi",
+          "source": "a04-007",
+          "paragraph": 8,
+          "from": "英雄記曰：布初入徐州，書與袁術。",
+          "through": "布得書大喜，遂造下邳。",
+          "quote": "英雄記曰：布初入徐州，書與袁術。",
+          "citation": "《三國志·魏書七·呂布傳》",
+          "reason": "英雄記曰注為呂布初入徐州書與袁術、術報書事，主體為呂布、袁術，劉備僅於術報書中一語提及（術憑將軍威靈得以破備），無劉備本人新事實，同 p0042 excl-017 例；雖緊隨已摘正文，惟不注已摘之備東擊術句，依 p0007 界限不適用隨注，不作摘錄。"
+        },
+        {
+          "id": "liubei-excl-sgz-lubu-dianlue-jinyuanxiu",
+          "work": "sanguozhi",
+          "source": "a04-007",
+          "paragraph": 8,
+          "from": "典略曰：元休名尚，京兆人也。",
+          "through": "其後尚喪與太傅馬日磾喪俱至京師，天子嘉尚忠烈，為之咨嗟，詔百官弔祭，拜子瑋郎中，而日磾不與焉。",
+          "quote": "典略曰：元休名尚，京兆人也。",
+          "citation": "《三國志·魏書七·呂布傳》",
+          "reason": "典略曰注為金元休（金尚）小傳，主體為金尚，無劉備事蹟，不作摘錄。"
+        },
+        {
+          "id": "liubei-excl-sgz-xiahouyuan-shi-yue-minhou",
+          "work": "sanguozhi",
+          "source": "a04-009",
+          "paragraph": 12,
+          "from": "謚曰愍侯。",
+          "through": "謚曰愍侯。",
+          "quote": "謚曰愍侯。",
+          "citation": "《三國志·魏書九·夏侯淵傳》",
+          "reason": "謚曰愍侯，夏侯淵諡號，無劉備事蹟，不作摘錄。"
         }
       ],
       "unresolved": []
