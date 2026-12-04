@@ -233985,9 +233985,11 @@
           "work": "jinshu",
           "source": "a05-018-ahcb",
           "paragraph": 256,
-          "term": "士燮",
           "quote": "甲申紀交差，六千三百三十七。",
-          "reason": "本段為晉書曆法推算文字，全段未提及士燮，與士燮生平無關，不單立為燮摘錄。"
+          "reason": "本段為晉書曆法推算文字，全段未提及士燮，與士燮生平無關，不單立為燮摘錄。",
+          "from": "甲申紀交差，六千三百三十七。",
+          "through": "甲申紀交差，六千三百三十七。",
+          "citation": "《晉書·卷十八·志第八》"
         },
         {
           "id": "shixie-excl-jinshu-lifa-huifen-wuguan",
@@ -234063,18 +234065,22 @@
           "work": "jinshu",
           "source": "a05-018-ahcb",
           "paragraph": 262,
-          "term": "士燮",
           "quote": "小分，二千一百九十六。",
-          "reason": "本段為晉書曆法推算文字，全段未提及士燮，與士燮生平無關，不單立為燮摘錄。"
+          "reason": "本段為晉書曆法推算文字，全段未提及士燮，與士燮生平無關，不單立為燮摘錄。",
+          "from": "小分，二千一百九十六。",
+          "through": "小分，二千一百九十六。",
+          "citation": "《晉書·卷十八·志第八》"
         },
         {
           "id": "shixie-excl-jinshu-lifa-meifen-p245",
           "work": "jinshu",
           "source": "a05-018-ahcb",
           "paragraph": 245,
-          "term": "士燮",
           "quote": "沒分，四萬四千七百六十一。",
-          "reason": "本段為晉書曆法推算文字，全段未提及士燮，與士燮生平無關，不單立為燮摘錄。"
+          "reason": "本段為晉書曆法推算文字，全段未提及士燮，與士燮生平無關，不單立為燮摘錄。",
+          "from": "沒分，四萬四千七百六十一。",
+          "through": "沒分，四萬四千七百六十一。",
+          "citation": "《晉書·卷十八·志第八》"
         },
         {
           "id": "shixie-excl-jinshu-lifa-jiaohuicha-p032",
@@ -234143,9 +234149,11 @@
           "work": "jinshu",
           "source": "a05-018-ahcb",
           "paragraph": 213,
-          "term": "士燮",
           "quote": "斗分，五百三十六萬三千九百九十五。",
-          "reason": "本段為晉書曆法推算文字，全段未提及士燮，與士燮生平無關，不單立為燮摘錄。"
+          "reason": "本段為晉書曆法推算文字，全段未提及士燮，與士燮生平無關，不單立為燮摘錄。",
+          "from": "斗分，五百三十六萬三千九百九十五。",
+          "through": "斗分，五百三十六萬三千九百九十五。",
+          "citation": "《晉書·卷十八·志第八》"
         },
         {
           "id": "shixie-excl-jinshu-lifa-zhangsui-p78",
