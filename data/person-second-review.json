@@ -239329,9 +239329,11 @@
           "work": "sanguozhi",
           "source": "a04-023",
           "paragraph": 29,
-          "term": "劉備",
-          "quote": "使居中國，能亂人而不能為治也。若乘間守險，足以為一方主。",
-          "reason": "此段主角為裴潛，太祖問潛以備才略，潛之答僅為對備才略的評價，未載備之言行史實，不摘錄。"
+          "quote": "魏略曰：潛世為著姓。",
+          "reason": "此段主角為裴潛，太祖問潛以備才略，潛之答僅為對備才略的評價，未載備之言行史實，不摘錄。",
+          "from": "魏略曰：潛世為著姓。",
+          "through": "潛曰：「使居中國，能亂人而不能為治也。若乘間守險，足以為一方主。」",
+          "citation": "《三國志·魏書二十三·裴潛傳》"
         },
         {
           "id": "liubei-excl-zhonghui-bu-shi-zuo-liubei",
@@ -243557,6 +243559,116 @@
           "through": "帝於是有所減省。",
           "citation": "《三國志·魏書二十二·陳羣傳》",
           "reason": "帝於是有所減省（陳羣上疏之結果），劉備未提及，不摘錄。"
+        },
+        {
+          "id": "liubei-excl-chenqun-jiashi",
+          "work": "sanguozhi",
+          "source": "a04-022",
+          "paragraph": 5,
+          "quote": "陳羣字長文，潁川許昌人也。",
+          "from": "陳羣字長文，潁川許昌人也。",
+          "through": "寔字仲弓，紀字元方，諶字季方。",
+          "citation": "《三國志·魏書二十二·陳羣傳》",
+          "reason": "陳羣家世：祖父陳寔、父陳紀、叔父陳諶皆有盛名，劉備未提及，不摘錄。"
+        },
+        {
+          "id": "liubei-excl-chenqun-weishu-sanjun",
+          "work": "sanguozhi",
+          "source": "a04-022",
+          "paragraph": 5,
+          "quote": "魏書曰：寔德冠當時，紀、諶並名重於世。",
+          "from": "魏書曰：寔德冠當時，紀、諶並名重於世。",
+          "through": "四方至者車數千乘，自太原郭泰等無不造門。",
+          "citation": "《三國志·魏書二十二·陳羣傳》",
+          "reason": "裴注引《魏書》，載陳寔德冠當時、紀諶名重、寔為太丘長遭黨錮、紀歷位著書、寔亡後荀爽韓融制緦麻、四方造門事，劉備未提及，不摘錄。"
+        },
+        {
+          "id": "liubei-excl-chenqun-fuzi-shiwang",
+          "work": "sanguozhi",
+          "source": "a04-022",
+          "paragraph": 5,
+          "quote": "傅子曰：寔亡，天下致弔，會其葬者三萬人，制縗麻者以百數。",
+          "from": "傅子曰：寔亡，天下致弔，會其葬者三萬人，制縗麻者以百數。",
+          "through": "傅子曰：寔亡，天下致弔，會其葬者三萬人，制縗麻者以百數。",
+          "citation": "《三國志·魏書二十二·陳羣傳》",
+          "reason": "裴注引《傅子》，載陳寔亡、天下致弔、會葬三萬人事，劉備未提及，不摘錄。"
+        },
+        {
+          "id": "liubei-excl-chenqun-xianxian-qianban",
+          "work": "sanguozhi",
+          "source": "a04-022",
+          "paragraph": 5,
+          "quote": "先賢行狀曰：大將軍何進遣屬弔祠，謚曰文範先生。",
+          "from": "先賢行狀曰：大將軍何進遣屬弔祠，謚曰文範先生。",
+          "through": "魯國孔融高才倨傲，年在紀、羣之間，先與紀友，後與羣交，更為紀拜，由是顯名。",
+          "citation": "《三國志·魏書二十二·陳羣傳》",
+          "reason": "裴注引《先賢行狀》，載大將軍何進遣屬弔祠陳寔、謚文範先生、三君之號、羣兒時受奇異及與孔融交事，劉備未提及，不摘錄。"
+        },
+        {
+          "id": "liubei-excl-chenqun-xianxian-houban",
+          "work": "sanguozhi",
+          "source": "a04-022",
+          "paragraph": 5,
+          "quote": "舉茂才，除柘令，不行，隨紀避難徐州。",
+          "from": "舉茂才，除柘令，不行，隨紀避難徐州。",
+          "through": "魏國旣建，遷為御史中丞。",
+          "citation": "《三國志·魏書二十二·陳羣傳》",
+          "reason": "裴注引《先賢行狀》，載羣舉茂才、隨紀避難徐州、太祖辟羣為司空西曹掾屬、薦陳矯戴乾、遷御史中丞事，劉備未提及，不摘錄。"
+        },
+        {
+          "id": "liubei-excl-duxi-zaonian-hanzhong",
+          "work": "sanguozhi",
+          "source": "a04-023",
+          "paragraph": 19,
+          "quote": "司隷鍾繇表拜議郎參軍事。",
+          "from": "司隷鍾繇表拜議郎參軍事。",
+          "through": "綏懷開導，百姓自樂出徙洛、鄴者，八萬餘口。",
+          "citation": "《三國志·魏書二十三·杜襲傳》",
+          "reason": "杜襲早年：司隷鍾繇表拜議郎、荀彧薦為軍祭酒、魏國旣建為侍中、領長史隨太祖到漢中、留督漢中綏懷徙民事，劉備未提及，不摘錄。"
+        },
+        {
+          "id": "liubei-excl-duxi-jiushe-sanjun-ding",
+          "work": "sanguozhi",
+          "source": "a04-023",
+          "paragraph": 19,
+          "quote": "襲與張郃、郭淮糾攝諸軍事，權宜以郃為督，以一衆心，三軍遂定。",
+          "from": "襲與張郃、郭淮糾攝諸軍事，權宜以郃為督，以一衆心，三軍遂定。",
+          "through": "遂以襲為留府長史，駐關中。",
+          "citation": "《三國志·魏書二十三·杜襲傳》",
+          "reason": "夏侯淵沒後，襲與張郃、郭淮糾攝諸軍事、權宜以郃為督、三軍遂定，太祖以襲為留府長史駐關中事；劉備僅見於前句舊摘，不摘錄。"
+        },
+        {
+          "id": "liubei-excl-peiqian-zhang",
+          "work": "sanguozhi",
+          "source": "a04-023",
+          "paragraph": 29,
+          "quote": "裴潛字文行，河東聞喜人也。",
+          "from": "裴潛字文行，河東聞喜人也。",
+          "through": "裴潛字文行，河東聞喜人也。",
+          "citation": "《三國志·魏書二十三·裴潛傳》",
+          "reason": "裴潛字文行、河東聞喜人，劉備未提及，不摘錄。"
+        },
+        {
+          "id": "liubei-excl-yangfu-yizhou-cishi",
+          "work": "sanguozhi",
+          "source": "a04-025",
+          "paragraph": 14,
+          "quote": "太祖征漢中，以阜為益州刺史。",
+          "from": "太祖征漢中，以阜為益州刺史。",
+          "through": "郡濵蜀漢，阜請依龔遂故事，安之而已。",
+          "citation": "《三國志·魏書二十五·楊阜傳》",
+          "reason": "太祖征漢中以阜為益州刺史、還拜金城太守未發轉武都太守、阜請依龔遂故事安蜀漢事，劉備未提及，不摘錄。"
+        },
+        {
+          "id": "liubei-excl-yangfu-ze-hong",
+          "work": "sanguozhi",
+          "source": "a04-025",
+          "paragraph": 14,
+          "quote": "太祖遣都護曹洪禦超等，超等退還。",
+          "from": "太祖遣都護曹洪禦超等，超等退還。",
+          "through": "洪立罷女樂，請阜還坐，肅然憚焉。",
+          "citation": "《三國志·魏書二十五·楊阜傳》",
+          "reason": "太祖遣曹洪禦張飛馬超、超等退還，洪置酒女樂、阜厲聲責洪、洪罷女樂請阜還坐事；劉備僅見於前句舊摘，不摘錄。"
         }
       ],
       "unresolved": []
