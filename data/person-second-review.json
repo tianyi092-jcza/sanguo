@@ -238504,7 +238504,7 @@
           "source": "a04-032",
           "paragraph": 4,
           "from": "復合兵得萬餘人",
-          "through": "復虜先主妻子送布",
+          "through": "復虜先主妻子送布。",
           "citation": "《三國志·蜀書二·先主傳》"
         },
         {
@@ -238576,7 +238576,7 @@
           "source": "a04-032",
           "paragraph": 26,
           "from": "評曰：先主之弘毅寬厚，知人待士，蓋有高祖之風，英雄之器焉。",
-          "through": "及其舉國託孤於諸葛亮，而心神無貳，誠君臣之至公，古今之盛軌也。",
+          "through": "然折而不撓，終不為下者，抑揆彼之量必不容己，非唯競利，且以避害云爾。",
           "citation": "《三國志·蜀書二·先主傳》"
         },
         {
@@ -239487,6 +239487,177 @@
           "from": "葛洪神仙傳曰：仙人李意其，蜀人也。",
           "through": "而由出軍征吳大敗還，忿恥發病死，衆人乃知意其畫作大人而埋之者，即是言先主死意。",
           "citation": "《三國志·蜀書二·先主傳》裴注引《神仙傳》"
+        },
+        {
+          "id": "liubei-sg-jiu-xuzhou-gui-qian",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 3,
+          "from": "袁紹攻公孫瓚，先主與田楷東屯齊。",
+          "through": "旣到，謙以丹楊兵四千益先主，先主遂去楷歸謙。",
+          "citation": "《三國志·蜀書二·先主傳》"
+        },
+        {
+          "id": "liubei-sg-qian-biao-yuzhou-cishi",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 3,
+          "from": "謙表先主為豫州刺史，屯小沛。",
+          "through": "謙病篤，謂別駕麋笁曰：「非劉備不能安此州也。」",
+          "citation": "《三國志·蜀書二·先主傳》"
+        },
+        {
+          "id": "liubei-pei-xiandichunqiu-chendeng-fengzong",
+          "work": "peizhu",
+          "source": "a04-032",
+          "paragraph": 3,
+          "from": "獻帝春秋曰：陳登等遣使詣袁紹曰：「天降灾沴，禍臻鄙州，州將殂殞，生民無主，恐懼姦雄一旦承隙，以貽盟主日昃之憂，輒共奉故平原相劉備府君以為宗主，永使百姓知有依歸。方今寇難縱橫，不遑釋甲，謹遣下吏奔告于執事。」",
+          "through": "紹荅曰：「劉玄德弘雅有信義，今徐州樂戴之，誠副所望也。」",
+          "citation": "《三國志·蜀書二·先主傳》裴注引《獻帝春秋》"
+        },
+        {
+          "id": "liubei-sg-shu-gong-xuzhou-zhendong",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 3,
+          "from": "袁術來攻先主，先主拒之於盱眙、淮陰。",
+          "through": "曹公表先主為鎮東將軍，封宜城亭侯，是歲建安元年也。",
+          "citation": "《三國志·蜀書二·先主傳》"
+        },
+        {
+          "id": "liubei-sg-shu-xi-xiapi-zhuan-haixi",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 3,
+          "from": "先主與術相持經月，呂布乘虛襲下邳。",
+          "through": "布虜先主妻子，先主轉軍海西。",
+          "citation": "《三國志·蜀書二·先主傳》"
+        },
+        {
+          "id": "liubei-pei-yingxiongji-xiapi-hai",
+          "work": "peizhu",
+          "source": "a04-032",
+          "paragraph": 3,
+          "from": "英雄記曰：備留張飛守下邳，引兵與袁術戰於淮陰石亭，更有勝負。",
+          "through": "先主遣關羽守下邳。",
+          "citation": "《三國志·蜀書二·先主傳》裴注引《英雄記》"
+        },
+        {
+          "id": "liubei-sg-huan-xiaopei",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 4,
+          "from": "先主還小沛，",
+          "through": "先主還小沛，",
+          "citation": "《三國志·蜀書二·先主傳》"
+        },
+        {
+          "id": "liubei-pei-yingxiongji-guangling-jie",
+          "work": "peizhu",
+          "source": "a04-032",
+          "paragraph": 4,
+          "from": "英雄記曰：備軍在廣陵，飢餓困踧，吏士大小自相啖食，窮餓侵逼，欲還小沛，遂使吏請降布。",
+          "through": "具刺史車馬童僕，發遣備妻子部曲家屬於泗水上，祖道相樂。",
+          "citation": "《三國志·蜀書二·先主傳》裴注引《英雄記》"
+        },
+        {
+          "id": "liubei-pei-weishu-bu-yi-tuoxin",
+          "work": "peizhu",
+          "source": "a04-032",
+          "paragraph": 4,
+          "from": "魏書曰：諸將謂布曰：「備數反覆難養，宜早圖之。」",
+          "through": "備心不安而求自託，使人說布，求屯小沛，布乃遣之。",
+          "citation": "《三國志·蜀書二·先主傳》裴注引《魏書》"
+        },
+        {
+          "id": "liubei-sg-dongzheng-zhu",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 4,
+          "from": "曹公自出東征，",
+          "through": "曹公自出東征，",
+          "citation": "《三國志·蜀書二·先主傳》"
+        },
+        {
+          "id": "liubei-pei-yingxiongji-jianan-sanchun",
+          "work": "peizhu",
+          "source": "a04-032",
+          "paragraph": 4,
+          "from": "英雄記曰：建安三年春，布使人齎金欲詣河內買馬，為備兵所鈔。",
+          "through": "十月，曹公自征布，備於梁國界中與曹公相遇，遂隨公俱東征。",
+          "citation": "《三國志·蜀書二·先主傳》裴注引《英雄記》"
+        },
+        {
+          "id": "liubei-sg-wei-bu-shengqin-de-qizi",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 4,
+          "from": "助先主圍布於下邳，生禽布。",
+          "through": "先主復得妻子，從曹公還許。",
+          "citation": "《三國志·蜀書二·先主傳》"
+        },
+        {
+          "id": "liubei-sg-biao-zuojiangjun-liyu",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 4,
+          "from": "表先主為左將軍，禮之愈重，出則同輿，坐則同席。",
+          "through": "表先主為左將軍，禮之愈重，出則同輿，坐則同席。",
+          "citation": "《三國志·蜀書二·先主傳》"
+        },
+        {
+          "id": "liubei-sg-du-zhuling-luzhao-taoshu",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 4,
+          "from": "袁術欲經徐州北就袁紹，曹公遣先主督朱靈、路招要擊術。",
+          "through": "未至，術病死。",
+          "citation": "《三國志·蜀書二·先主傳》"
+        },
+        {
+          "id": "liubei-sg-weichu-dongcheng",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 5,
+          "from": "先主未出時，獻帝舅車騎將軍董承",
+          "through": "先主未出時，獻帝舅車騎將軍董承",
+          "citation": "《三國志·蜀書二·先主傳》"
+        },
+        {
+          "id": "liubei-pei-songzhi-an-dongcheng-shi",
+          "work": "peizhu",
+          "source": "a04-032",
+          "paragraph": 5,
+          "from": "臣松之按：董承，漢靈帝母董太后之姪，於獻帝為丈人。",
+          "through": "蓋古無丈人之名，故謂之舅也。",
+          "citation": "《三國志·蜀書二·先主傳》裴松之按語"
+        },
+        {
+          "id": "liubei-pei-huayangguozhi-leizhen",
+          "work": "peizhu",
+          "source": "a04-032",
+          "paragraph": 5,
+          "from": "華陽國志云：于時正當雷震，備因謂操曰：「聖人云『迅雷風烈必變』，良有以也。一震之威，乃可至於此也！」",
+          "through": "華陽國志云：于時正當雷震，備因謂操曰：「聖人云『迅雷風烈必變』，良有以也。一震之威，乃可至於此也！」",
+          "citation": "《三國志·蜀書二·先主傳》裴注引《華陽國志》"
+        },
+        {
+          "id": "liubei-sg-tongmou-weifa-cheng-fuzhu",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 5,
+          "from": "遂與承及長水校尉种輯、將軍吳子蘭、王子服等同謀。",
+          "through": "事覺，承等皆伏誅。",
+          "citation": "《三國志·蜀書二·先主傳》"
+        },
+        {
+          "id": "liubei-pei-xiandi-qiju-dingji",
+          "work": "peizhu",
+          "source": "a04-032",
+          "paragraph": 5,
+          "from": "獻帝起居注曰：承等與備謀未發，而備出。",
+          "through": "遂定計。",
+          "citation": "《三國志·蜀書二·先主傳》裴注引《獻帝起居注》"
         }
       ],
       "exclusions": [
