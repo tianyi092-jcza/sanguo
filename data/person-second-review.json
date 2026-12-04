@@ -238875,6 +238875,15 @@
           "from": "汝南降賊劉辟等叛應紹，略許下。",
           "through": "備走，遂破辟屯。",
           "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-sg-quan-gong-hefei-zhengbei-baqiu",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 23,
+          "from": "十二月，孫權為備攻合肥。",
+          "through": "權聞憙至，乃走。",
+          "citation": "《三國志·魏書一·武帝紀》"
         }
       ],
       "exclusions": [
@@ -239039,9 +239048,11 @@
           "work": "sanguozhi",
           "source": "a04-001",
           "paragraph": 22,
-          "term": "劉備",
-          "quote": "今深入征之，劉備必說劉表以襲許。",
-          "reason": "此為曹營北征三郡烏丸前諸將的顧慮假想，劉備並未實際說劉表襲許；郭嘉亦斷劉表必不能任備，無劉備本人行動或新事實，不摘錄。"
+          "quote": "魏書載公令曰：「昔趙奢、竇嬰之為將也，受賜千金，一朝散之，故能濟成大功，永世流聲。吾讀其文，未甞不慕其為人也。與諸將士大夫共從戎事，幸賴賢人不愛其謀，羣士不遺其力，是以夷險平亂，而吾得竊大賞，戶邑三萬。追思竇嬰散金之義，今分所受租與諸將掾屬及故戍於陳、蔡者，庶以疇荅衆勞，不擅大惠也。宜差死事之孤，以租穀及之。若年殷用足，租奉畢入，將大與衆人悉共饗之。」",
+          "reason": "魏書載公分租令及北征三郡烏丸注塊，劉備僅見於諸將諫言一句；此為曹營北征三郡烏丸前諸將的顧慮假想，劉備並未實際說劉表襲許；郭嘉亦斷劉表必不能任備，無劉備本人行動或新事實，不摘錄。",
+          "from": "魏書載公令曰：「昔趙奢、竇嬰之為將也，受賜千金，一朝散之，故能濟成大功，永世流聲。吾讀其文，未甞不慕其為人也。與諸將士大夫共從戎事，幸賴賢人不愛其謀，羣士不遺其力，是以夷險平亂，而吾得竊大賞，戶邑三萬。追思竇嬰散金之義，今分所受租與諸將掾屬及故戍於陳、蔡者，庶以疇荅衆勞，不擅大惠也。宜差死事之孤，以租穀及之。若年殷用足，租奉畢入，將大與衆人悉共饗之。」",
+          "through": "九月，公引兵自柳城還，",
+          "citation": "《三國志·魏書一·武帝紀》"
         },
         {
           "id": "liubei-excl-sg-mingdi-lubu-bei-en-rhetoric",
@@ -240596,6 +240607,204 @@
           "through": "至是凡五十年，而公破紹，天下莫敵矣。",
           "quote": "魏氏春秋曰：公云：「當紹之彊，孤猶不能自保，而況衆人乎！」",
           "reason": "魏氏春秋曰注：公云當紹之彊、殷馗天文、公破紹，未提劉備。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-sg-wudi-cangting-po-shao-huanxu",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 16,
+          "quote": "六年夏四月，揚兵河上，擊紹倉亭軍，破之。",
+          "reason": "建安六年公擊袁紹倉亭軍、還許事，未提劉備。",
+          "from": "六年夏四月，揚兵河上，擊紹倉亭軍，破之。",
+          "through": "九月，公還許。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-sg-wudi-feng-gongchen-ling",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 22,
+          "quote": "十二月春二月，公自淳于還鄴。",
+          "reason": "建安十二年春大封功臣令事，未提劉備。",
+          "from": "十二月春二月，公自淳于還鄴。",
+          "through": "及復死事之孤，輕重各有差。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-sg-wudi-caomanzhuan-han-huan",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 22,
+          "quote": "曹瞞傳曰：時寒且旱，二百里無復水，軍又乏食，殺馬數千匹以為糧，鑿地入三十餘丈乃得水。",
+          "reason": "曹瞞傳曰北征還軍寒旱乏食、康斬送尚熙首事，未提劉備。",
+          "from": "曹瞞傳曰：時寒且旱，二百里無復水，軍又乏食，殺馬數千匹以為糧，鑿地入三十餘丈乃得水。",
+          "through": "十一月至易水，代郡烏丸行單于普富盧、上郡烏丸行單于那樓將其名王來賀。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-sg-wudi-xuanwu-chengxiang",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 23,
+          "quote": "十三年春正月，公還鄴，作玄武池以肄舟師。",
+          "reason": "建安十三年春作玄武池、置丞相事，未提劉備。",
+          "from": "十三年春正月，公還鄴，作玄武池以肄舟師。",
+          "through": "夏六月，以公為丞相。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-sg-wudi-xu-qiu-shouyin",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 23,
+          "quote": "獻帝起居注曰：使太常徐璆即授印綬。",
+          "reason": "獻帝起居注曰徐璆授印綬事，未提劉備。",
+          "from": "獻帝起居注曰：使太常徐璆即授印綬。",
+          "through": "御史大夫不領中丞，置長史一人。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-sg-wudi-xianxian-xingzhuang-qiu-nanzheng",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 23,
+          "quote": "先賢行狀曰：璆字孟平，廣陵人。",
+          "reason": "先賢行狀曰徐璆讓位事及秋七月公南征劉表句，未提劉備。",
+          "from": "先賢行狀曰：璆字孟平，廣陵人。",
+          "through": "秋七月，公南征劉表。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-sg-wudi-jinling-jingzhou-feng",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 23,
+          "quote": "公進軍江陵，下令荊州吏民，與之更始。",
+          "reason": "公進軍江陵、論荊州服從之功事，未提劉備。",
+          "from": "公進軍江陵，下令荊州吏民，與之更始。",
+          "through": "引用荊州名士韓嵩、鄧義等。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-sg-wudi-weiheng-lianghu",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 23,
+          "quote": "衞恒四體書勢序曰：上谷王次仲善隷書，始為楷法。",
+          "reason": "衞恒四體書勢序曰梁鵠書法事，未提劉備。",
+          "from": "衞恒四體書勢序曰：上谷王次仲善隷書，始為楷法。",
+          "through": "魏宮殿題署，皆鵠書也。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-sg-wudi-wangjun-liuzhang-zhengyi",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 23,
+          "quote": "皇甫謐逸士傳曰：汝南王儁，字子文，少為范滂、許章所識，與南陽岑晊善。",
+          "reason": "皇甫謐逸士傳曰王儁事及益州牧劉璋始受徵役句，未提劉備。",
+          "from": "皇甫謐逸士傳曰：汝南王儁，字子文，少為范滂、許章所識，與南陽岑晊善。",
+          "through": "益州牧劉璋始受徵役，遣兵給軍。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-sg-wudi-shanyang-huarong",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 23,
+          "quote": "山陽公載記曰：公船艦為備所燒，引軍從華容道步歸，遇泥濘，道不通，天又大風，悉使羸兵負草填之，騎乃得過。",
+          "reason": "山陽公載記曰公華容道敗歸事，劉備僅見於公語「劉備，吾儔也」及「備尋亦放火而無所及」一句，注主體為公敗歸，非劉備本人傳事，不摘錄。",
+          "from": "山陽公載記曰：公船艦為備所燒，引軍從華容道步歸，遇泥濘，道不通，天又大風，悉使羸兵負草填之，騎乃得過。",
+          "through": "備尋亦放火而無所及。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-sg-wudi-sunsheng-yitong-ping",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 23,
+          "quote": "孫盛異同評曰：案吳志，劉備先破公軍，然後權攻合肥，而此記云權先攻合肥，後有赤壁之事。二者不同，吳志為是。",
+          "reason": "孫盛異同評曰赤壁先後次序考辨，劉備先破公軍之說已見赤壁摘錄，評文本身無新事實，不摘錄。",
+          "from": "孫盛異同評曰：案吳志，劉備先破公軍，然後權攻合肥，而此記云權先攻合肥，後有赤壁之事。二者不同，吳志為是。",
+          "through": "孫盛異同評曰：案吳志，劉備先破公軍，然後權攻合肥，而此記云權先攻合肥，後有赤壁之事。二者不同，吳志為是。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-sg-wudi-xizheng-zhanglu-hansui",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 35,
+          "quote": "二十年春正月，天子立公中女為皇后。",
+          "reason": "建安二十年春立皇后、置新興郡、西征張魯事，未提劉備。",
+          "from": "二十年春正月，天子立公中女為皇后。",
+          "through": "西平、金城諸將麴演、蔣石等共斬送韓遂首。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-sg-wudi-dianlue-hansui-yangping",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 35,
+          "quote": "典略曰：遂字文約，始與同郡邊章俱著名西州。",
+          "reason": "典略曰韓遂小傳、劉艾靈帝紀曰邊章一名元及陽平關戰事，未提劉備。",
+          "from": "典略曰：遂字文約，始與同郡邊章俱著名西州。",
+          "through": "公軍入南鄭，盡得魯府庫珍寶。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-sg-wudi-weishu-junxing-hefei",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 35,
+          "quote": "魏書曰：軍自武都山行千里，升降險阻，軍人勞苦；公於是大饗，莫不忘其勞。",
+          "reason": "魏書曰軍行勞苦、巴漢皆降、合肥戰事，未提劉備。",
+          "from": "魏書曰：軍自武都山行千里，升降險阻，軍人勞苦；公於是大饗，莫不忘其勞。",
+          "through": "九月，巴七姓夷王朴胡、賨邑侯杜濩舉巴夷、賨民來附，",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-sg-wudi-sunsheng-kongyan-chengzhi",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 35,
+          "quote": "孫盛曰：朴音浮。濩音戶。",
+          "reason": "孫盛曰朴濩音釋、孔衍漢魏春秋曰承制封拜詔事，未提劉備。",
+          "from": "孫盛曰：朴音浮。濩音戶。",
+          "through": "冬十月，始置名號侯至五大夫，與舊列侯、關內侯凡六等，以賞軍功。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-sg-wudi-weishu-minghao-hou",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 35,
+          "quote": "魏書曰：置名號侯爵十八級，關中侯爵十七級，皆金印紫綬；又置關內外侯十六級，銅印龜紐墨綬；五大夫十五級，銅印環紐，亦墨綬，皆不食租，與舊列侯關內侯凡六等。",
+          "reason": "魏書曰置名號侯爵等次事，未提劉備。",
+          "from": "魏書曰：置名號侯爵十八級，關中侯爵十七級，皆金印紫綬；又置關內外侯十六級，銅印龜紐墨綬；五大夫十五級，銅印環紐，亦墨綬，皆不食租，與舊列侯關內侯凡六等。",
+          "through": "魏書曰：置名號侯爵十八級，關中侯爵十七級，皆金印紫綬；又置關內外侯十六級，銅印龜紐墨綬；五大夫十五級，銅印環紐，亦墨綬，皆不食租，與舊列侯關內侯凡六等。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-sg-wudi-songzhi-xufeng-lu-jiang",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 35,
+          "quote": "臣松之以為今之虛封蓋自此始。",
+          "reason": "臣松之以為虛封始此、張魯降封侯事，未提劉備。",
+          "from": "臣松之以為今之虛封蓋自此始。",
+          "through": "封魯及五子皆為列侯。",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "liubei-excl-sg-wudi-nanzheng-huan-wangcan-shi",
+          "work": "sanguozhi",
+          "source": "a04-001",
+          "paragraph": 35,
+          "quote": "十二月，公自南鄭還，留夏侯淵屯漢中。",
+          "reason": "公自南鄭還、王粲從軍詩事，未提劉備。",
+          "from": "十二月，公自南鄭還，留夏侯淵屯漢中。",
+          "through": "歌舞入鄴城，所願獲無違。」",
           "citation": "《三國志·魏書一·武帝紀》"
         }
       ],
