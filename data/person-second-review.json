@@ -250732,6 +250732,42 @@
           "from": "先主斜趣漢津適與羽船會而趙雲身",
           "through": "㷊其舫舟公引軍北歸先",
           "citation": "《華陽國志》卷六·四部叢刊本"
+        },
+        {
+          "id": "zhugeliang-hygz-jushou-zushi-zubing",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 16,
+          "from": "諸\n葛亮居守足食足兵也",
+          "through": "也　",
+          "citation": "《華陽國志》卷六·四部叢刊本"
+        },
+        {
+          "id": "zhugeliang-hygz-wen-hong-jian-hong",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 16,
+          "from": "二十三年先主急書發兵\n軍師亮以問從事犍爲",
+          "through": "\n領蜀郡太守後遂即真",
+          "citation": "《華陽國志》卷六·四部叢刊本"
+        },
+        {
+          "id": "zhugeliang-hygz-huangzhong-mingwang-xu",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 17,
+          "from": "\n今張馬在近親見其功猶可喻指關遥聞之恐必",
+          "through": "功猶可喻指關遥聞之恐必不",
+          "citation": "《華陽國志》卷六·四部叢刊本"
+        },
+        {
+          "id": "zhugeliang-hygz-da-yu-ma-chao-xu",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 18,
+          "from": "當與益\n德竝驅爭先猶不如髯之絶倫也羽省書",
+          "through": "省書忻悅以示\n賓客羽美鬢髭故亮稱云髯也　",
+          "citation": "《華陽國志》卷六·四部叢刊本"
         }
       ],
       "exclusions": [
@@ -255621,6 +255657,138 @@
           "citation": "《華陽國志》卷六·四部叢刊本",
           "reason": "法正、關羽、張飛、馬超拜官及法正說許靖（有獲虛譽而無實者），皆法正／關羽／張飛／馬超／許靖事，無亮本人言行；末句截於段界（句之後半在下段 a06-006:13「公輕士乃以為長史」），屬段界截句類。",
           "quote": "正楊武將軍蜀郡太守關羽督荆州事張飛\n爲巴"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-ke-shu-bai-guan-qian",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 13,
+          "from": "公輕士乃以爲長史龎羲爲司馬李嚴爲犍爲太守",
+          "through": "中辟零陵劉巴\n爲西曹掾廣漢長黄權爲偏將軍",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "克蜀拜官列名：龐羲為司馬、李嚴為犍為太守、費觀為巴郡太守、董和掌軍中郎將、王謀為别駕、彭羕為治中、劉巴為西曹掾、黃權為偏將軍，皆先主用人事，無亮本人言行（亮見於舊摘「扵是亮為股肱，正為謀主」句）。",
+          "quote": "公輕士乃以爲長史龎羲爲司馬李嚴爲犍爲太守"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-binyou-chu-xianwei",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 13,
+          "from": "羽飛超爲爪㸦靖羲及糜竺簡雍孫乾山陽\n伊籍",
+          "through": "也皆處\n之顯位盡其噐能有志之士無不競勸　",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "羽飛超為爪牙、靖羲及糜竺簡雍孫乾伊籍為賓友，和嚴權本劉璋所授用、吳懿費觀璋之婚親、彭羕璋所排擯、劉巴已所宿恨，皆處之顯位盡其器能，皆先主用人事，無亮本人言行。",
+          "quote": "羽飛超爲爪㸦靖羲及糜竺簡雍孫乾山陽\n伊籍"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-quan-na-liu-mao-qi",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 13,
+          "from": "羣下勸先\n主納劉瑁妻先主嫌其同族法正曰論",
+          "through": "惠無不報復或謂諸葛亮曰法正蜀郡太縱横將軍",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "群下勸先主納劉瑁妻、先主嫌其同族、法正以親疏論晉文之事、正既臨郡報復宿怨，皆先主／法正事；末句「或謂諸葛亮曰法正蜀郡太縱横將軍」為法正縱横事之起句，亮答之語在下段 a06-006:14（該段僅單字「亮」提及，不入本輪宇宙），而同一事件三國志本已立摘錄 zhugeliang-da-fazheng-zongheng、zhugeliang-sunsheng-fazheng-zongheng，華陽異文不重複摘錄。",
+          "quote": "羣下勸先\n主納劉瑁妻先主嫌其同族法正曰論"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-qun-dui-hou-ban",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 16,
+          "from": "當得其地不得其民若出偏軍必不利先主遂行",
+          "through": "民若出偏軍必不利先主遂行",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "周群對曰之後半（當得其地不得其民，若出偏軍必不利）及先主遂行，皆周群／先主事，無亮本人言行；句首在上段 a06-006:15（先主從之以問儒林校尉周群，群對曰）。",
+          "quote": "當得其地不得其民若出偏軍必不利先主遂行"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-hong-zhi-lv-li",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 16,
+          "from": "初洪爲犍爲太守李嚴功曺去\n郡數年已爲蜀郡",
+          "through": "馬不爲駛眀府馬不進\n耳　",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "初洪為犍為太守、李嚴功曹、何祗為洪門下書佐去郡數年已為廣漢太守、洪故在官，皆楊洪／何祗履歷；後洪祗俱會亮門下，洪謂祗曰君馬何駛，祗對曰故吏馬不為駛、明府馬不進耳，為洪祗門下對話，亮僅為場景；其間評亮能選拔英秀之句為就洪事論亮能之評論句，非亮本人言行，隨洪事塊排除。",
+          "quote": "初洪爲犍爲太守李嚴功曺去\n郡數年已爲蜀郡"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-ding-hanzhong-qian",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 16,
+          "from": "二十四年先主定漢中斬夏侯&KR1697;",
+          "through": "KR1697;張郃率吏民",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "二十四年先主定漢中、斬夏侯淵、張郃率吏民，皆先主／夏侯淵／張郃事，無亮本人言行；句截於段界，續於下段 a06-006:17「内徙先主遣將吳蘭雷同入武都皆没」。",
+          "quote": "二十四年先主定漢中斬夏侯&KR1697;"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-wulan-leitong-wudu",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 17,
+          "from": "内徙先主遣將呉蘭雷同入武都皆没乃舉群茂才",
+          "through": "言先主得蜀\n寅卯之間當失漢㐫年在庚子誅　",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "先主遣將吳蘭、雷同入武都皆没，州後部司馬張裕亦知占術，坐漏言被誅，皆先主／吳蘭／雷同／張裕事，無亮本人言行。",
+          "quote": "内徙先主遣將呉蘭雷同入武都皆没乃舉群茂才"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-cao-gong-wei-wang",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 17,
+          "from": "曺公為魏王王\n西征聞法正䇿曰固知玄德不辨",
+          "through": "玄德不辨此又曰吾收姧雄\n略盡獨不得正邪　",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "曹公為魏王、王西征、聞法正之策曰固知玄德不辨此、又曰收盡群雄獨不得正邪，皆曹公／法正事，無亮本人言行。",
+          "quote": "曺公為魏王王\n西征聞法正䇿曰固知玄德不辨"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-hanzhong-wang-bai-guan",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 17,
+          "from": "羣下上先主為漢中王大司馬\n以許靖爲太傅法",
+          "through": "以黄忠為後將軍趙雲翊軍將軍其餘各進官\n號",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "群下上先主為漢中王、大司馬以許靖為太傅、法正為尚書令、賴恭為太常、黃權為光禄勲、王謀為少府、廖丘為侍中、關羽為前將軍、張飛為右將軍、馬超為左將軍皆假節鉞、又以黃忠為後將軍、趙雲翊軍將軍、其餘各進官號，皆漢中王拜官列名，無亮本人言行（亮見於舊摘軍師諸葛亮曰黄忠名望句）。",
+          "quote": "羣下上先主為漢中王大司馬\n以許靖爲太傅法"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-xianzhu-zi-jie",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 18,
+          "from": "悅先主曰吾自解之　",
+          "through": "悅先主曰吾自解之　",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "先主答亮之語「悅，先主曰：吾自解之」，為亮諫黄忠拜官事之結果尾，先主言；亮諫本體見上段 a06-006:17 摘錄 zhugeliang-hygz-huangzhong-mingwang 及其續句 zhugeliang-hygz-huangzhong-mingwang-xu。",
+          "quote": "悅先主曰吾自解之　"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-guan-yu-fan-cheng",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 18,
+          "from": "時關羽自江陵圍曺仁扵樊\n城遣前部司馬犍爲",
+          "through": "羽聞馬超來降素非知故書與諸葛亮問其人才\n",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "關羽自江陵圍曹仁於樊城、遣前部司馬費詩拜假節、羽怒不與老兵同列、詩謂曰蕭曹陳韓論班爵、羽即受拜，皆關羽／費詩事，無亮本人言行。",
+          "quote": "時關羽自江陵圍曺仁扵樊\n城遣前部司馬犍爲"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-yu-bi-zhong-shi",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 18,
+          "from": "羽臂嘗中毒矢每",
+          "through": "羽臂嘗中毒矢每",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "羽臂嘗中毒矢每，為關羽臂中毒矢事之起句，無亮本人言行；句截於段界，續於下段 a06-006:19。",
+          "quote": "羽臂嘗中毒矢每"
         }
       ],
       "unresolved": []
