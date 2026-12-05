@@ -248591,7 +248591,7 @@
           "source": "a06-010",
           "paragraph": 51,
           "from": "諸葛亮爲請得兔",
-          "through": "丞相參軍安漢将",
+          "through": "丞相參軍安漢将\n軍",
           "citation": "《華陽國志》卷十·四部叢刊本"
         },
         {
@@ -250777,6 +250777,33 @@
           "from": "夏四月丙午先主即帝位大赦攺元章武以諸葛",
           "through": "亮爲丞相假節録尚書",
           "citation": "《華陽國志》卷六·四部叢刊本"
+        },
+        {
+          "id": "zhugeliang-hygz-limiao-jian-maxu",
+          "work": "huayang",
+          "source": "a06-010",
+          "paragraph": 51,
+          "from": "建興六年亮西征馬謖在前亮将殺之",
+          "through": "還蜀",
+          "citation": "《華陽國志》卷十·四部叢刊本"
+        },
+        {
+          "id": "zhugeliang-hygz-limiao-liangzu-shangshu",
+          "work": "huayang",
+          "source": "a06-010",
+          "paragraph": 51,
+          "from": "十三年亮卒後主素服發哀三日",
+          "through": "故姧萌生亮身杖强",
+          "citation": "《華陽國志》卷十·四部叢刊本"
+        },
+        {
+          "id": "zhugeliang-hygz-feishi-nanzheng-mengda",
+          "work": "huayang",
+          "source": "a06-010",
+          "paragraph": 64,
+          "from": "建\n興三年從丞相亮南征",
+          "through": "亮方北面欲招逹爲外援",
+          "citation": "《華陽國志》卷十·四部叢刊本"
         }
       ],
       "exclusions": [
@@ -251377,9 +251404,11 @@
           "work": "huayang",
           "source": "a06-011",
           "paragraph": 5,
-          "term": "諸葛亮",
-          "quote": "又上諸葛亮蒋琬費禕等子孫流徙中畿",
-          "reason": "段落主體為太子中庶子立的上疏，亮僅與蔣琬、費禕並列為已故大臣、其子孫流徙中畿而請敘用，無亮本人言行或事蹟，不作摘錄。"
+          "quote": "庶子立上䟽曰伏惟皇太子春秋美茂盛德日新",
+          "reason": "段落主體為太子中庶子立的上疏，亮僅與蔣琬、費禕並列為已故大臣、其子孫流徙中畿而請敘用，無亮本人言行或事蹟，不作摘錄。",
+          "from": "庶子立上䟽曰伏惟皇太子春秋美茂盛德日新",
+          "through": "之望事皆施行十年詔曰太子中庶子立忠貞清實",
+          "citation": "《華陽國志》卷十一·四部叢刊本"
         },
         {
           "id": "zhugeliang-excl-guochong-kongcheng",
@@ -255890,6 +255919,50 @@
           "quote": "永年負才自喪丗主",
           "citation": "《華陽國志》卷十·四部叢刊本",
           "reason": "彭羕早年事蹟前半（坐事為徒、自託龐統為州右職、失主左遷江陽太守），主體為彭羕，與亮無關；望亮句已另立摘錄，不作摘錄。"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-limiao-zaonian",
+          "source": "a06-010",
+          "paragraph": 51,
+          "from": "漢南哽哽天奪其守",
+          "through": "有司將殺之",
+          "work": "huayang",
+          "citation": "《華陽國志》卷十·四部叢刊本",
+          "quote": "漢南哽哽天奪其守",
+          "reason": "段首為前人讚語殘句，繼以李邈早年事蹟（牧璋時為牛鞞長、先主領牧為從事、正旦命行酒得進見、讓先主取鄙州甚為不宜、有司將殺之），主體為李邈、先主，與亮無關；亮為請得免句已另立摘錄，不作摘錄。"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-yanghong-wuliang-qian",
+          "source": "a06-010",
+          "paragraph": 64,
+          "from": "爲中郎將越騎尉清公亮甚信任之",
+          "through": "雅尚",
+          "work": "huayang",
+          "citation": "《華陽國志》卷十·四部叢刊本",
+          "quote": "爲中郎將越騎尉清公亮甚信任之",
+          "reason": "段首為楊洪小傳之尾（後為中郎將、越騎尉，清公，亮甚信任之；句首「後」字在 a06-010:63，段界截句）及伍梁讚語與小傳首句（字德山、南安人、儒學雅尚），主體為楊洪、伍梁，與亮無直接事蹟；伍梁為亮功曹句已另立摘錄，不作摘錄。"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-feishi-shangshu-zuoqian",
+          "source": "a06-010",
+          "paragraph": 64,
+          "from": "烈武作合度曠塗夷惜㢤公舉帥直淩遲",
+          "through": "以是左遷部永昌從事",
+          "work": "huayang",
+          "citation": "《華陽國志》卷十·四部叢刊本",
+          "quote": "烈武作合度曠塗夷惜㢤公舉帥直淩遲",
+          "reason": "伍梁、費詩讚語二則及費詩小傳前半（上疏諫先主勿遽稱尊號、以是左遷永昌從事），主體為伍梁、費詩、先主，與亮無關；費詩從亮南征句已另立摘錄，不作摘錄。"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-liuyin-duzhen",
+          "source": "a06-011",
+          "paragraph": 8,
+          "from": "崇武陵太守",
+          "through": "杜禛字文然",
+          "work": "huayang",
+          "citation": "《華陽國志》卷十一·四部叢刊本",
+          "quote": "崇武陵太守",
+          "reason": "柳隱小傳（直誠篤亮、交友居厚、從大將軍姜維征伐、鍾會伐蜀堅壁不動、後主既降乃詣會、晉官西河太守）及杜禛小傳首句，主體為柳隱、杜禛，與亮無關；「直誠篤亮」之亮為光明義、非諸葛亮；柳伸為亮辟從事句已另立摘錄，不作摘錄。"
         }
       ],
       "unresolved": []
