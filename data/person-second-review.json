@@ -246830,7 +246830,7 @@
           "work": "jinshu",
           "source": "a05-014",
           "paragraph": 70,
-          "from": "安樂國相。蜀主劉禪封此縣公。",
+          "from": "廣陽　潞　安樂國相。蜀主劉禪封此縣公。",
           "through": "蜀主劉禪封此縣公。",
           "citation": "《晉書·卷十四·地理志上》"
         },
@@ -247396,9 +247396,11 @@
           "work": "jinshu",
           "source": "a05-014-ahcb",
           "paragraph": 209,
-          "term": "劉禪",
-          "quote": "劉禪建興二年，改益州郡爲建寧郡，廣漢屬國爲陰平郡，分建寧永昌立雲南郡，分建寧牂柯立興古郡，分廣漢立東廣漢郡。",
-          "reason": "與 sidneyluo 本《晉書》卷十四地理志第 129 段同一益州沿革段落，僅為四庫全書本異文重出，同一事實已按底本錄為摘錄，不重複計。"
+          "quote": "益州。",
+          "reason": "與 sidneyluo 本《晉書》卷十四地理志第 129 段同一益州沿革段落，僅為四庫全書本異文重出，同一事實已按底本錄為摘錄，不重複計。",
+          "from": "益州。",
+          "through": "益州統郡八，縣四十四，戶十四萬九千三百。",
+          "citation": "《晉書·卷十四·地理志》"
         },
         {
           "id": "liushan-excl-zhangfan-ruoruo-ping",
@@ -247458,9 +247460,11 @@
           "work": "jinshu",
           "source": "a05-014-ahcb",
           "paragraph": 105,
-          "term": "劉禪",
-          "quote": "安樂國相。蜀主劉禪封此縣公。",
-          "reason": "四庫本此段與 sidneyluo《晉書·卷十四·地理志上》a05-014:70 為同一燕國沿革段落之異本，僅分段與空格異體，該本已記為 excerpt（安樂國相、蜀主劉禪封此縣公），此異本不重複摘錄。"
+          "quote": "薊　安次侯相。",
+          "reason": "四庫本此段與 sidneyluo《晉書·卷十四·地理志上》a05-014:70 為同一燕國沿革段落之異本，僅分段與空格異體，該本已記為 excerpt（安樂國相、蜀主劉禪封此縣公），此異本不重複摘錄。",
+          "from": "薊　安次侯相。",
+          "through": "雍奴　狐奴",
+          "citation": "《晉書·卷十四·地理志上》"
         },
         {
           "id": "liushan-excl-fujian-liushan-yizuo",
@@ -247967,6 +247971,50 @@
           "from": "立其妻呼延氏爲王后。",
           "through": "立其妻呼延氏爲王后。置百官，以劉宣爲丞相，崔游爲御史大夫，劉宏爲太尉，其餘拜授各有差。",
           "citation": "《晉書·卷一百一·載記第一·劉元海傳》"
+        },
+        {
+          "id": "liushan-excl-dili-yizhou-qian",
+          "work": "jinshu",
+          "source": "a05-014",
+          "paragraph": 129,
+          "quote": "益州。",
+          "reason": "益州沿革自禹貢、秦置蜀郡至章武元年改郡，歷漢魏置郡沿革，未提劉禪；本段劉禪建興二年改郡句已另立摘錄，其餘不作摘錄。",
+          "from": "益州。",
+          "through": "以蜀郡屬國為漢嘉郡，以犍為屬國為朱提郡。",
+          "citation": "《晉書·卷十四·地理志》"
+        },
+        {
+          "id": "liushan-excl-dili-yizhou-hou",
+          "work": "jinshu",
+          "source": "a05-014",
+          "paragraph": 129,
+          "quote": "魏景元中，蜀平，省東廣漢郡。",
+          "reason": "魏景元中蜀平省東廣漢郡、泰始二年分置梁州、七年分置寧州及益州統郡戶數，未提劉禪，不作摘錄。",
+          "from": "魏景元中，蜀平，省東廣漢郡。",
+          "through": "益州統郡八，縣四十四，戶十四萬九千三百。",
+          "citation": "《晉書·卷十四·地理志》"
+        },
+        {
+          "id": "liushan-excl-dili-yanguo-qian",
+          "work": "jinshu",
+          "source": "a05-014",
+          "paragraph": 70,
+          "quote": "燕國漢置，孝昭改為廣陽郡。",
+          "reason": "燕國沿革及薊、昌平縣名，未提劉禪，不作摘錄。",
+          "from": "燕國漢置，孝昭改為廣陽郡。",
+          "through": "昌平　軍都有關。",
+          "citation": "《晉書·卷十四·地理志上》"
+        },
+        {
+          "id": "liushan-excl-dili-yanguo-hou",
+          "work": "jinshu",
+          "source": "a05-014",
+          "paragraph": 70,
+          "quote": "泉州侯相。",
+          "reason": "泉州、雍奴、狐奴縣名，未提劉禪，不作摘錄。",
+          "from": "泉州侯相。",
+          "through": "雍奴　狐奴",
+          "citation": "《晉書·卷十四·地理志上》"
         }
       ],
       "unresolved": []
