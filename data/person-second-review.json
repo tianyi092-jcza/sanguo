@@ -250678,6 +250678,15 @@
           "from": "蜀後主建興十三年，諸葛亮帥大衆伐魏，屯於渭南。",
           "through": "九月，亮卒於軍，焚營而退，羣帥交怨，多相誅殘。",
           "citation": "《晉書》卷十三·天文志"
+        },
+        {
+          "id": "zhugeliang-jin-wuxing-niao-ying-weinan",
+          "work": "jinshu",
+          "source": "a05-028-ahcb",
+          "paragraph": 156,
+          "from": "是時諸葛亮連年動眾，志吞中夏，而終死渭南，所圖不遂。",
+          "through": "亮竟不能過渭，又其應乎！",
+          "citation": "《晉書》卷二十八·五行志中"
         }
       ],
       "exclusions": [
@@ -255076,6 +255085,83 @@
           "quote": "蜀後主建興十三年，諸葛亮帥大眾伐魏，屯于渭南。",
           "reason": "四庫本此段與 sidneyluo 本 a05-013:80 同文，僅版本異；亮伐魏屯渭南、長星投營、亮卒於軍事已立新摘錄 zhugeliang-jin-tianwen-jianxing13-zushang，不重複摘錄。",
           "citation": "《晉書》卷十三·天文志"
+        },
+        {
+          "id": "zhugeliang-excl-jin-zhiguan-erwei",
+          "work": "jinshu",
+          "source": "a05-024-ahcb",
+          "paragraph": 72,
+          "from": "二衛始制前驅、由基、強弩爲三部司馬，各置督史。",
+          "through": "帝爲晉王，委任使典兵事。",
+          "quote": "二衛始制前驅、由基、強弩爲三部司馬，各置督史。",
+          "reason": "二衛官制與陳勰早年事，無亮提及；亮事（勰受諸葛亮圍陣用兵倚伏之法）已立舊摘錄 zhugeliang-jin-shu-chenxie-weizhen。",
+          "citation": "《晉書》卷二十四·職官志"
+        },
+        {
+          "id": "zhugeliang-excl-jin-zhiguan-chenxie-hehan",
+          "work": "jinshu",
+          "source": "a05-024-ahcb",
+          "paragraph": 72,
+          "from": "久之，武帝每出入，勰持白獸幡在乘輿左右，鹵簿陳列齊肅。",
+          "through": "皆謝勰閑解，甚爲武帝所任。",
+          "quote": "久之，武帝每出入，勰持白獸幡在乘輿左右，鹵簿陳列齊肅。",
+          "reason": "陳勰持白獸幡合函事，無亮提及；亮事已立舊摘錄 zhugeliang-jin-shu-chenxie-weizhen。",
+          "citation": "《晉書》卷二十四·職官志"
+        },
+        {
+          "id": "zhugeliang-excl-jin-shihuo-yingzhan-biao",
+          "work": "jinshu",
+          "source": "a05-026-ahcb",
+          "paragraph": 15,
+          "from": "元帝爲晉王，課督農功，詔二千石長吏以入穀多少爲殿最。",
+          "through": "今諸軍自不對敵，皆宜齊課。」",
+          "quote": "元帝爲晉王，課督農功，詔二千石長吏以入穀多少爲殿最。",
+          "reason": "全段為元帝課督農功、詔令勸種三麥、吳郡饑賑及應詹上表勸農；亮僅於表末作屯田先例比附一提（「諸葛亮耕於渭濱，規抗上國」），非亮生平史實，不摘錄。",
+          "citation": "《晉書》卷二十六·食貨志"
+        },
+        {
+          "id": "zhugeliang-excl-jin-wuxing-zhanghe-qian",
+          "work": "jinshu",
+          "source": "a05-028-ahcb",
+          "paragraph": 15,
+          "from": "魏明帝太和二年五月，大旱。",
+          "through": "元年以來崇廣宮府之應也。",
+          "quote": "魏明帝太和二年五月，大旱。",
+          "reason": "大旱及元年以來崇廣宮府之應占文，無亮提及；亮事（張郃西破諸葛亮，斃馬謖）已立舊摘錄 zhugeliang-jin-wuxing-zhanghe-po。",
+          "citation": "《晉書》卷二十八·五行志中"
+        },
+        {
+          "id": "zhugeliang-excl-jin-wuxing-zhanghe-hou",
+          "work": "jinshu",
+          "source": "a05-028-ahcb",
+          "paragraph": 15,
+          "from": "亢陽自大，又其應也。",
+          "through": "亢陽自大，又其應也。",
+          "quote": "亢陽自大，又其應也。",
+          "reason": "亢陽之應占文，無亮提及；亮事已立舊摘錄 zhugeliang-jin-wuxing-zhanghe-po。",
+          "citation": "《晉書》卷二十八·五行志中"
+        },
+        {
+          "id": "zhugeliang-excl-jin-wuxing-niao-tou",
+          "work": "jinshu",
+          "source": "a05-028-ahcb",
+          "paragraph": 156,
+          "from": "蜀劉禪建興九年十月，江陽至江州有鳥從江南飛渡江北，不能達墮水死者以千數。",
+          "through": "蜀劉禪建興九年十月，江陽至江州有鳥從江南飛渡江北，不能達墮水死者以千數。",
+          "quote": "蜀劉禪建興九年十月，江陽至江州有鳥從江南飛渡江北，不能達墮水死者以千數。",
+          "reason": "江陽至江州鳥飛墮水死占事本身，無亮提及；亮應驗事已立新摘錄 zhugeliang-jin-wuxing-niao-ying-weinan。",
+          "citation": "《晉書》卷二十八·五行志中"
+        },
+        {
+          "id": "zhugeliang-excl-jin-wuxing-niao-wei",
+          "work": "jinshu",
+          "source": "a05-028-ahcb",
+          "paragraph": 156,
+          "from": "此與漢時楚國烏鬥墮泗水粗類矣。",
+          "through": "此與漢時楚國烏鬥墮泗水粗類矣。",
+          "quote": "此與漢時楚國烏鬥墮泗水粗類矣。",
+          "reason": "楚國烏鬥墮泗水類比，無亮提及；亮應驗事已立新摘錄 zhugeliang-jin-wuxing-niao-ying-weinan。",
+          "citation": "《晉書》卷二十八·五行志中"
         }
       ],
       "unresolved": []
