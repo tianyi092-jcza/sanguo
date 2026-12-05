@@ -250721,9 +250721,11 @@
           "work": "jinshu",
           "source": "a05-012-ahcb",
           "paragraph": 166,
-          "term": "諸葛亮",
-          "quote": "諸葛亮以大眾寇天水",
-          "reason": "四庫本此段與 sidneyluo 本 a05-012:126 前半同文（僅分段與用字異），已錄 sidneyluo 本，不重複摘錄。"
+          "from": "魏明帝太和四年七月壬戌，太白犯歲星。",
+          "through": "時宣帝爲大將軍，距退之。",
+          "quote": "魏明帝太和四年七月壬戌，太白犯歲星。",
+          "reason": "四庫本此段與 sidneyluo 本 a05-012:126 前半同文（僅分段與用字異），已錄 sidneyluo 本，不重複摘錄。（NOTE：本條由 quote-only 轉成 span 形式；span 覆整段 [0,60)，quote＝from（段首句）。）",
+          "citation": "《晉書》卷十二·天文志中"
         },
         {
           "id": "zhugeliang-excl-ahcb-tianwen-yinghuo",
@@ -251096,27 +251098,33 @@
           "work": "jinshu",
           "source": "a05-009-ahcb",
           "paragraph": 15,
-          "term": "諸葛亮",
-          "quote": "遺詔以桓溫輔政，依諸葛亮、王導故事。",
-          "reason": "四庫本此段與 sidneyluo 本 a05-009:2 末段同文，僅於簡文帝遺詔中以亮為輔政故事之例，非亮生平史實；且以 sidneyluo 本為準，不重複摘錄。"
+          "from": "己未，立會稽王昌明爲皇太子，皇子道子爲琅邪王，領會稽內史。",
+          "through": "遺詔以桓溫輔政，依諸葛亮、王導故事。",
+          "quote": "己未，立會稽王昌明爲皇太子，皇子道子爲琅邪王，領會稽內史。",
+          "reason": "四庫本此段與 sidneyluo 本 a05-009:2 末段同文，僅於簡文帝遺詔中以亮為輔政故事之例，非亮生平史實；且以 sidneyluo 本為準，不重複摘錄。（NOTE：本條由 quote-only 轉成 span 形式；span 覆整段 [0,72)，quote＝from（段首句）。）",
+          "citation": "《晉書》卷九·簡文帝紀"
         },
         {
           "id": "zhugeliang-excl-jianwen-yizhao-gushi",
           "work": "jinshu",
           "source": "a05-009",
           "paragraph": 2,
-          "term": "諸葛亮",
-          "quote": "遺詔以桓溫輔政，依諸葛亮、王導故事。",
-          "reason": "簡文帝遺詔以亮為桓溫輔政故事之例，僅借亮為輔政先例，非亮生平史實。"
+          "from": "二年春正月辛丑，百濟、林邑王各遣使貢方物。",
+          "through": "遺詔以桓溫輔政，依諸葛亮、王導故事。",
+          "quote": "二年春正月辛丑，百濟、林邑王各遣使貢方物。",
+          "reason": "簡文帝遺詔以亮為桓溫輔政故事之例，僅借亮為輔政先例，非亮生平史實。（NOTE：本條由 quote-only 轉成 span 形式；span 覆整段 [0,792)，quote＝from（段首句）。）",
+          "citation": "《晉書》卷九·簡文帝紀"
         },
         {
           "id": "zhugeliang-excl-tianwen-mingdan",
           "work": "jinshu",
           "source": "a05-011",
           "paragraph": 84,
-          "term": "諸葛亮",
+          "from": "陳卓、范蠡、鬼谷先生、張良、諸葛亮、譙周、京房、張衡並云：",
+          "through": "陳卓、范蠡、鬼谷先生、張良、諸葛亮、譙周、京房、張衡並云：",
           "quote": "陳卓、范蠡、鬼谷先生、張良、諸葛亮、譙周、京房、張衡並云：",
-          "reason": "天文志僅列亮於天文家名單之中，無亮生平史實。"
+          "reason": "天文志僅列亮於天文家名單之中，無亮生平史實。（NOTE：本條由 quote-only 轉成 span 形式；span 覆整段 [0,29)，quote＝from；段末止於冒號（U+FF1A），冒號引出天文家所云分野，續於下段 a05-011:85，句之收束不在本段，同 a05-011:19 冒號例。）",
+          "citation": "《晉書》卷十一·天文志上"
         },
         {
           "id": "zhugeliang-excl-yuezhi-xuandi-yuliang",
