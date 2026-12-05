@@ -246764,12 +246764,12 @@
         },
         {
           "id": "liushan-peizhu-huanghou-xiahoushi",
-          "work": "sanguozhi",
+          "work": "peizhu",
           "source": "a04-009",
           "paragraph": 14,
           "from": "初，建安五年，時霸從妹年十三四，在本郡，出行樵採，為張飛所得。",
           "through": "厚加爵寵。",
-          "citation": "《三國志·魏書九·夏侯淵傳》"
+          "citation": "《三國志·魏書九·夏侯淵傳》裴松之注引《魏略》"
         },
         {
           "id": "liushan-dengai-qingjiang",
@@ -247385,7 +247385,6 @@
           "work": "jinshu",
           "source": "a05-002",
           "paragraph": 15,
-          "term": "劉禪",
           "quote": "四年春二月丁丑，天子復命帝如前，又固讓。",
           "reason": "景元四年司馬昭謀伐蜀、部署三路進兵之紀事，劉禪僅見於謀衆引文中「以劉禪之闇，而邊城外破，士女內震，其亡可知也。」一句評價，無劉禪本人新事實；伐蜀經過本傳炎興元年段已詳載，整段排除。末句「冬十月，天子以諸侯獻捷交至，乃申前命曰：」止於冒號，申命正文在下段，塊止於段界無法擴至句號。",
           "from": "四年春二月丁丑，天子復命帝如前，又固讓。",
@@ -247439,7 +247438,6 @@
           "work": "jinshu",
           "source": "a05-003-ahcb",
           "paragraph": 9,
-          "term": "劉禪",
           "quote": "己巳，詔陳留王載天子旌旗，備五時副車，行魏正朔，郊祀天地，禮樂制度皆如魏舊，上書不稱臣。",
           "reason": "四庫本此段與 sidneyluo《晉書·卷三·武帝紀》a05-003:2 為同一詔段之異本（己巳詔、賜駙馬都尉、乙亥、詔赦艾家四句皆為異文重出），該本已記為 excerpt（賜安樂公劉禪子弟一人為駙馬都尉），此異本不重複摘錄。",
           "from": "己巳，詔陳留王載天子旌旗，備五時副車，行魏正朔，郊祀天地，禮樂制度皆如魏舊，上書不稱臣。",
@@ -247818,7 +247816,7 @@
         },
         {
           "id": "liushan-excl-a04-004-p77-hanjin-qian",
-          "work": "sanguozhi",
+          "work": "peizhu",
           "source": "a04-004",
           "paragraph": 77,
           "from": "漢晉春秋曰：晉公旣進爵為王，太尉王祥、司徒何曾、司空荀顗並詣王。",
@@ -247828,7 +247826,7 @@
           "reason": "漢晉春秋曰注前半：晉公進爵為王、太尉王祥等三公詣王、拜否之議，與劉禪無關（劉禪封安樂公句已另立摘錄）。排除。"
         },
         {
-          "id": "liushan-excl-a04-004-p77-hanjin-hou",
+          "id": "liushan-excl-a04-004-p77-zhengwen-hou",
           "work": "sanguozhi",
           "source": "a04-004",
           "paragraph": 77,
@@ -247836,11 +247834,11 @@
           "through": "六月，鎮西將軍衞瓘上雍州兵於成都縣獲璧玉印各一，印文似「成信」字，依周成王歸禾之義，宣示百官，藏于相國府。",
           "quote": "夏五月庚申，相國晉王奏復五等爵。",
           "citation": "《三國志·魏書四·三少帝紀》",
-          "reason": "漢晉春秋曰注後半：復五等爵、改年、追命晉宣王景王、成都獲璧玉印，與劉禪無關。排除。"
+          "reason": "正文後段：復五等爵、改年、追命晉宣王景王、成都獲璧玉印，與劉禪無關。排除。"
         },
         {
           "id": "liushan-excl-a04-004-p77-sunsheng",
-          "work": "sanguozhi",
+          "work": "peizhu",
           "source": "a04-004",
           "paragraph": 77,
           "from": "孫盛曰：昔公孫述自以起成都，號曰成。",
@@ -247862,7 +247860,7 @@
         },
         {
           "id": "liushan-excl-a04-009-p14-weilue-qian",
-          "work": "sanguozhi",
+          "work": "peizhu",
           "source": "a04-009",
           "paragraph": 14,
           "from": "魏略曰：霸字仲權。",
@@ -247873,7 +247871,7 @@
         },
         {
           "id": "liushan-excl-a04-009-p14-weilue-hou",
-          "work": "sanguozhi",
+          "work": "peizhu",
           "source": "a04-009",
           "paragraph": 14,
           "from": "霸弟威，官至兖州刺史。",
@@ -247884,7 +247882,7 @@
         },
         {
           "id": "liushan-excl-a04-009-p14-shiyu-wei",
-          "work": "sanguozhi",
+          "work": "peizhu",
           "source": "a04-009",
           "paragraph": 14,
           "from": "世語曰：威字季權，任俠。",
@@ -247895,7 +247893,7 @@
         },
         {
           "id": "liushan-excl-a04-009-p14-shiyu-he",
-          "work": "sanguozhi",
+          "work": "peizhu",
           "source": "a04-009",
           "paragraph": 14,
           "from": "世語曰：和字義權，清辯有才論。",
