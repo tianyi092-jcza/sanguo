@@ -237663,7 +237663,7 @@
         },
         {
           "id": "liubei-sg-liuba-zhibai-fuku",
-          "work": "sanguozhi",
+          "work": "peizhu",
           "source": "a04-039",
           "paragraph": 5,
           "from": "初攻劉璋，備與士衆約：「若事定，府庫百物，孤無預焉。」",
@@ -238287,7 +238287,7 @@
           "work": "sanguozhi",
           "source": "a04-036",
           "paragraph": 3,
-          "from": "先主自樊將南渡江",
+          "from": "從先主就劉表。",
           "through": "共至夏口。",
           "citation": "《三國志·蜀書六·關張馬黃趙傳第六·關羽傳》"
         },
@@ -238302,7 +238302,7 @@
         },
         {
           "id": "liubei-liuba-benjiangnan",
-          "work": "sanguozhi",
+          "work": "peizhu",
           "source": "a04-039",
           "paragraph": 4,
           "from": "先主奔江南，荊、楚羣士從之如雲",
@@ -239883,6 +239883,132 @@
           "from": "先主之襲殺徐州刺史車胄，使羽守下邳城，行太守事，魏書云：以羽領徐州。",
           "through": "而身還小沛。",
           "citation": "《三國志·蜀書六·關張馬黃趙傳第六·關羽傳》裴注引《蜀記》《魏書》"
+        },
+        {
+          "id": "liubei-pei-shuji-liezhong-shagong",
+          "work": "peizhu",
+          "source": "a04-036",
+          "paragraph": 3,
+          "from": "蜀記曰：初，劉備在許，與曹公共獵。",
+          "through": "備曰：「是時亦為國家惜之耳；若天道輔正，安知此不為福邪！」",
+          "citation": "《三國志·蜀書六·關張馬黃趙傳第六·關羽傳》裴注引《蜀記》"
+        },
+        {
+          "id": "liubei-pei-songzhi-an-liezhong-yayan",
+          "work": "peizhu",
+          "source": "a04-036",
+          "paragraph": 3,
+          "from": "臣松之以為備後與董承等結謀，但事泄不克諧耳，若為國家惜曹公，其如此言何！",
+          "through": "旣往之事，故託為雅言耳。",
+          "citation": "《三國志·蜀書六·關張馬黃趙傳第六·關羽傳》裴注"
+        },
+        {
+          "id": "liubei-sg-sunquan-bing-fengyu",
+          "work": "sanguozhi",
+          "source": "a04-036",
+          "paragraph": 3,
+          "from": "孫權遣兵佐先主拒曹公，曹公引軍退歸。",
+          "through": "先主收江南諸郡，乃封拜元勳，以羽為襄陽太守、盪寇將軍，駐江北。",
+          "citation": "《三國志·蜀書六·關張馬黃趙傳第六·關羽傳》"
+        },
+        {
+          "id": "liubei-sg-dingyizhou-baiyu-dujingzhou",
+          "work": "sanguozhi",
+          "source": "a04-036",
+          "paragraph": 3,
+          "from": "先主西定益州，拜羽董督荊州事。",
+          "through": "先主西定益州，拜羽董督荊州事。",
+          "citation": "《三國志·蜀書六·關張馬黃趙傳第六·關羽傳》"
+        },
+        {
+          "id": "liubei-sg-pangtong-huifu-sance",
+          "work": "sanguozhi",
+          "source": "a04-037",
+          "paragraph": 5,
+          "from": "益州牧劉璋與先主會涪，統進策曰：「今因此會，便可執之，則將軍無用兵之勞，而坐定一州也。」",
+          "through": "若沈吟不去，將致大困，不可乆矣。」",
+          "citation": "《三國志·蜀書七·龐統法正傳第七·龐統傳》"
+        },
+        {
+          "id": "liubei-pei-xizaochi-xi-duozhangtu",
+          "work": "peizhu",
+          "source": "a04-037",
+          "paragraph": 5,
+          "from": "習鑿齒曰：夫霸王者，必體仁義以為本，杖信順以為宗，一物不具，則其道乖矣。",
+          "through": "能成業濟務者，未之有也。",
+          "citation": "《三國志·蜀書七·龐統法正傳第七·龐統傳》裴注"
+        },
+        {
+          "id": "liubei-pei-songzhi-an-xizhangtu",
+          "work": "peizhu",
+          "source": "a04-037",
+          "paragraph": 5,
+          "from": "臣松之以為謀襲劉璋，計雖出於統，然違義成功，本由詭道，心旣內疚，則歡情自戢，故聞備稱樂之言，不覺率爾而對也。",
+          "through": "習氏所論，雖大旨無乖，然推演之辭，近為流宕也。",
+          "citation": "《三國志·蜀書七·龐統法正傳第七·龐統傳》裴注"
+        },
+        {
+          "id": "liubei-pei-xianxian-zhoubuyi-xue",
+          "work": "peizhu",
+          "source": "a04-039",
+          "paragraph": 4,
+          "from": "劉先主欲遣周不疑就巴學，巴荅曰：「昔游荊北，時涉師門，記問之學，不足紀名，內無楊朱守靜之術，外無墨翟務時之風，猶天之南箕，虛而不用。賜書乃欲令賢甥摧鸞鳳之豔，游燕雀之宇，將何以啟明之哉？愧於『有若無，實若虛』，何以堪之！」",
+          "through": "劉先主欲遣周不疑就巴學，巴荅曰：「昔游荊北，時涉師門，記問之學，不足紀名，內無楊朱守靜之術，外無墨翟務時之風，猶天之南箕，虛而不用。賜書乃欲令賢甥摧鸞鳳之豔，游燕雀之宇，將何以啟明之哉？愧於『有若無，實若虛』，何以堪之！」",
+          "citation": "《三國志·蜀書九·劉巴傳》裴注引《零陵先賢傳》"
+        },
+        {
+          "id": "liubei-pei-xianxian-liang-zhuiwei",
+          "work": "peizhu",
+          "source": "a04-039",
+          "paragraph": 4,
+          "from": "亮追謂曰：「劉公雄才蓋世，據有荊土，莫不歸德，天人去就，已可知矣。足下欲何之？」",
+          "through": "先主深以為恨。",
+          "citation": "《三國志·蜀書九·劉巴傳》裴注引《零陵先賢傳》"
+        },
+        {
+          "id": "liubei-pei-songzhi-an-dingyizhou-buzhi",
+          "work": "peizhu",
+          "source": "a04-039",
+          "paragraph": 5,
+          "from": "俄而先主定益州，巴辭謝罪負，先主不責。",
+          "through": "俄而先主定益州，巴辭謝罪負，先主不責。",
+          "citation": "《三國志·蜀書九·劉巴傳》裴注"
+        },
+        {
+          "id": "liubei-pei-xianxian-zhang-yingbei-faba",
+          "work": "peizhu",
+          "source": "a04-039",
+          "paragraph": 5,
+          "from": "零陵先賢傳曰：璋遣法正迎劉備，巴諫曰：「備，雄人也，入必為害，不可內也。」",
+          "through": "先主辟為左將軍西曹掾。",
+          "citation": "《三國志·蜀書九·劉巴傳》裴注引《零陵先賢傳》"
+        },
+        {
+          "id": "liubei-pei-xianxian-bei-wenzhi-nu",
+          "work": "peizhu",
+          "source": "a04-039",
+          "paragraph": 5,
+          "from": "備聞之，怒曰：「孤欲定天下，而子初專亂之。其欲還北，假道於此，豈欲成孤事邪？」",
+          "through": "備又曰：「子初才智絕人，如孤，可任用之，非孤者難獨任也。」",
+          "citation": "《三國志·蜀書九·劉巴傳》裴注引《零陵先賢傳》"
+        },
+        {
+          "id": "liubei-pei-xianxian-jianan-hanzhongwang",
+          "work": "peizhu",
+          "source": "a04-039",
+          "paragraph": 5,
+          "from": "建安二十四年，先主為漢中王，巴為尚書，後代法正為尚書令。",
+          "through": "建安二十四年，先主為漢中王，巴為尚書，後代法正為尚書令。",
+          "citation": "《三國志·蜀書九·劉巴傳》裴注引《零陵先賢傳》"
+        },
+        {
+          "id": "liubei-pei-xianxian-bei-ruiyi-jizhen",
+          "work": "peizhu",
+          "source": "a04-039",
+          "paragraph": 5,
+          "from": "而備銳意欲即真，巴以為如此示天下不廣，且欲緩之。",
+          "through": "凡諸文誥策命，皆巴所作也。",
+          "citation": "《三國志·蜀書九·劉巴傳》裴注引《零陵先賢傳》"
         }
       ],
       "exclusions": [
@@ -244843,6 +244969,182 @@
           "through": "此與魏氏春秋所說無異也。",
           "citation": "《三國志·蜀書六·關張馬黃趙傳第六·關羽傳》裴注引《蜀記》",
           "reason": "蜀記曰曹公與劉備圍呂布於下邳、關羽啟公乞娶秦宜祿妻事，主角關羽，劉備僅「曹公與劉備圍呂布於下邳」一句為圍城背景，無備新事實，不摘錄。"
+        },
+        {
+          "id": "liubei-excl-yu-ma-chao-laixiang",
+          "work": "sanguozhi",
+          "source": "a04-036",
+          "paragraph": 3,
+          "from": "羽聞馬超來降，舊非故人，羽書與諸葛亮，問超人才可誰比類。",
+          "through": "羽省書大恱，以示賔客。",
+          "citation": "《三國志·蜀書六·關張馬黃趙傳第六·關羽傳》",
+          "reason": "羽聞馬超來降、亮荅之以髯、羽省書大恱，皆關羽與諸葛亮事，未涉先主，排除。",
+          "quote": "羽聞馬超來降，舊非故人，羽書與諸葛亮，問超人才可誰比類。"
+        },
+        {
+          "id": "liubei-excl-liuba-zichu-shaoming",
+          "work": "sanguozhi",
+          "source": "a04-039",
+          "paragraph": 4,
+          "from": "劉巴字子初，零陵烝陽人也。少知名，",
+          "through": "劉巴字子初，零陵烝陽人也。少知名，",
+          "citation": "《三國志·蜀書九·劉巴傳》",
+          "reason": "劉巴字子初、少知名，劉巴傳篇首介紹，未涉先主，排除。",
+          "quote": "劉巴字子初，零陵烝陽人也。少知名，"
+        },
+        {
+          "id": "liubei-excl-liuba-zufu-xiang",
+          "work": "peizhu",
+          "source": "a04-039",
+          "paragraph": 4,
+          "from": "零陵先賢傳曰：巴祖父曜，蒼梧太守。",
+          "through": "年十八，郡署戶曹史主記主簿。",
+          "citation": "《三國志·蜀書九·劉巴傳》裴注引《零陵先賢傳》",
+          "reason": "零陵先賢傳敘巴祖父曜、父祥及劉表拘巴、巴不應、年十八署戶曹，皆劉巴家世早年事，未涉先主，排除。",
+          "quote": "零陵先賢傳曰：巴祖父曜，蒼梧太守。"
+        },
+        {
+          "id": "liubei-excl-liuba-biao-lianpi",
+          "work": "peizhu",
+          "source": "a04-039",
+          "paragraph": 4,
+          "from": "荊州牧劉表連辟，及舉茂才，皆不就。",
+          "through": "表卒，曹公征荊州。",
+          "citation": "《三國志·蜀書九·劉巴傳》裴注引《零陵先賢傳》",
+          "reason": "荊州牧劉表連辟、舉茂才皆不就、表卒，皆劉巴事，未涉先主，排除。",
+          "quote": "荊州牧劉表連辟，及舉茂才，皆不就。"
+        },
+        {
+          "id": "liubei-excl-liuba-caogong-bi-yuan",
+          "work": "peizhu",
+          "source": "a04-039",
+          "paragraph": 4,
+          "from": "曹公辟為掾，使招納長沙、零陵、桂陽。",
+          "through": "曹公辟為掾，使招納長沙、零陵、桂陽。",
+          "citation": "《三國志·蜀書九·劉巴傳》裴注引《零陵先賢傳》",
+          "reason": "曹公辟巴為掾、使招納三郡，皆曹公與巴事，未涉先主，排除。",
+          "quote": "曹公辟為掾，使招納長沙、零陵、桂陽。"
+        },
+        {
+          "id": "liubei-excl-liuba-wulin-babei",
+          "work": "peizhu",
+          "source": "a04-039",
+          "paragraph": 4,
+          "from": "零陵先賢傳曰：曹公敗於烏林，還北時，欲遣桓階，階辭不如巴。",
+          "through": "會先主略有三郡，巴不得反使，遂遠適交阯，",
+          "citation": "《三國志·蜀書九·劉巴傳》裴注引《零陵先賢傳》",
+          "reason": "曹公敗烏林、巴謂曹公劉備據荊州不可、會先主略有三郡、巴遠適交阯，皆巴與曹公事，備僅為巴言中對象，未載備之言行，排除。",
+          "quote": "零陵先賢傳曰：曹公敗於烏林，還北時，欲遣桓階，階辭不如巴。"
+        },
+        {
+          "id": "liubei-excl-liuba-wang-lingliang",
+          "work": "peizhu",
+          "source": "a04-039",
+          "paragraph": 4,
+          "from": "零陵先賢傳云：巴往零陵，事不成，欲游交州，道還京師。",
+          "through": "若道窮數盡，將託命於滄海，不復顧荊州矣。」",
+          "citation": "《三國志·蜀書九·劉巴傳》裴注引《零陵先賢傳》",
+          "reason": "巴往零陵、欲游交州、巴與亮書言乘危歷險，皆巴之行蹤與書信，未涉先主，排除。",
+          "quote": "零陵先賢傳云：巴往零陵，事不成，欲游交州，道還京師。"
+        },
+        {
+          "id": "liubei-excl-liuba-fu-cong-jiaozhi",
+          "work": "sanguozhi",
+          "source": "a04-039",
+          "paragraph": 5,
+          "from": "巴復從交阯至蜀。",
+          "through": "巴復從交阯至蜀。",
+          "citation": "《三國志·蜀書九·劉巴傳》",
+          "reason": "巴復從交阯至蜀，劉巴行蹤，未涉先主，排除。",
+          "quote": "巴復從交阯至蜀。"
+        },
+        {
+          "id": "liubei-excl-liuba-ru-jiaozhi",
+          "work": "peizhu",
+          "source": "a04-039",
+          "paragraph": 5,
+          "from": "零陵先賢傳曰：巴入交阯，更姓為張。",
+          "through": "見巴驚喜，每大事輒以咨訪。",
+          "citation": "《三國志·蜀書九·劉巴傳》裴注引《零陵先賢傳》",
+          "reason": "巴入交阯、更姓為張、與士爕計議不合、見劉璋，皆巴之行蹤與璋事，未涉先主，排除。",
+          "quote": "零陵先賢傳曰：巴入交阯，更姓為張。"
+        },
+        {
+          "id": "liubei-excl-songzhi-liuyan-xiaolian",
+          "work": "peizhu",
+          "source": "a04-039",
+          "paragraph": 5,
+          "from": "臣松之案：劉焉在漢靈帝時已經宗正太常，出為益州牧，祥始以孫堅作長沙時為江夏太守，不得舉焉為孝廉，明也。",
+          "through": "臣松之案：劉焉在漢靈帝時已經宗正太常，出為益州牧，祥始以孫堅作長沙時為江夏太守，不得舉焉為孝廉，明也。",
+          "citation": "《三國志·蜀書九·劉巴傳》裴注",
+          "reason": "松之案辨劉焉已為宗正太常、祥不得舉焉為孝廉，皆劉焉、劉祥事，未涉先主，排除。",
+          "quote": "臣松之案：劉焉在漢靈帝時已經宗正太常，出為益州牧，祥始以孫堅作長沙時為江夏太守，不得舉焉為孝廉，明也。"
+        },
+        {
+          "id": "liubei-excl-liuba-zhangfei-subas",
+          "work": "peizhu",
+          "source": "a04-039",
+          "paragraph": 5,
+          "from": "零陵先賢傳曰：張飛甞就巴宿，巴不與語，飛遂忿恚。",
+          "through": "巴曰：「大丈夫處世，當交四海英雄，如何與兵子共語乎？」",
+          "citation": "《三國志·蜀書九·劉巴傳》裴注引《零陵先賢傳》",
+          "reason": "張飛就巴宿、亮謂巴宜少降意、巴言不與兵子共語，皆飛、亮、巴事，未涉先主，排除。",
+          "quote": "零陵先賢傳曰：張飛甞就巴宿，巴不與語，飛遂忿恚。"
+        },
+        {
+          "id": "liubei-excl-liuba-liang-yiyue",
+          "work": "peizhu",
+          "source": "a04-039",
+          "paragraph": 5,
+          "from": "亮亦曰：「運籌策於帷幄之中，吾不如子初遠矣！若提枹鼓，會軍門，使百姓喜勇，當與人議之耳。」",
+          "through": "亮亦曰：「運籌策於帷幄之中，吾不如子初遠矣！若提枹鼓，會軍門，使百姓喜勇，當與人議之耳。」",
+          "citation": "《三國志·蜀書九·劉巴傳》裴注引《零陵先賢傳》",
+          "reason": "亮言運籌策吾不如子初，亮稱巴之語，未涉先主，排除。",
+          "quote": "亮亦曰：「運籌策於帷幄之中，吾不如子初遠矣！若提枹鼓，會軍門，使百姓喜勇，當與人議之耳。」"
+        },
+        {
+          "id": "liubei-excl-liuba-gonglu-qingjian",
+          "work": "peizhu",
+          "source": "a04-039",
+          "paragraph": 5,
+          "from": "躬履清儉，不治產業，又自以歸附非素，懼見猜嫌，恭默守靜，退無私交，非公事不言。",
+          "through": "躬履清儉，不治產業，又自以歸附非素，懼見猜嫌，恭默守靜，退無私交，非公事不言。",
+          "citation": "《三國志·蜀書九·劉巴傳》裴注引《零陵先賢傳》",
+          "reason": "巴躬履清儉、恭默守靜、退無私交，皆巴之品行，未涉先主，排除。",
+          "quote": "躬履清儉，不治產業，又自以歸附非素，懼見猜嫌，恭默守靜，退無私交，非公事不言。"
+        },
+        {
+          "id": "liubei-excl-liuba-shishi-zhongxia",
+          "work": "peizhu",
+          "source": "a04-039",
+          "paragraph": 5,
+          "from": "零陵先賢傳曰：是時中夏人情未一，聞備在蜀，四方延頸。",
+          "through": "零陵先賢傳曰：是時中夏人情未一，聞備在蜀，四方延頸。",
+          "citation": "《三國志·蜀書九·劉巴傳》裴注引《零陵先賢傳》",
+          "reason": "是時中夏人情未一、聞備在蜀四方延頸，時勢背景，備僅為聞者對象，未載備之言行，排除。",
+          "quote": "零陵先賢傳曰：是時中夏人情未一，聞備在蜀，四方延頸。"
+        },
+        {
+          "id": "liubei-excl-liuba-zhangwu-zu",
+          "work": "peizhu",
+          "source": "a04-039",
+          "paragraph": 5,
+          "from": "章武二年卒。",
+          "through": "稱曰劉君子初，甚敬重焉。",
+          "citation": "《三國志·蜀書九·劉巴傳》裴注引《零陵先賢傳》",
+          "reason": "巴章武二年卒、陳羣與亮書問巴消息，皆巴卒後事，未涉先主，排除。",
+          "quote": "章武二年卒。"
+        },
+        {
+          "id": "liubei-excl-liuba-zhangzhao-lunba",
+          "work": "peizhu",
+          "source": "a04-039",
+          "paragraph": 5,
+          "from": "零陵先賢傳曰：輔吳將軍張昭甞對孫權論巴褊阨，不當拒張飛太甚。",
+          "through": "權曰：「若令子初隨世沈浮，容恱玄德，交非其人，何足稱為高士乎？」",
+          "citation": "《三國志·蜀書九·劉巴傳》裴注引《零陵先賢傳》",
+          "reason": "張昭對孫權論巴褊阨、權言子初不容恱玄德，皆昭、權論巴之語，備僅為權言中對照，未載備之言行，排除。",
+          "quote": "零陵先賢傳曰：輔吳將軍張昭甞對孫權論巴褊阨，不當拒張飛太甚。"
         }
       ],
       "unresolved": []
