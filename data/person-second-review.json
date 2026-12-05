@@ -248116,12 +248116,12 @@
       "excerpts": [
         {
           "id": "zhugeliang-induce-mengda",
-          "work": "sanguozhi",
+          "work": "peizhu",
           "source": "a04-003",
           "paragraph": 3,
           "from": "諸葛亮聞之，陰欲誘達，數書招之，達與相報荅。",
           "through": "諸葛亮聞之，陰欲誘達，數書招之，達與相報荅。",
-          "citation": "《三國志·魏書三·明帝紀》"
+          "citation": "《三國志·魏書三·明帝紀》裴松之注引《魏略》"
         },
         {
           "id": "zhugeliang-qishan-sanjun",
@@ -250801,6 +250801,127 @@
           "quote": "襄陽記曰：「鹿門山舊名蘇嶺山，建武中，襄陽侯習郁立神祠於山，刻二石鹿，夾神道口，俗因謂之鹿門廟，遂以廟名山也。」",
           "citation": "《後漢書》卷八十三·逸民列傳·龐公",
           "reason": "襄陽記曰鹿門山舊名蘇嶺山、習郁立神祠刻二石鹿、遂以廟名山，主體為鹿門山地名沿革，無亮。"
+        },
+        {
+          "id": "zhugeliang-excl-wuyuedu-qian",
+          "source": "a03-086",
+          "paragraph": 28,
+          "from": "建武十八年，夷渠帥棟蠶與姑復、楪榆、梇棟、連然、滇池、建伶、昆明諸種反叛，殺長吏。",
+          "through": "五月以後，行者得無害。",
+          "quote": "建武十八年，夷渠帥棟蠶與姑復、楪榆、梇棟、連然、滇池、建伶、昆明諸種反叛，殺長吏。",
+          "work": "houhanshu",
+          "citation": "《後漢書》卷八十六·南蠻西南夷列傳",
+          "reason": "建武十八至二十年棟蠶反叛、繁勝敗退、劉尚出兵、瀘水瘴氣，皆南中平叛事，與亮無關（亮表「五月度瀘」句已另立摘錄）。排除。"
+        },
+        {
+          "id": "zhugeliang-excl-wuyuedu-hou",
+          "source": "a03-086",
+          "paragraph": 28,
+          "from": "羣夷聞大兵至，皆弃壘奔走，尚獲其羸弱、穀畜。",
+          "through": "斬棟蠶帥，凡首虜七千餘人，得生口五千七百人，馬三千疋，牛羊三萬餘頭，諸夷悉平。",
+          "quote": "羣夷聞大兵至，皆弃壘奔走，尚獲其羸弱、穀畜。",
+          "work": "houhanshu",
+          "citation": "《後漢書》卷八十六·南蠻西南夷列傳",
+          "reason": "劉尚破棟蠶、不韋縣源流（孫盛蜀譜曰／華陽國志曰）、斬首悉平，皆建武平叛事，與亮無關。排除。"
+        },
+        {
+          "id": "zhugeliang-excl-yizhoujun-qian",
+          "source": "a03-113",
+          "paragraph": 19,
+          "from": "益州郡武帝置。",
+          "through": "雒陽西五千六百里。",
+          "quote": "益州郡武帝置。",
+          "work": "houhanshu",
+          "citation": "《後漢書》志第二十三·郡國五",
+          "reason": "益州郡置郡沿革與里程，與亮無關（亮表山名句已另立摘錄）。排除。"
+        },
+        {
+          "id": "zhugeliang-excl-yizhoujun-hou",
+          "source": "a03-113",
+          "paragraph": 19,
+          "from": "十七城，戶二萬九千三十六，口十一萬八百二。",
+          "through": "十七城，戶二萬九千三十六，口十一萬八百二。",
+          "quote": "十七城，戶二萬九千三十六，口十一萬八百二。",
+          "work": "houhanshu",
+          "citation": "《後漢書》志第二十三·郡國五",
+          "reason": "益州郡城戶口數，與亮無關。排除。"
+        },
+        {
+          "id": "zhugeliang-excl-zhuti-qian",
+          "source": "a03-113",
+          "paragraph": 28,
+          "from": "朱提南中志曰：「縣有大淵池水，名千頃池。",
+          "through": "南中志曰：「舊有銀窟數處。」",
+          "quote": "朱提南中志曰：「縣有大淵池水，名千頃池。",
+          "work": "houhanshu",
+          "citation": "《後漢書》志第二十三·郡國五",
+          "reason": "朱提縣地理、銀窟、銀價，皆朱提縣志事，與亮無關（亮書朱提銀句已另立摘錄）。排除。"
+        },
+        {
+          "id": "zhugeliang-excl-zhuti-hanyang",
+          "source": "a03-113",
+          "paragraph": 28,
+          "from": "漢陽",
+          "through": "漢陽",
+          "quote": "漢陽",
+          "work": "houhanshu",
+          "citation": "《後漢書》志第二十三·郡國五",
+          "reason": "段末「漢陽」為段界截句（句之後半在下段），本段僅此二字，無法立整句摘錄。排除。"
+        },
+        {
+          "id": "zhugeliang-excl-mingdi-taihe-zhengwen",
+          "source": "a04-003",
+          "paragraph": 3,
+          "from": "太和元年春正月，郊祀武皇帝以配天，宗祀文皇帝於明堂以配上帝。",
+          "through": "新城太守孟達反，詔驃騎將軍司馬宣王討之。",
+          "quote": "太和元年春正月，郊祀武皇帝以配天，宗祀文皇帝於明堂以配上帝。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書三·明帝紀》",
+          "reason": "太和元年明帝紀正文（郊祀、置都尉、麴英反、耕藉田、立后廟、行五銖錢、營宗廟、孟達反），皆明帝紀事，與亮無關。排除。"
+        },
+        {
+          "id": "zhugeliang-excl-sanfu-juelu-bolang",
+          "source": "a04-003",
+          "paragraph": 3,
+          "from": "三輔決錄曰：伯郎，涼州人，名不令休。",
+          "through": "其處蜀事迹在劉封傳。",
+          "quote": "三輔決錄曰：伯郎，涼州人，名不令休。",
+          "work": "peizhu",
+          "citation": "《三國志·魏書三·明帝紀》裴松之注引《三輔決錄》",
+          "reason": "三輔決錄曰載孟達父伯郎賄張讓拜涼州刺史事，主體為伯郎，與亮無關。排除。"
+        },
+        {
+          "id": "zhugeliang-excl-weilue-mengda-qian",
+          "source": "a04-003",
+          "paragraph": 3,
+          "from": "魏略曰：達以延康元年率部曲四千餘家歸魏。",
+          "through": "達自以羈旅久在疆場，心不自安。",
+          "quote": "魏略曰：達以延康元年率部曲四千餘家歸魏。",
+          "work": "peizhu",
+          "citation": "《三國志·魏書三·明帝紀》裴松之注引《魏略》",
+          "reason": "魏略曰載孟達歸魏、文帝寵遇、桓階夏侯尚卒後達心不安，皆孟達事；亮僅於後句「陰欲誘達」提及（已另立摘錄），此前半與亮無關。排除。"
+        },
+        {
+          "id": "zhugeliang-excl-weilue-mengda-hou",
+          "source": "a04-003",
+          "paragraph": 3,
+          "from": "魏興太守申儀與達有隙，密表達與蜀潛通，帝未之信也。",
+          "through": "達驚懼，遂反。",
+          "quote": "魏興太守申儀與達有隙，密表達與蜀潛通，帝未之信也。",
+          "work": "peizhu",
+          "citation": "《三國志·魏書三·明帝紀》裴松之注引《魏略》",
+          "reason": "申儀密表、司馬宣王察達、達驚懼遂反，皆孟達反事，與亮無關。排除。"
+        },
+        {
+          "id": "zhugeliang-excl-ganbao-jinji-baima",
+          "source": "a04-003",
+          "paragraph": 3,
+          "from": "干寶晉紀曰：達初入新城，登白馬塞，歎曰：「劉封、申耽，據金城千里而失之乎！」",
+          "through": "干寶晉紀曰：達初入新城，登白馬塞，歎曰：「劉封、申耽，據金城千里而失之乎！」",
+          "quote": "干寶晉紀曰：達初入新城，登白馬塞，歎曰：「劉封、申耽，據金城千里而失之乎！」",
+          "work": "peizhu",
+          "citation": "《三國志·魏書三·明帝紀》裴松之注引干寶《晉紀》",
+          "reason": "干寶晉紀曰載達登白馬塞嘆劉封申耽失金城，主體為達，與亮無關。排除。"
         }
       ],
       "unresolved": []
