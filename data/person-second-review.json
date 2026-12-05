@@ -250462,6 +250462,24 @@
           "from": "習鑿齒曰：昔管仲奪伯氏駢邑三百，沒齒而無怨言，聖人以為難。",
           "through": "諸葛亮於是可謂能用刑矣，自秦、漢已來未之有也。",
           "citation": "《三國志·蜀書十·劉彭廖李劉魏楊傳·李嚴傳》裴松之注引習鑿齒曰"
+        },
+        {
+          "id": "zhugeliang-weilue-bingzhong-yiyan",
+          "work": "peizhu",
+          "source": "a04-040",
+          "paragraph": 25,
+          "from": "魏略曰：諸葛亮病，謂延等云：「我之死後，但謹自守，慎勿復來也。」",
+          "through": "追而殺之。",
+          "citation": "《三國志·蜀書十·劉彭廖李劉魏楊傳·魏延傳》裴松之注引《魏略》"
+        },
+        {
+          "id": "zhugeliang-songzhi-weilue-chuanwen",
+          "work": "peizhu",
+          "source": "a04-040",
+          "paragraph": 25,
+          "from": "臣松之以為此蓋敵國傳聞之言，不得與本傳爭審。",
+          "through": "臣松之以為此蓋敵國傳聞之言，不得與本傳爭審。",
+          "citation": "《三國志·蜀書十·劉彭廖李劉魏楊傳·魏延傳》裴松之注"
         }
       ],
       "exclusions": [
@@ -250746,9 +250764,11 @@
           "work": "sanguozhi",
           "source": "a04-041",
           "paragraph": 1,
-          "term": "諸葛亮",
-          "quote": "先主甚悼惜，乃詔諸葛亮曰",
-          "reason": "本段主體為霍峻守葭萌城、破扶禁向存之功及卒後先主悼惜、親率群僚弔祭；諸葛亮僅為詔令受文者，無亮的具體言行、決策或事蹟可摘，不作摘錄。"
+          "quote": "霍峻字仲邈，南郡枝江人也。",
+          "reason": "本段主體為霍峻守葭萌城、破扶禁向存之功及卒後先主悼惜、親率群僚弔祭；諸葛亮僅為詔令受文者，無亮的具體言行、決策或事蹟可摘，不作摘錄。",
+          "from": "霍峻字仲邈，南郡枝江人也。",
+          "through": "遂親率群僚臨會弔祭，因留宿墓上，當時榮之。",
+          "citation": "《三國志·蜀書十一·霍王向張楊費傳·霍峻傳》"
         },
         {
           "id": "zhugeliang-excl-zhouqun-biaoqing",
@@ -253861,6 +253881,72 @@
           "quote": "蘇林漢書音義曰：朱音銖；提音如北方人名匕曰提也。",
           "citation": "《三國志·蜀書十·劉彭廖李劉魏楊傳·李嚴傳》裴松之注引蘇林《漢書音義》",
           "reason": "蘇林《漢書音義》釋「朱提」二字音義；所注正文「豐官至朱提太守」未摘錄。"
+        },
+        {
+          "id": "zhugeliang-excl-weiyan-zaonian-hanzhong",
+          "work": "sanguozhi",
+          "source": "a04-040",
+          "paragraph": 23,
+          "from": "魏延字文長，義陽人也。",
+          "through": "建興元年，封都亭侯。",
+          "quote": "魏延字文長，義陽人也。",
+          "citation": "《三國志·蜀書十·劉彭廖李劉魏楊傳·魏延傳》",
+          "reason": "魏延早年以部曲隨先主入蜀、督漢中、受先主問對、踐尊號進拜鎮北將軍、封都亭侯事，與亮無關；亮首見於後段「五年，諸葛亮駐漢中」舊摘。"
+        },
+        {
+          "id": "zhugeliang-excl-weiyan-yi-zheng-yan-si",
+          "work": "sanguozhi",
+          "source": "a04-040",
+          "paragraph": 25,
+          "from": "亮適卒，祕不發喪，儀令禕往揣延意指。",
+          "through": "不便背叛。",
+          "quote": "亮適卒，祕不發喪，儀令禕往揣延意指。",
+          "citation": "《三國志·蜀書十·劉彭廖李劉魏楊傳·魏延傳》",
+          "reason": "亮卒後魏延與楊儀相爭、延敗死事；亮僅於「亮適卒」「案亮成規」背景提及，無亮生前言行、決策可摘；亮生前所作退軍節度已立舊摘 zhugeliang-linzhong-tuijun-jiedu。"
+        },
+        {
+          "id": "zhugeliang-excl-huoyi-zaonian",
+          "work": "sanguozhi",
+          "source": "a04-041",
+          "paragraph": 2,
+          "from": "子弋，字紹先，先主末年為太子舍人。",
+          "through": "後主踐阼，除謁者。",
+          "quote": "子弋，字紹先，先主末年為太子舍人。",
+          "citation": "《三國志·蜀書十一·霍王向張楊費傳·霍弋傳》",
+          "reason": "霍弋早年為太子舍人、謁者事，亮未出現，與亮無關。"
+        },
+        {
+          "id": "zhugeliang-excl-huoyi-liangzu-houlu",
+          "work": "sanguozhi",
+          "source": "a04-041",
+          "paragraph": 2,
+          "from": "亮卒，為黃門侍郎。",
+          "through": "弋與巴東領軍襄陽羅憲各保全一方，舉以內附，咸因仍前任，寵待有加。",
+          "quote": "亮卒，為黃門侍郎。",
+          "citation": "《三國志·蜀書十一·霍王向張楊費傳·霍弋傳》",
+          "reason": "霍弋亮卒後歷官、領永昌討夷獠、監軍安南將軍、蜀并于魏後保境內附事；亮僅於「亮卒」時間標記提及，無亮生前言行可摘。"
+        },
+        {
+          "id": "zhugeliang-excl-huoyi-hanjin-haoku",
+          "work": "peizhu",
+          "source": "a04-041",
+          "paragraph": 2,
+          "from": "漢晉春秋曰：霍弋聞魏軍來，弋欲赴成都，後主以備敵旣定，不聽。",
+          "through": "弋孫彪，晉越嶲太守。",
+          "quote": "漢晉春秋曰：霍弋聞魏軍來，弋欲赴成都，後主以備敵旣定，不聽。",
+          "citation": "《三國志·蜀書十一·霍王向張楊費傳·霍弋傳》裴松之注引《漢晉春秋》",
+          "reason": "漢晉春秋曰注：霍弋聞魏軍來欲赴成都、號哭三日、上表委質事，亮未出現，與亮全然無關，依規則 2 整塊排除。"
+        },
+        {
+          "id": "zhugeliang-excl-luoxian-shou-yongan",
+          "work": "peizhu",
+          "source": "a04-041",
+          "paragraph": 2,
+          "from": "襄陽記曰：羅憲字令則。",
+          "through": "此作「獻」，名與本傳不同，未詳孰是也。",
+          "quote": "襄陽記曰：羅憲字令則。",
+          "citation": "《三國志·蜀書十一·霍王向張楊費傳·霍弋傳》裴松之注引《襄陽記》",
+          "reason": "襄陽記曰注：羅憲守永安、拒吳、薦蜀臣子弟事，亮未出現，與亮全然無關，依規則 2 整塊排除。"
         }
       ],
       "unresolved": []
