@@ -248942,7 +248942,7 @@
           "source": "a04-037",
           "paragraph": 11,
           "from": "或謂諸葛亮曰：「法正於蜀郡太縱橫，將軍宜啟主公，抑其威福。」",
-          "through": "如何禁止法正使不得行其意邪！",
+          "through": "初，孫權以妹妻先主，妹才捷剛猛，有諸兄之風，侍婢百餘人，皆親執刀侍立，先主每入，衷心常凜凜；亮又知先主雅愛信正，故言如此。",
           "citation": "《三國志·蜀書七·龐統法正傳·法正傳》"
         },
         {
@@ -250309,6 +250309,42 @@
           "from": "德公子山民，亦有令名，娶諸葛孔明小姊，為魏黃門吏部郎，早卒。",
           "through": "德公子山民，亦有令名，娶諸葛孔明小姊，為魏黃門吏部郎，早卒。",
           "citation": "《三國志·蜀書七·龐統法正傳·龐統傳》裴松之注引《襄陽記》"
+        },
+        {
+          "id": "zhugeliang-jiangbiao-kongming-jian",
+          "work": "peizhu",
+          "source": "a04-037",
+          "paragraph": 4,
+          "from": "江表傳曰：先主與統從容宴語，問曰：「卿為周公瑾功曹，孤到吳，聞此人密有白事，勸仲謀相留，有之乎？在君為君，卿其無隱。」",
+          "through": "親待亞於諸葛亮，遂與亮並為軍師中郎將。",
+          "citation": "《三國志·蜀書七·龐統法正傳·龐統傳》裴松之注引《江表傳》"
+        },
+        {
+          "id": "zhugeliang-jiuzhou-tong-shuo-yizhou",
+          "work": "peizhu",
+          "source": "a04-037",
+          "paragraph": 4,
+          "from": "九州春秋曰：統說備曰：「荊州荒殘，人物殫盡，東有吳孫，北有曹氏，鼎足之計，難以得志。今益州國富民彊，戶口百萬，四部兵馬，所出必具，寶貨無求於外，今可權借以定大事。」",
+          "through": "統隨從入蜀。",
+          "citation": "《三國志·蜀書七·龐統法正傳·龐統傳》裴松之注引《九州春秋》"
+        },
+        {
+          "id": "zhugeliang-sunsheng-fazheng-zongheng",
+          "work": "peizhu",
+          "source": "a04-037",
+          "paragraph": 11,
+          "from": "孫盛曰：夫威福自下，亡家害國之道，刑縱於寵，毀政亂理之源，安可以功臣而極其陵肆，嬖幸而藉其國柄者哉？",
+          "through": "諸葛氏之言，於是乎失政刑矣。",
+          "citation": "《三國志·蜀書七·龐統法正傳·法正傳》裴松之注引孫盛曰"
+        },
+        {
+          "id": "zhugeliang-liang-zheng-gongyi",
+          "work": "sanguozhi",
+          "source": "a04-037",
+          "paragraph": 13,
+          "from": "諸葛亮與正，雖好尚不同，以公義相取。",
+          "through": "亮每奇正智術。",
+          "citation": "《三國志·蜀書七·龐統法正傳·法正傳》"
         }
       ],
       "exclusions": [
@@ -253163,6 +253199,94 @@
           "quote": "子渙，字世文，晉太康中為牂牁太守。",
           "citation": "《三國志·蜀書七·龐統法正傳·龐統傳》裴松之注引《襄陽記》",
           "reason": "襄陽記曰注尾段：子渙字世文晉太康中為牂牁太守、統為德公從子年十八往見德操、德操歎德公誠知人；全塊無亮。排除。"
+        },
+        {
+          "id": "zhugeliang-excl-pangtong-leiyang-lushu",
+          "work": "sanguozhi",
+          "source": "a04-037",
+          "paragraph": 4,
+          "from": "先主領荊州，統以從事守耒陽令，在縣不治，免官。",
+          "through": "吳將魯肅遺先主書曰：「龐士元非百里才也，使處治中、別駕之任，始當展其驥足耳。」",
+          "quote": "先主領荊州，統以從事守耒陽令，在縣不治，免官。",
+          "reason": "龐統傳正文前半：先主領荊州、統守耒陽不治免官、魯肅遺先主書薦龐統非百里才；全塊無亮，亮言統句另立摘錄。排除。",
+          "citation": ""
+        },
+        {
+          "id": "zhugeliang-excl-pangtong-luoxian-tongxi",
+          "work": "sanguozhi",
+          "source": "a04-037",
+          "paragraph": 6,
+          "from": "進圍雒縣，統率衆攻城，為流矢所中，卒，時年三十六。",
+          "through": "先主痛惜，言則流涕。",
+          "quote": "進圍雒縣，統率衆攻城，為流矢所中，卒，時年三十六。",
+          "reason": "龐統傳正文前半：進圍雒縣、統率衆攻城為流矢所中卒、先主痛惜言則流涕；全塊無亮，亮親拜統父句另立摘錄。排除。",
+          "citation": ""
+        },
+        {
+          "id": "zhugeliang-excl-pangtong-zhuihou-zidi",
+          "work": "sanguozhi",
+          "source": "a04-037",
+          "paragraph": 6,
+          "from": "追賜統爵關內侯，謚曰靖侯。",
+          "through": "統弟林，以荊州治中從事參鎮北將軍黃權征吳，值軍敗，隨權入魏，魏封列侯，至鉅鹿太守。",
+          "quote": "追賜統爵關內侯，謚曰靖侯。",
+          "reason": "龐統傳正文後半：追賜統爵關內侯謚靖侯、統子宏官至涪陵太守、統弟林隨黃權入魏封列侯；全塊無亮。排除。",
+          "citation": ""
+        },
+        {
+          "id": "zhugeliang-excl-xiangyangji-linfu",
+          "work": "peizhu",
+          "source": "a04-037",
+          "paragraph": 6,
+          "from": "襄陽記云：林婦，同郡習禎姉。",
+          "through": "魏文帝聞而賢之，賜牀帳衣服，以顯其義節。",
+          "quote": "襄陽記云：林婦，同郡習禎姉。",
+          "reason": "襄陽記云注：龐林婦守養弱女十餘年、後與林復集聚、魏文帝賜牀帳衣服顯其義節；全塊無亮，所注正文未摘錄。排除。",
+          "citation": ""
+        },
+        {
+          "id": "zhugeliang-excl-fazheng-shujun-taishou",
+          "work": "sanguozhi",
+          "source": "a04-037",
+          "paragraph": 11,
+          "from": "以正為蜀郡太守、揚武將軍，外統都畿，內為謀主。",
+          "through": "一飡之德，睚眦之怨，無不報復，擅殺毀傷己者數人。",
+          "quote": "以正為蜀郡太守、揚武將軍，外統都畿，內為謀主。",
+          "reason": "法正傳正文前半：以正為蜀郡太守揚武將軍、外統都畿內為謀主、擅殺毀傷己者數人；全塊無亮，或謂亮曰句另立摘錄。排除。",
+          "citation": ""
+        },
+        {
+          "id": "zhugeliang-excl-fazheng-bai-shangshuling",
+          "work": "sanguozhi",
+          "source": "a04-037",
+          "paragraph": 13,
+          "from": "先主立為漢中王，以正為尚書令、護軍將軍。",
+          "through": "賜子邈爵關內侯，官至奉車都尉、漢陽太守。",
+          "quote": "先主立為漢中王，以正為尚書令、護軍將軍。",
+          "reason": "法正傳正文前半：先主立為漢中王、以正為尚書令護軍將軍、明年卒、先主流涕、謚翼侯、賜子邈爵關內侯；全塊無亮，亮與正公義句另立摘錄。排除。",
+          "citation": ""
+        },
+        {
+          "id": "zhugeliang-excl-xianzhu-dongzheng-baiji",
+          "work": "sanguozhi",
+          "source": "a04-037",
+          "paragraph": 13,
+          "from": "先主旣即尊號，將東征孫權以復關羽之耻，羣臣多諫，一不從。",
+          "through": "章武二年，大軍敗績，還住白帝。",
+          "quote": "先主旣即尊號，將東征孫權以復關羽之耻，羣臣多諫，一不從。",
+          "reason": "法正傳正文：先主將東征孫權、羣臣多諫一不從、章武二年大軍敗績還住白帝；全塊無亮，亮歎句另立摘錄。排除。",
+          "citation": ""
+        },
+        {
+          "id": "zhugeliang-excl-fazheng-dangjian-tui",
+          "work": "sanguozhi",
+          "source": "a04-037",
+          "paragraph": 13,
+          "from": "先主與曹公爭，勢有不便，宜退，而先主大怒不肯退，無敢諫者。",
+          "through": "遂退。",
+          "quote": "先主與曹公爭，勢有不便，宜退，而先主大怒不肯退，無敢諫者。",
+          "reason": "法正傳正文後半：先主與曹公爭勢有不便、先主大怒不肯退、矢下如雨、正往當先主前、先主與正俱退；全塊無亮。排除。",
+          "citation": ""
         }
       ],
       "unresolved": []
