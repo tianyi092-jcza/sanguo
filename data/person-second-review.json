@@ -251228,27 +251228,33 @@
           "work": "jinshu",
           "source": "a05-088-ahcb",
           "paragraph": 7,
-          "term": "諸葛孔明",
-          "quote": "弘立諸葛孔明、羊叔子碣，使興俱爲之文",
-          "reason": "劉弘為諸葛孔明立碣、李興為之作文字，亮僅為立碣之對象，無亮本人言行或事蹟，不作摘錄。"
+          "quote": "賜字宗石，少能屬文，嘗爲玄鳥賦，詞甚美。",
+          "reason": "劉弘為諸葛孔明立碣、李興為之作文字，亮僅為立碣之對象，無亮本人言行或事蹟，不作摘錄。（NOTE：本條由 quote-only 轉成 span 形式；span 覆整段 [0,128)，quote＝from（段首句）。全段係李密二子李賜、李興事，亮僅為劉弘所立孔明碣之對象。）",
+          "from": "賜字宗石，少能屬文，嘗爲玄鳥賦，詞甚美。",
+          "through": "興之在弘府，弘立諸葛孔明、羊叔子碣，使興俱爲之文，甚有辭理。",
+          "citation": "《晉書》卷八十八·李密傳"
         },
         {
           "id": "zhugeliang-excl-luzhi-qinlongyou",
           "work": "jinshu",
           "source": "a05-090-ahcb",
           "paragraph": 2,
-          "term": "諸葛亮",
-          "quote": "會蜀相諸葛亮侵隴右，淮復請芝爲別駕",
-          "reason": "亮侵隴右僅為郭淮復請魯芝為別駕的時間背景，無亮北伐的具體事實（戰役經過、決策或結果），不作摘錄。"
+          "quote": "魯芝字世英，扶風郿人也。",
+          "reason": "亮侵隴右僅為郭淮復請魯芝為別駕的時間背景，無亮北伐的具體事實（戰役經過、決策或結果），不作摘錄。（NOTE：本條由 quote-only 轉成 span 形式；span 覆整段 [0,290)，quote＝from（段首句）。全段係魯芝本傳敘事，亮僅見於侵隴右一句。）",
+          "from": "魯芝字世英，扶風郿人也。",
+          "through": "魏明帝許焉，仍策書嘉歎，勉以黃霸之美，加討寇將軍。",
+          "citation": "《晉書》卷九十·魯芝傳"
         },
         {
           "id": "zhugeliang-excl-wenli-xuyong-zisun",
           "work": "jinshu",
           "source": "a05-091-ahcb",
           "paragraph": 4,
-          "term": "諸葛亮",
-          "quote": "上表請以諸葛亮、蔣琬、費禕等子孫流徙中畿，宜見敘用",
-          "reason": "文立上表請敘用亮等子孫，亮僅為名單中的先人標識，無亮本人言行或事蹟，不作摘錄。"
+          "quote": "文立字廣休，巴郡臨江人也。",
+          "reason": "文立上表請敘用亮等子孫，亮僅為名單中的先人標識，無亮本人言行或事蹟，不作摘錄。（NOTE：本條由 quote-only 轉成 span 形式；span 覆整段 [0,216)，quote＝from（段首句）。全段係文立本傳敘事及詔書，亮僅見於上表請敘用亮等子孫一句。）",
+          "from": "文立字廣休，巴郡臨江人也。",
+          "through": "其以立爲散騎常侍。」",
+          "citation": "《晉書》卷九十一·文立傳"
         },
         {
           "id": "zhugeliang-excl-huanwen-yi-zhugeliang-gushi",
@@ -255287,6 +255293,28 @@
           "quote": "華善之。",
           "reason": "張華善李密之對，無亮言行事蹟。",
           "citation": "《晉書》卷八十八·李密傳"
+        },
+        {
+          "id": "zhugeliang-excl-huanwen-fa-shu-qian",
+          "work": "jinshu",
+          "source": "a05-098-ahcb",
+          "paragraph": 33,
+          "from": "時李勢微弱，溫志在立勳于蜀，永和二年，率眾西伐。",
+          "through": "朝廷以蜀險遠，而溫兵寡少，深入敵場，甚以爲憂。",
+          "quote": "時李勢微弱，溫志在立勳于蜀，永和二年，率眾西伐。",
+          "reason": "永和二年桓溫率眾西伐、康獻太后臨朝、朝廷以蜀險遠兵寡為憂，皆伐蜀前事，無亮言行事蹟。",
+          "citation": "《晉書》卷九十八·桓溫傳"
+        },
+        {
+          "id": "zhugeliang-excl-huanwen-bazhen-pingshu",
+          "work": "jinshu",
+          "source": "a05-098-ahcb",
+          "paragraph": 33,
+          "from": "溫見之，謂「此常山蛇勢也」。",
+          "through": "振旅還江陵，進位征西大將軍、開府，封臨賀郡公。",
+          "quote": "溫見之，謂「此常山蛇勢也」。",
+          "reason": "溫見亮八陣圖謂「此常山蛇勢也」、文武莫能識，係桓溫對圖之評，無亮本人言行；其後軍次彭模、破李勢、平蜀、還江陵進封事，皆桓溫伐蜀本傳事，與亮無關。（NOTE：亮造八陣圖句已立舊摘錄 zhugeliang-jin-huanwen-bazhen-tu [64,93)。）",
+          "citation": "《晉書》卷九十八·桓溫傳"
         }
       ],
       "unresolved": []
