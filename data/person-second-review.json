@@ -249229,7 +249229,7 @@
           "work": "huayang",
           "source": "a06-002",
           "paragraph": 11,
-          "from": "北伐招達為外援",
+          "from": "後蜀丞相諸葛亮將\n北伐招達為外援",
           "through": "遂背魏通吴蜀",
           "citation": "《華陽國志》卷二·四部叢刊本"
         },
@@ -251261,9 +251261,11 @@
           "work": "jinshu",
           "source": "a05-098-ahcb",
           "paragraph": 48,
-          "term": "諸葛亮",
-          "quote": "詔溫依諸葛亮故事，甲仗百人入殿",
-          "reason": "桓溫廢立事，詔以諸葛亮舊事為比，亮僅為先例標識，無亮本人言行或事蹟，不作摘錄。"
+          "from": "溫既負其才力，久懷異志，欲先立功河朔，還受九錫。",
+          "through": "溫兢懼不得一言而出。",
+          "quote": "溫既負其才力，久懷異志，欲先立功河朔，還受九錫。",
+          "reason": "桓溫廢立事，詔以諸葛亮舊事為比，亮僅為先例標識，無亮本人言行或事蹟，不作摘錄。（NOTE：本條由 quote-only 轉成 span 形式；span 覆整段 [0,194)，quote＝from（段首句）。全段係桓溫廢帝立簡文帝、依亮故事入殿及謝安遙拜事，亮僅為入殿先例。）",
+          "citation": "《晉書》卷九十八·桓溫傳"
         },
         {
           "id": "zhugeliang-excl-maliang-yi-shouxinren",
@@ -255315,6 +255317,72 @@
           "quote": "溫見之，謂「此常山蛇勢也」。",
           "reason": "溫見亮八陣圖謂「此常山蛇勢也」、文武莫能識，係桓溫對圖之評，無亮本人言行；其後軍次彭模、破李勢、平蜀、還江陵進封事，皆桓溫伐蜀本傳事，與亮無關。（NOTE：亮造八陣圖句已立舊摘錄 zhugeliang-jin-huanwen-bazhen-tu [64,93)。）",
           "citation": "《晉書》卷九十八·桓溫傳"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-jiangzhou-qian",
+          "work": "huayang",
+          "source": "a06-001",
+          "paragraph": 18,
+          "from": "中其先王陵墓多在枳其畜牧在沮今東突硤下畜",
+          "through": "城為州求以五都置巴州",
+          "quote": "中其先王陵墓多在枳其畜牧在沮今東突硤下畜",
+          "reason": "巴郡江州地理、李嚴更城求置巴州事，無亮提及；亮不許置巴州事已立舊摘錄 zhugeliang-hygz-liyan-bazhou-buxu。",
+          "citation": "《華陽國志》卷一·四部叢刊本"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-jiangzhou-hou",
+          "work": "huayang",
+          "source": "a06-001",
+          "paragraph": 18,
+          "from": "然造蒼龍白虎門别郡縣",
+          "through": "延熈中車騎將軍鄧艾為都督治陽關　十七",
+          "quote": "然造蒼龍白虎門别郡縣",
+          "reason": "蒼龍白虎門、嚴子農李福鄧艾都督事，無亮提及。",
+          "citation": "《華陽國志》卷一·四部叢刊本"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-hanzhong-qian",
+          "work": "huayang",
+          "source": "a06-002",
+          "paragraph": 7,
+          "from": "鎮漢中　蜀平梁州治沔陽",
+          "through": "常以二月八\n日取",
+          "quote": "鎮漢中　蜀平梁州治沔陽",
+          "reason": "梁州治沔陽、南鄭沔陽二縣地理鐵官魚穴事，無亮提及；亮葬定軍山句已立舊摘錄 zhugeliang-hygz-zang-dingjunshan。",
+          "citation": "《華陽國志》卷二·四部叢刊本"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-hanzhong-hou",
+          "work": "huayang",
+          "source": "a06-002",
+          "paragraph": 7,
+          "from": "襃中縣孝昭帝元鳯六年置本都尉治也山名扶木",
+          "through": "蒲池縣　西鄉縣",
+          "quote": "襃中縣孝昭帝元鳯六年置本都尉治也山名扶木",
+          "reason": "襃中城固蒲池西鄉四縣地理事，無亮提及。",
+          "citation": "《華陽國志》卷二·四部叢刊本"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-mengda-qian",
+          "work": "huayang",
+          "source": "a06-002",
+          "paragraph": 11,
+          "from": "為散騎常侍建武將軍襲劉封封敗走達據房陵",
+          "through": "文\n帝合三郡為新城以達為太守",
+          "quote": "為散騎常侍建武將軍襲劉封封敗走達據房陵",
+          "reason": "孟達襲劉封敗走據房陵、文帝合三郡為新城以達為太守事，無亮提及；亮招達為外援事已立舊摘錄 zhugeliang-hygz-zhao-mengda-beifa-waiyuan。",
+          "citation": "《華陽國志》卷二·四部叢刊本"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-mengda-hou",
+          "work": "huayang",
+          "source": "a06-002",
+          "paragraph": 11,
+          "from": "表請馬弩於文帝",
+          "through": "任將軍以圖蜀",
+          "quote": "表請馬弩於文帝",
+          "reason": "達表請馬弩、宣帝以書喻達事，無亮提及。",
+          "citation": "《華陽國志》卷二·四部叢刊本"
         }
       ],
       "unresolved": []
