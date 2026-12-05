@@ -249266,7 +249266,7 @@
           "source": "a06-005",
           "paragraph": 17,
           "from": "諸葛亮張飛趙雲等泝江降下巴東入巴",
-          "through": "諸葛亮張飛趙雲等泝江降下巴東入巴",
+          "through": "入巴\n郡",
           "citation": "《華陽國志》卷五·四部叢刊本"
         },
         {
@@ -249275,7 +249275,7 @@
           "source": "a06-006",
           "paragraph": 7,
           "from": "徐元直致瑯琊諸葛亮曰孔眀臥龍",
-          "through": "徐元直致瑯琊諸葛亮曰孔眀臥龍",
+          "through": "孔眀臥龍\n也",
           "citation": "《華陽國志》卷六·四部叢刊本"
         },
         {
@@ -255451,6 +255451,83 @@
           "quote": "每刺\n史校尉至齎以呈詣動亦如",
           "reason": "每刺史校尉齎圖譜呈詣、毅後吕祥李廣漢杜俊雍約諸校尉更替，皆圖譜後世沿用與南中校尉沿革，末句「雍約懦鈍無」截於段界，無亮本人言行。",
           "citation": "《華陽國志》卷四·四部叢刊本"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-zhangsong-fazheng-qian",
+          "work": "huayang",
+          "source": "a06-005",
+          "paragraph": 13,
+          "from": "公之深讎也善用兵使之伐魯魯必破破魯則益州",
+          "through": "業猶反手也",
+          "citation": "《華陽國志》卷五·四部叢刊本",
+          "reason": "張松獻策伐魯、法正迎劉先主、黃權諫、王累死諫、法正陰獻策成帝業，皆劉璋／張松／法正事，無亮本人言行（劉主留亮句已立舊摘錄 zhugeliang-hygz-liushou-jingzhou）。",
+          "quote": "公之深讎也善用兵使之伐魯魯必破破魯則益州"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-mianzhu-qian",
+          "work": "huayang",
+          "source": "a06-005",
+          "paragraph": 17,
+          "from": "若驅巴西梓潼民内涪水以南其倉廩野穀一皆燒",
+          "through": "十九年關羽\n綂荆州事",
+          "citation": "《華陽國志》卷五·四部叢刊本",
+          "reason": "法正獻策驅民燒倉、劉璋不用、劉主攻綿竹、李嚴費觀降、進圍雒城、關羽事，皆法正／劉璋／劉主／關羽事，無亮本人言行（亮入巴郡句已立舊摘錄 zhugeliang-hygz-sujiang-ruba）。",
+          "quote": "若驅巴西梓潼民内涪水以南其倉廩野穀一皆燒"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-bajun-yanyan-hou",
+          "work": "huayang",
+          "source": "a06-005",
+          "paragraph": 17,
+          "from": "巴郡太守巴西趙莋拒守飛攻破之獲",
+          "through": "軍也飛怒曰牽",
+          "citation": "《華陽國志》卷五·四部叢刊本",
+          "reason": "巴郡太守拒守、張飛攻破巴郡、獲其將寧死不降，皆張飛／巴郡守將事，無亮本人言行；末句截於段界（句之後半在下段 a06-005:18），屬段界截句類。",
+          "quote": "巴郡太守巴西趙莋拒守飛攻破之獲"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-guandu-qian",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 7,
+          "from": "紹征官渡遣梟將顔良攻東郡太守劉延扵白馬公",
+          "through": "使屯新野潁川",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "官渡之戰、曹操破紹、先主說紹南連劉表、先主詣劉表屯新野，皆曹操／先主／關羽事，無亮本人言行（徐庶薦亮句已立舊摘錄 zhugeliang-hygz-xushu-tuijian）。",
+          "quote": "紹征官渡遣梟將顔良攻東郡太守劉延扵白馬公"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-xushu-tuijian-hou",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 7,
+          "from": "將軍願見之乎先主曰君與俱來此人可就見不",
+          "through": "將軍願見之乎先主曰君與俱來此人可就見不",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "徐庶問先主願見亮乎、先主答君與俱來、此人可就見不，皆徐庶／先主對話，亮本人未出言行；句截於段界（句之後半在下段 a06-006:8），屬段界截句類。",
+          "quote": "將軍願見之乎先主曰君與俱來此人可就見不"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-jingzhou-qian",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 11,
+          "from": "主以劉表長子江夏太守琦爲荆州剌史　先主南",
+          "through": "公安孫權進妹恩好\n綢繆",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "劉琦為荊州刺史、先主南平四郡、領荊州牧治公安、孫權進妹，皆先主／劉琦／孫權事，無亮本人言行（亮為軍師中郎將句已立舊摘錄 zhugeliang-hygz-junshi-zhonglang）。",
+          "quote": "主以劉表長子江夏太守琦爲荆州剌史　先主南"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-jingzhou-hou",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 11,
+          "from": "以關羽爲盪\n冦將軍領襄陽太守住江",
+          "through": "先驅大事去矣今但可讃之言新據",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "關羽張飛拜官、先主敗走鄂、孫權遣使求共伐蜀、殷觀諫，皆關羽／張飛／先主／孫權事；其中亮母兄在吳一句主體為亮之母兄，非亮本人言行，不作摘錄；末句截於段界（句之後半在下段 a06-006:12），屬段界截句類。",
+          "quote": "以關羽爲盪\n冦將軍領襄陽太守住江"
         }
       ],
       "unresolved": []
