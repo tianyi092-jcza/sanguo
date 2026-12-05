@@ -250743,18 +250743,22 @@
           "work": "jinshu",
           "source": "a05-013-ahcb",
           "paragraph": 1,
-          "term": "諸葛亮",
-          "quote": "張郃追諸葛亮",
-          "reason": "四庫本此段前半與 sidneyluo 本 a05-013:4 同文（僅分段異），已錄 sidneyluo 本，不重複摘錄。"
+          "quote": "明帝太和五年五月，熒惑犯房。",
+          "reason": "四庫本此段前半與 sidneyluo 本 a05-013:4 同文（僅分段異），已錄 sidneyluo 本，不重複摘錄。（NOTE：本條由 quote-only 轉成 span 形式；span 覆整段 [0,190)，quote＝from（段首句）。後半與 sidneyluo 本 a05-013:5 同文（僅「見」／「恒見」等個別用字異），前半與 a05-013:4 同文，亮事已錄 sidneyluo 本，不重複摘錄。）",
+          "from": "明帝太和五年五月，熒惑犯房。",
+          "through": "青龍三年正月，太后郭氏崩。",
+          "citation": "《晉書》卷十三·天文志"
         },
         {
           "id": "zhugeliang-excl-ahcb-tianwen-juweinan",
           "work": "jinshu",
           "source": "a05-013-ahcb",
           "paragraph": 2,
-          "term": "諸葛亮",
-          "quote": "諸葛亮據渭南",
-          "reason": "四庫本此段前半與 sidneyluo 本 a05-013:6 同文（僅分段與個別用字異），以 sidneyluo 本為準，不重複摘錄。"
+          "quote": "青龍二年三月辛卯，月犯輿鬼。",
+          "reason": "四庫本此段前半與 sidneyluo 本 a05-013:6 同文（僅分段與個別用字異），以 sidneyluo 本為準，不重複摘錄。（NOTE：本條由 quote-only 轉成 span 形式；span 覆整段 [0,486)，quote＝from（段首句）。後半（填星犯井鉞以下至段末）亦無亮提及。）",
+          "from": "青龍二年三月辛卯，月犯輿鬼。",
+          "through": "景初元年，皇后毛氏崩。",
+          "citation": "《晉書》卷十三·天文志"
         },
         {
           "id": "zhugeliang-excl-zhangji-son-shangbian",
@@ -254994,6 +254998,50 @@
           "through": "占曰：「女主憂。」",
           "quote": "十二月，太尉華歆薨。",
           "reason": "華歆薨及月犯軒轅占文，無亮提及；亮事僅「其七月」張郃追亮一句，已立舊摘錄 zhugeliang-jin-tianwen-zhanghe-zhui。",
+          "citation": "《晉書》卷十三·天文志"
+        },
+        {
+          "id": "zhugeliang-excl-jin-tianwen-yugui-zhan",
+          "work": "jinshu",
+          "source": "a05-013",
+          "paragraph": 6,
+          "from": "青龍二年三月辛卯，月犯輿鬼。",
+          "through": "以晷度推之，非秦魏，則楚也。",
+          "quote": "青龍二年三月辛卯，月犯輿鬼。",
+          "reason": "月犯輿鬼占文、董昭薨、太白晝見及晷度推占文，無亮提及；亮事僅「是時，諸葛亮據渭南」一句，已立舊摘錄 zhugeliang-jin-tianwen-juweinan-xiangchi。",
+          "citation": "《晉書》卷十三·天文志"
+        },
+        {
+          "id": "zhugeliang-excl-jin-tianwen-shu-qin-zhan",
+          "work": "jinshu",
+          "source": "a05-013",
+          "paragraph": 6,
+          "from": "蜀本秦地，則為秦魏及楚兵悉起矣。",
+          "through": "三年七月，崇華殿灾。",
+          "quote": "蜀本秦地，則為秦魏及楚兵悉起矣。",
+          "reason": "蜀本秦地占應、月犯楗閉占文及崇華殿灾，無亮提及；亮事僅「是時，諸葛亮據渭南」一句，已立舊摘錄 zhugeliang-jin-tianwen-juweinan-xiangchi。",
+          "citation": "《晉書》卷十三·天文志"
+        },
+        {
+          "id": "zhugeliang-excl-jin-tianwen-xingbei-yi",
+          "work": "jinshu",
+          "source": "a05-013",
+          "paragraph": 48,
+          "from": "明帝太和六年十一月丙寅，有星孛于翼，近太微上將星。",
+          "through": "明年，權有遼東之敗。",
+          "quote": "明帝太和六年十一月丙寅，有星孛于翼，近太微上將星。",
+          "reason": "星孛于翼占文、甘氏曰及權遼東之敗，無亮提及；亮事僅「又明年，諸葛亮入秦川」一句，已立舊摘錄 zhugeliang-jin-tianwen-ruqinchuan。",
+          "citation": "《晉書》卷十三·天文志"
+        },
+        {
+          "id": "zhugeliang-excl-jin-tianwen-quan-weixincheng",
+          "work": "jinshu",
+          "source": "a05-013",
+          "paragraph": 48,
+          "from": "孫權發兵，緣江淮屯要衝，權自圍新城以應亮，天子東征權。",
+          "through": "孫權發兵，緣江淮屯要衝，權自圍新城以應亮，天子東征權。",
+          "quote": "孫權發兵，緣江淮屯要衝，權自圍新城以應亮，天子東征權。",
+          "reason": "孫權發兵緣江淮屯要衝、圍新城以應亮事，主體係孫權；亮僅以單字「亮」見於句中，非全名「諸葛亮」提及，依人名全字精確匹配規則不摘；亮入秦川事已立舊摘錄 zhugeliang-jin-tianwen-ruqinchuan。",
           "citation": "《晉書》卷十三·天文志"
         }
       ],
