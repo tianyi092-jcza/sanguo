@@ -248507,7 +248507,7 @@
           "source": "a05-001",
           "paragraph": 12,
           "from": "先是，亮使至，帝問曰：「諸葛公起居何如，食可幾米？」",
-          "through": "諸葛孔明其能久乎！」",
+          "through": "帝既而告人曰：「諸葛孔明其能久乎！」竟如其言。",
           "citation": "《晉書》卷一·宣帝紀"
         },
         {
@@ -250615,6 +250615,60 @@
           "from": "吳書曰：肅為人方嚴，寡於玩飾，內外節儉，不務俗好。",
           "through": "「昔魯子敬甞道此，可謂明於事勢矣。",
           "citation": "《三國志·吳書九·周瑜魯肅呂蒙傳·魯肅傳》裴松之注引《吳書》"
+        },
+        {
+          "id": "zhugeliang-jin-shu-wuzhangyuan-xiegu",
+          "work": "jinshu",
+          "source": "a05-001",
+          "paragraph": 12,
+          "from": "二年，亮又率衆十餘萬出斜谷，壘于郿之渭水南原。",
+          "through": "遂引軍而濟，背水為壘。",
+          "citation": "《晉書》卷一·宣帝紀"
+        },
+        {
+          "id": "zhugeliang-jin-shu-wuzhangyuan-yangshui",
+          "work": "jinshu",
+          "source": "a05-001",
+          "paragraph": 12,
+          "from": "因謂諸將曰：「亮若勇者，當出武功，依山而東。若西上五丈原，則諸軍無事矣。」",
+          "through": "數日，亮不動。",
+          "citation": "《晉書》卷一·宣帝紀"
+        },
+        {
+          "id": "zhugeliang-jin-shu-wuzhangyuan-jishi",
+          "work": "jinshu",
+          "source": "a05-001",
+          "paragraph": 12,
+          "from": "帝曰：「亮欲爭原而不向陽遂，此意可知也。」",
+          "through": "遣奇兵掎亮之後，斬五百餘級，獲生口千餘，降者六百餘人。",
+          "citation": "《晉書》卷一·宣帝紀"
+        },
+        {
+          "id": "zhugeliang-jin-shu-wuzhangyuan-jinguo",
+          "work": "jinshu",
+          "source": "a05-001",
+          "paragraph": 12,
+          "from": "時朝廷以亮僑軍遠寇，利在急戰，每命帝持重，以候其變。",
+          "through": "乃遣骨鯁臣衞尉辛毗杖節為軍師以制之。",
+          "citation": "《晉書》卷一·宣帝紀"
+        },
+        {
+          "id": "zhugeliang-jin-shu-wuzhangyuan-futiao",
+          "work": "jinshu",
+          "source": "a05-001",
+          "paragraph": 12,
+          "from": "後亮復來挑戰，帝將出兵以應之，毗杖節立軍門，帝乃止。",
+          "through": "亮曰：「彼本無戰心，所以固請者，以示武於其衆耳。將在軍，君命有所不受，苟能制吾，豈千里而請戰邪！」",
+          "citation": "《晉書》卷一·宣帝紀"
+        },
+        {
+          "id": "zhugeliang-jin-shu-wuzhangyuan-bingzu",
+          "work": "jinshu",
+          "source": "a05-001",
+          "paragraph": 12,
+          "from": "帝弟孚書問軍事，帝復書曰：「亮志大而不見機，多謀而少決，好兵而無權，雖提卒十萬，已墮吾畫中，破之必矣。」",
+          "through": "帝聞而笑曰：「吾便料生，不便料死故也。」",
+          "citation": "《晉書》卷一·宣帝紀"
         }
       ],
       "exclusions": [
@@ -250998,18 +251052,22 @@
           "work": "jinshu",
           "source": "a05-003",
           "paragraph": 6,
-          "term": "諸葛亮",
-          "quote": "己未，詔蜀相諸葛亮孫京隨才署吏。",
-          "reason": "此詔主角為亮之孫諸葛京，亮僅作親屬標識，無亮本人事蹟，僅提及不摘錄。"
+          "from": "五年春正月癸巳，申戒郡國計吏守相令長，務盡地利，禁游食商販。",
+          "through": "十二月，詔州郡舉勇猛秀異之才。",
+          "quote": "五年春正月癸巳，申戒郡國計吏守相令長，務盡地利，禁游食商販。",
+          "reason": "此詔主角為亮之孫諸葛京，亮僅作親屬標識，無亮本人事蹟，僅提及不摘錄。（NOTE：本條由 QO 轉 span；span 為整段 [0,441)，quote＝from，citation 已補《晉書》卷三·明帝紀。本段為太和五年紀事，僅「己未，詔蜀相諸葛亮孫京隨才署吏。」一句提及亮孫京。）",
+          "citation": "《晉書》卷三·明帝紀"
         },
         {
           "id": "zhugeliang-excl-ahcb-sun-jing",
           "work": "jinshu",
           "source": "a05-003-ahcb",
           "paragraph": 44,
-          "term": "諸葛亮",
-          "quote": "己未，詔蜀相諸葛亮孫京隨才署吏。",
-          "reason": "四庫本此段與 sidneyluo 本 a05-003:6 同文（僅個別用字異），以 sidneyluo 本為準，不重複摘錄。"
+          "from": "二月，以雍州隴右五郡及涼州之金城、梁州之陰平置秦州。",
+          "through": "己未，詔蜀相諸葛亮孫京隨才署吏。",
+          "quote": "二月，以雍州隴右五郡及涼州之金城、梁州之陰平置秦州。",
+          "reason": "四庫本此段與 sidneyluo 本 a05-003:6 同文（僅個別用字異），以 sidneyluo 本為準，不重複摘錄。（NOTE：本條由 QO 轉 span；span 為整段 [0,192)，quote＝from，citation 已補《晉書》卷三·明帝紀。）",
+          "citation": "《晉書》卷三·明帝紀"
         },
         {
           "id": "zhugeliang-excl-ahcb-shimi",
@@ -251027,9 +251085,11 @@
           "work": "jinshu",
           "source": "a05-005",
           "paragraph": 20,
-          "term": "諸葛孔明",
-          "quote": "非有吳先主、諸葛孔明之能也",
-          "reason": "晉書卷五所載論述僅以亮為才具之喻、與吳先主並舉作比，非關亮生平史實，不作摘錄。"
+          "from": "夫作法於治，其弊猶亂；作法於亂，誰能救之！",
+          "through": "夫豈無僻主，賴道德典刑以維持之也。",
+          "quote": "夫作法於治，其弊猶亂；作法於亂，誰能救之！",
+          "reason": "晉書卷五所載論述僅以亮為才具之喻、與吳先主並舉作比，非關亮生平史實，不作摘錄。（NOTE：本條由 QO 轉 span；span 為整段 [0,478)，quote＝from，citation 已補《晉書》卷五·帝紀第五，citation 以源文件卷題為準。）",
+          "citation": "《晉書》卷五·帝紀第五"
         },
         {
           "id": "zhugeliang-excl-ahcb-yizhao-gushi",
@@ -254869,6 +254929,17 @@
           "through": "興京兆、天水、南安監冶。",
           "quote": "天子使使者勞軍，增封邑。",
           "reason": "天子勞軍增封、杜襲薛悌言亮必為寇、帝料亮再出祁山一攻陳倉挫衄而反、求野戰必在隴東非三稔不能動、表徙冀州農夫佃上邽興京兆天水南安監冶，皆宣帝受封、料敵與屯田措置；亮僅為帝料論之對象，無亮言行。",
+          "citation": "《晉書》卷一·宣帝紀"
+        },
+        {
+          "id": "zhugeliang-excl-jin-shu-wuzhangyuan-yangyi-weiyan",
+          "work": "jinshu",
+          "source": "a05-001",
+          "paragraph": 12,
+          "from": "亮部將楊儀、魏延爭權，儀斬延，并其衆。",
+          "through": "帝欲乘隙而進，有詔不許。",
+          "quote": "亮部將楊儀、魏延爭權，儀斬延，并其衆。",
+          "reason": "亮已病卒於五丈原，楊儀、魏延爭權及帝欲乘隙而進皆亮死後事，無亮本人言行事蹟，不作摘錄。",
           "citation": "《晉書》卷一·宣帝紀"
         }
       ],
