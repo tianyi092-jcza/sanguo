@@ -250669,6 +250669,15 @@
           "from": "帝弟孚書問軍事，帝復書曰：「亮志大而不見機，多謀而少決，好兵而無權，雖提卒十萬，已墮吾畫中，破之必矣。」",
           "through": "帝聞而笑曰：「吾便料生，不便料死故也。」",
           "citation": "《晉書》卷一·宣帝紀"
+        },
+        {
+          "id": "zhugeliang-jin-tianwen-jianxing13-zushang",
+          "work": "jinshu",
+          "source": "a05-013",
+          "paragraph": 80,
+          "from": "蜀後主建興十三年，諸葛亮帥大衆伐魏，屯於渭南。",
+          "through": "九月，亮卒於軍，焚營而退，羣帥交怨，多相誅殘。",
+          "citation": "《晉書》卷十三·天文志"
         }
       ],
       "exclusions": [
@@ -251137,9 +251146,11 @@
           "work": "jinshu",
           "source": "a05-023-ahcb",
           "paragraph": 4,
-          "term": "諸葛亮",
-          "quote": "言宣帝禦諸葛亮，養威重，運神兵，亮震怖而死也。",
-          "reason": "樂志傅玄樂章頌宣帝功業之一句，亮僅為宣帝禦敵對照，非亮生平史實；卷二十三 sidneyluo 無本卷，此為四庫本正文而非鏡像。"
+          "quote": "及武帝受禪，乃令傅玄製爲二十二篇，亦述以功德代魏。",
+          "reason": "樂志傅玄樂章頌宣帝功業之一句，亮僅為宣帝禦敵對照，非亮生平史實；卷二十三 sidneyluo 無本卷，此為四庫本正文而非鏡像。（NOTE：本條由 quote-only 轉成 span 形式；span 覆整段 [0,677)，quote＝from（段首句）。舊 quote 所指亮句「言宣帝禦諸葛亮，養威重，運神兵，亮震怖而死也。」在 span 內（[76,106)）；全段係傅玄二十二篇樂章改名、頌宣帝功業，亮僅見於此一句對照，依舊排除決定整塊排除。）",
+          "from": "及武帝受禪，乃令傅玄製爲二十二篇，亦述以功德代魏。",
+          "through": "其辭並列之於後云。",
+          "citation": "《晉書》卷二十三·樂志"
         },
         {
           "id": "zhugeliang-excl-yanghu-lukang-yu",
@@ -255042,6 +255053,28 @@
           "through": "孫權發兵，緣江淮屯要衝，權自圍新城以應亮，天子東征權。",
           "quote": "孫權發兵，緣江淮屯要衝，權自圍新城以應亮，天子東征權。",
           "reason": "孫權發兵緣江淮屯要衝、圍新城以應亮事，主體係孫權；亮僅以單字「亮」見於句中，非全名「諸葛亮」提及，依人名全字精確匹配規則不摘；亮入秦川事已立舊摘錄 zhugeliang-jin-tianwen-ruqinchuan。",
+          "citation": "《晉書》卷十三·天文志"
+        },
+        {
+          "id": "zhugeliang-excl-ahcb-tianwen-ruqinchuan",
+          "work": "jinshu",
+          "source": "a05-013-ahcb",
+          "paragraph": 38,
+          "from": "明帝太和六年十一月丙寅，有星孛于翼，近太微上將星。",
+          "through": "孫權發兵，緣江淮屯要衝，權自圍新城以應亮，天子東征權。",
+          "quote": "明帝太和六年十一月丙寅，有星孛于翼，近太微上將星。",
+          "reason": "四庫本此段與 sidneyluo 本 a05-013:48 同文，僅版本異；亮事「又明年，諸葛亮入秦川」已立舊摘錄 zhugeliang-jin-tianwen-ruqinchuan，不重複摘錄；其餘星孛占文、甘氏曰、權遼東之敗及權圍新城事無亮生平史實。",
+          "citation": "《晉書》卷十三·天文志"
+        },
+        {
+          "id": "zhugeliang-excl-ahcb-tianwen-jianxing13-zushang",
+          "work": "jinshu",
+          "source": "a05-013-ahcb",
+          "paragraph": 68,
+          "from": "蜀後主建興十三年，諸葛亮帥大眾伐魏，屯于渭南。",
+          "through": "九月，亮卒于軍，焚營而退，群帥交怨，多相誅殘。",
+          "quote": "蜀後主建興十三年，諸葛亮帥大眾伐魏，屯于渭南。",
+          "reason": "四庫本此段與 sidneyluo 本 a05-013:80 同文，僅版本異；亮伐魏屯渭南、長星投營、亮卒於軍事已立新摘錄 zhugeliang-jin-tianwen-jianxing13-zushang，不重複摘錄。",
           "citation": "《晉書》卷十三·天文志"
         }
       ],
