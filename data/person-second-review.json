@@ -250732,9 +250732,11 @@
           "work": "jinshu",
           "source": "a05-012-ahcb",
           "paragraph": 167,
-          "term": "諸葛亮",
-          "quote": "諸葛亮據渭南",
-          "reason": "四庫本此段與 sidneyluo 本 a05-012:126 後半同文（僅分段異），已錄 sidneyluo 本，不重複摘錄。"
+          "quote": "青龍二年二月己未，太白犯熒惑。",
+          "reason": "四庫本此段與 sidneyluo 本 a05-012:126 後半同文（僅分段異），已錄 sidneyluo 本，不重複摘錄。（NOTE：本條由 quote-only 轉成 span 形式；span 覆整段 [0,53)，quote＝from（段首句）。）",
+          "from": "青龍二年二月己未，太白犯熒惑。",
+          "through": "是年四月，諸葛亮據渭南，吳亦起兵應之，魏東西奔命。",
+          "citation": "《晉書》卷十二·天文志中"
         },
         {
           "id": "zhugeliang-excl-ahcb-tianwen-zhanghe-zhui",
@@ -254949,6 +254951,50 @@
           "quote": "亮部將楊儀、魏延爭權，儀斬延，并其衆。",
           "reason": "亮已病卒於五丈原，楊儀、魏延爭權及帝欲乘隙而進皆亮死後事，無亮本人言行事蹟，不作摘錄。",
           "citation": "《晉書》卷一·宣帝紀"
+        },
+        {
+          "id": "zhugeliang-excl-ahcb-tianwen-mingdan",
+          "work": "jinshu",
+          "source": "a05-011-ahcb",
+          "paragraph": 105,
+          "from": "陳卓、范蠡、鬼谷先生、張良、諸葛亮、譙周、京房、張衡並云：",
+          "through": "陳卓、范蠡、鬼谷先生、張良、諸葛亮、譙周、京房、張衡並云：",
+          "quote": "陳卓、范蠡、鬼谷先生、張良、諸葛亮、譙周、京房、張衡並云：",
+          "reason": "四庫本此段與 sidneyluo 本 a05-011:84 同文，僅版本異；天文志僅列亮於天文家名單之中，無亮生平史實。（NOTE：span 覆整段 [0,29)，quote＝from；段末止於冒號（U+FF1A），冒號引出天文家所云分野，續於下段 a05-011-ahcb:106，句之收束不在本段，同 a05-011:84 冒號例。）",
+          "citation": "《晉書》卷十一·天文志上"
+        },
+        {
+          "id": "zhugeliang-excl-jin-tianwen-taibai-fan-suixing",
+          "work": "jinshu",
+          "source": "a05-012",
+          "paragraph": 126,
+          "from": "魏明帝太和四年七月壬戌，太白犯歲星。",
+          "through": "占曰：「太白犯五星，有大兵。」",
+          "quote": "魏明帝太和四年七月壬戌，太白犯歲星。",
+          "reason": "太白犯歲星占文，無亮提及；亮事自「五年三月」句起，已立舊摘錄 zhugeliang-jin-tianwen-beifa-zhan，不重複摘錄。",
+          "citation": "《晉書》卷十二·天文志中"
+        },
+        {
+          "id": "zhugeliang-excl-jin-tianwen-yinghuo-fang",
+          "work": "jinshu",
+          "source": "a05-013",
+          "paragraph": 4,
+          "from": "明帝太和五年五月，熒惑犯房。",
+          "through": "占曰：「房四星，股肱臣將相位也，月、五星犯守之，將相有憂。」",
+          "quote": "明帝太和五年五月，熒惑犯房。",
+          "reason": "熒惑犯房占文，無亮提及；亮事僅「其七月」張郃追亮一句，已立舊摘錄 zhugeliang-jin-tianwen-zhanghe-zhui。",
+          "citation": "《晉書》卷十三·天文志"
+        },
+        {
+          "id": "zhugeliang-excl-jin-tianwen-huaxin-hong",
+          "work": "jinshu",
+          "source": "a05-013",
+          "paragraph": 4,
+          "from": "十二月，太尉華歆薨。",
+          "through": "占曰：「女主憂。」",
+          "quote": "十二月，太尉華歆薨。",
+          "reason": "華歆薨及月犯軒轅占文，無亮提及；亮事僅「其七月」張郃追亮一句，已立舊摘錄 zhugeliang-jin-tianwen-zhanghe-zhui。",
+          "citation": "《晉書》卷十三·天文志"
         }
       ],
       "unresolved": []
