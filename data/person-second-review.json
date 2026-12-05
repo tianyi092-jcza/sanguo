@@ -251272,9 +251272,11 @@
           "work": "huayang",
           "source": "a06-003",
           "paragraph": 23,
-          "term": "諸葛亮",
-          "quote": "襄陽馬良書詒諸葛亮曰",
-          "reason": "亮僅為馬良書信的收件人，段落主體為廣漢郡雒縣以下縣邑地理，無亮本人言行或事蹟，不作摘錄。"
+          "quote": "襄陽馬良書詒諸葛亮曰承",
+          "reason": "亮僅為馬良書信的收件人，段落主體為廣漢郡雒縣以下縣邑地理，無亮本人言行或事蹟，不作摘錄。（已轉為整段 span 排除，覆蓋 [0,198)。）",
+          "from": "襄陽馬良書詒諸葛亮曰承",
+          "through": "有楊厚董扶又有四姓馬史汝鄭者也",
+          "citation": "《華陽國志》卷三·四部叢刊本"
         },
         {
           "id": "zhugeliang-excl-dengzhi-shiwu-shouxinren",
@@ -255383,6 +255385,72 @@
           "quote": "表請馬弩於文帝",
           "reason": "達表請馬弩、宣帝以書喻達事，無亮提及。",
           "citation": "《華陽國志》卷二·四部叢刊本"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-wudujun-qiangfan-chenjie-qian",
+          "work": "huayang",
+          "source": "a06-002",
+          "paragraph": 19,
+          "from": "勇多氐傁有黑白水羗紫羗",
+          "through": "主之\n漢中也爭二郡不得　",
+          "quote": "勇多氐傁有黑白水羗紫羗",
+          "reason": "武都郡羗俗、漢安帝永初二年羗反燒郡城、元初五年巴郡板楯軍破羗、劉先主爭二郡不得，皆武都郡沿革與羗亂前事，無亮本人言行（建興七年命陳戒平羗句已立舊摘錄 zhugeliang-hygz-jianxing7-chenjie-ping [156,170)。）。",
+          "citation": "《華陽國志》卷二·四部叢刊本"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-wudujun-wei-zhishu-hou",
+          "work": "huayang",
+          "source": "a06-002",
+          "paragraph": 19,
+          "from": "　魏亦遙置其郡屬雍州自",
+          "through": "粗㬥郡民毛深左騰等逐出",
+          "quote": "　魏亦遙置其郡屬雍州自",
+          "reason": "魏遙置武都郡屬雍州、鄧艾從景谷伐蜀、元康六年還屬梁州、永嘉末太守王鑒逐出，皆武都郡後世沿革，無亮本人言行。",
+          "citation": "《華陽國志》卷二·四部叢刊本"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-yongkai-zhangyan-zhubao-qian",
+          "work": "huayang",
+          "source": "a06-004",
+          "paragraph": 6,
+          "from": "璋子闡為益州刺史處交益",
+          "through": "襃領太守恣睢",
+          "quote": "璋子闡為益州刺史處交益",
+          "reason": "璋子闡為益州刺史、朱褒領太守恣睢，皆雍闓朱褒叛亂前事，無亮本人言行（亮以初遭大喪未便加兵句已立舊摘錄 zhugeliang-hygz-yongkai-nanzheng [27,224)。）。",
+          "citation": "《華陽國志》卷四·四部叢刊本"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-mazhong-fa-zangke",
+          "work": "huayang",
+          "source": "a06-004",
+          "paragraph": 6,
+          "from": "别遣馬忠伐䍧",
+          "through": "别遣馬忠伐䍧",
+          "quote": "别遣馬忠伐䍧",
+          "reason": "别遣馬忠伐䍧柯事，句截於段界（句之後半在下段），屬段界截句類，整塊排除。",
+          "citation": "《華陽國志》卷四·四部叢刊本"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-nanyi-huangye-wugui-qian",
+          "work": "huayang",
+          "source": "a06-004",
+          "paragraph": 11,
+          "from": "為姓曰遑耶諸姓為自有耶",
+          "through": "投石結草官常以盟詛要\n之",
+          "quote": "為姓曰遑耶諸姓為自有耶",
+          "reason": "南人遑耶風俗、徵巫鬼好詛盟、官常以盟詛要之，皆南中夷俗前事，無亮本人言行（亮為夷作圖譜句已立舊摘錄 zhugeliang-hygz-nanyi-tupu [92,172)。）。",
+          "citation": "《華陽國志》卷四·四部叢刊本"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-nanyi-xiaowei-lvxiang-hou",
+          "work": "huayang",
+          "source": "a06-004",
+          "paragraph": 11,
+          "from": "每刺\n史校尉至齎以呈詣動亦如",
+          "through": "朱提太守梓潼雍約懦鈍無",
+          "quote": "每刺\n史校尉至齎以呈詣動亦如",
+          "reason": "每刺史校尉齎圖譜呈詣、毅後吕祥李廣漢杜俊雍約諸校尉更替，皆圖譜後世沿用與南中校尉沿革，末句「雍約懦鈍無」截於段界，無亮本人言行。",
+          "citation": "《華陽國志》卷四·四部叢刊本"
         }
       ],
       "unresolved": []
