@@ -248571,7 +248571,7 @@
           "source": "a06-006",
           "paragraph": 12,
           "context": "建安十九年",
-          "from": "帛賜諸葛亮法正關羽張飛金五百斤銀千斤錢五",
+          "from": "賜諸葛亮法正關羽張飛金五百斤銀千斤錢五",
           "through": "軍府事",
           "citation": "《華陽國志》卷六·四部叢刊本"
         },
@@ -250705,6 +250705,33 @@
           "from": "次問：「孔明言教何碎？」",
           "through": "孔明與言者無己敵，言教是以碎耳。」",
           "citation": "《晉書》卷八十八·李密傳"
+        },
+        {
+          "id": "zhugeliang-hygz-mengda-bu-jiu",
+          "work": "huayang",
+          "source": "a06-002",
+          "paragraph": 12,
+          "from": "之事可謂心貫白日蜀人愚智莫不切齒於將軍諸",
+          "through": "亦不捄遂為宣王所誅滅",
+          "citation": "《華陽國志》卷二·四部叢刊本"
+        },
+        {
+          "id": "zhugeliang-hygz-wudu-chenjie-ping",
+          "work": "huayang",
+          "source": "a06-002",
+          "paragraph": 16,
+          "from": "建興七年丞相諸葛\n亮遣護軍陳戒伐之遂平",
+          "through": "武都隂平二郡還屬益州",
+          "citation": "《華陽國志》卷二·四部叢刊本"
+        },
+        {
+          "id": "zhugeliang-hygz-hanjin-qiu-jiu",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 10,
+          "from": "先主斜趣漢津適與羽船會而趙雲身",
+          "through": "㷊其舫舟公引軍北歸先",
+          "citation": "《華陽國志》卷六·四部叢刊本"
         }
       ],
       "exclusions": [
@@ -255528,6 +255555,72 @@
           "citation": "《華陽國志》卷六·四部叢刊本",
           "reason": "關羽張飛拜官、先主敗走鄂、孫權遣使求共伐蜀、殷觀諫，皆關羽／張飛／先主／孫權事；其中亮母兄在吳一句主體為亮之母兄，非亮本人言行，不作摘錄；末句截於段界（句之後半在下段 a06-006:12），屬段界截句類。",
           "quote": "以關羽爲盪\n冦將軍領襄陽太守住江"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-xincheng-jun-di-li",
+          "work": "huayang",
+          "source": "a06-002",
+          "paragraph": 12,
+          "from": "\n宣王分為三郡新城屬縣四戸二萬去洛一千六",
+          "through": "沵鄉縣　昌魏縣　綬陽縣",
+          "citation": "《華陽國志》卷二·四部叢刊本",
+          "reason": "宣王分新城為三郡以下皆新城郡地理（屬縣、戶口、去洛里數、房陵諸縣），無亮本人言行。",
+          "quote": "\n宣王分為三郡新城屬縣四戸二萬去洛一千六"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-wudu-qian",
+          "work": "huayang",
+          "source": "a06-002",
+          "paragraph": 16,
+          "from": "逺至酒泉敦煌其攻戰壘戍處所亦多　建安二十",
+          "through": "氐傁於汧雍及天水略陽　",
+          "citation": "《華陽國志》卷二·四部叢刊本",
+          "reason": "武都郡境沿革首段：先主遣雷同、吳蘭為曹洪所破殺，楊阜治郡移氐傁於汧雍及天水略陽，皆先主／雷同／吳蘭／曹洪／楊阜事，無亮本人言行。",
+          "quote": "逺至酒泉敦煌其攻戰壘戍處所亦多　建安二十"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-wudu-hou",
+          "work": "huayang",
+          "source": "a06-002",
+          "paragraph": 16,
+          "from": "\n魏將夏侯淵張郃徐晃征伐常由此郡而蜀丞相",
+          "through": "安愍帝以胡冦方盛欲懐",
+          "citation": "《華陽國志》卷二·四部叢刊本",
+          "reason": "夏侯淵、張郃、徐晃征伐常由此郡，蜀丞相亮及魏延、姜維多從此出秦川以下，皆武都郡軍事通道與蜀平後沿革、氐傁齊萬年反、楊茂搜為寇事，亮僅列名其一，非亮本人言行；末句截於段界（句之後半在下段 a06-002:17「來戎翟拜驃騎將軍」），屬段界截句類。",
+          "quote": "\n魏將夏侯淵張郃徐晃征伐常由此郡而蜀丞相"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-changban-qian",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 10,
+          "from": "大衆被甲者少曹公軍至何以禦之先主曰夫濟大",
+          "through": "可來決死公\n徒乃止　",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "先主攜民南渡、曹公輕騎追及當陽長坂、先主棄妻子與諸葛亮張飛等數十騎走、張飛據水斷橋，事件主體為先主／張飛，亮僅隨行列名，未見亮本人言行。",
+          "quote": "大衆被甲者少曹公軍至何以禦之先主曰夫濟大"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-ke-shu-qian",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 12,
+          "from": "諸郡未可以動彼必不越我而有蜀也先主乃報曰",
+          "through": "銀頒賜將士還其糓\n帛",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "先主報孫權書（備將放髮於山林）、法正迎先主入益州、克蜀犒賞三軍還其糓帛，皆先主／孫權／法正事，無亮本人言行。",
+          "quote": "諸郡未可以動彼必不越我而有蜀也先主乃報曰"
+        },
+        {
+          "id": "zhugeliang-excl-hygz-fazheng-shuo-xujing-hou",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 12,
+          "from": "正楊武將軍蜀郡太守關羽督荆州事張飛\n爲巴",
+          "through": "其浮名稱播海内人將謂",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "法正、關羽、張飛、馬超拜官及法正說許靖（有獲虛譽而無實者），皆法正／關羽／張飛／馬超／許靖事，無亮本人言行；末句截於段界（句之後半在下段 a06-006:13「公輕士乃以為長史」），屬段界截句類。",
+          "quote": "正楊武將軍蜀郡太守關羽督荆州事張飛\n爲巴"
         }
       ],
       "unresolved": []
