@@ -266972,8 +266972,8 @@
           "work": "sanguozhi",
           "source": "a04-054",
           "paragraph": 8,
-          "from": "因留奮威固守其地",
-          "citation": "《三國志·吳書九·周瑜魯肅呂蒙傳第九》",
+          "from": "乞與奮威俱進取蜀",
+          "citation": "《三國志·吳書九·周瑜魯肅呂蒙傳·周瑜傳》",
           "through": "好與馬超結援。"
         },
         {
@@ -266992,7 +266992,7 @@
           "paragraph": 18,
           "from": "偏將軍扶風馬超率衆自漢中請降",
           "citation": "《華陽國志》卷五·四部叢刊本",
-          "through": "偏將軍扶風馬超率衆自漢中請降"
+          "through": "超徑至璋震恐"
         },
         {
           "id": "machao-huayang-zuojiangjun",
@@ -267471,9 +267471,11 @@
           "work": "jinshu",
           "source": "a05-026-ahcb",
           "paragraph": 5,
-          "term": "馬超",
-          "quote": "京兆自馬超之亂，百姓不專農殖",
-          "reason": "晉書食貨志記顏斐為京兆太守，僅以「馬超之亂」作京兆凋敝之背景，未載馬超事蹟，排除。"
+          "quote": "時濟北顏斐爲京兆太守",
+          "reason": "晉書食貨志記顏斐為京兆太守，僅以「馬超之亂」作京兆凋敝之背景，未載馬超事蹟，排除。",
+          "from": "時濟北顏斐爲京兆太守",
+          "through": "乃無車牛。",
+          "citation": "《晉書·卷二十六·志第十六·食貨志》"
         },
         {
           "id": "machao-excl-zhaowang-shehong",
@@ -269300,6 +269302,138 @@
           "through": "本傳直云，權延見羣下，問以計策，瑜擺衆人之議，獨言抗拒之計，了不云肅先有謀，殆為攘肅之善也。",
           "quote": "臣松之以為建計拒曹公，實始魯肅。",
           "reason": "臣松之以為注：建計拒曹公實始魯肅、瑜攘肅之善事，與馬超無關，排除。"
+        },
+        {
+          "id": "machao-excl-zhouyu-qushu-qian",
+          "work": "sanguozhi",
+          "source": "a04-054",
+          "paragraph": 8,
+          "from": "是時劉璋為益州牧",
+          "citation": "《三國志·吳書九·周瑜魯肅呂蒙傳·周瑜傳》",
+          "through": "未能與將軍道兵相事也。",
+          "quote": "是時劉璋為益州牧",
+          "reason": "周瑜詣京見權、取蜀議之前半，瑜曰引文首句（曹操新折衂、未能與將軍道兵相事），未涉馬超，排除。"
+        },
+        {
+          "id": "machao-excl-zhouyu-qushu-weiba",
+          "work": "sanguozhi",
+          "source": "a04-054",
+          "paragraph": 8,
+          "from": "瑜還與將軍據襄陽以蹙操",
+          "citation": "《三國志·吳書九·周瑜魯肅呂蒙傳·周瑜傳》",
+          "through": "北方可圖也。」",
+          "quote": "瑜還與將軍據襄陽以蹙操",
+          "reason": "瑜曰引文後半（還據襄陽蹙操、北方可圖），未涉馬超，排除。"
+        },
+        {
+          "id": "machao-excl-zhouyu-bingzu",
+          "work": "sanguozhi",
+          "source": "a04-054",
+          "paragraph": 8,
+          "from": "權許之。",
+          "citation": "《三國志·吳書九·周瑜魯肅呂蒙傳·周瑜傳》",
+          "through": "而道於巴丘病卒，",
+          "quote": "權許之。",
+          "reason": "權許瑜取蜀、瑜還江陵治裝、道於巴丘病卒，周瑜卒事，未涉馬超，排除；句之收束「時年三十六。」在松之案注塊內（逗號結尾例外，同 cr-excl-034）。"
+        },
+        {
+          "id": "machao-excl-songzhi-yu-baling",
+          "work": "sanguozhi",
+          "source": "a04-054",
+          "paragraph": 8,
+          "from": "臣松之案",
+          "citation": "《三國志·吳書九·周瑜魯肅呂蒙傳·周瑜傳》",
+          "through": "時年三十六。",
+          "quote": "臣松之案",
+          "reason": "臣松之案辨瑜卒處巴陵／巴丘名同處異；所注正文（瑜還江陵病卒）未摘錄，且注主體為周瑜、與馬超無關，排除。"
+        },
+        {
+          "id": "machao-excl-zhouyu-sufu-zhaoling",
+          "work": "sanguozhi",
+          "source": "a04-054",
+          "paragraph": 8,
+          "from": "權素服舉哀",
+          "citation": "《三國志·吳書九·周瑜魯肅呂蒙傳·周瑜傳》",
+          "through": "惟與程普不睦。",
+          "quote": "權素服舉哀",
+          "reason": "權為瑜舉哀、迎喪蕪湖、著令優恤瑜普人客、瑜見友於策執臣節、性度恢廓惟與程普不睦，周瑜傳正文續述，未涉馬超，排除。"
+        },
+        {
+          "id": "machao-excl-jiangbiao-pu-gan",
+          "work": "sanguozhi",
+          "source": "a04-054",
+          "paragraph": 8,
+          "from": "江表傳曰",
+          "citation": "《三國志·吳書九·周瑜魯肅呂蒙傳·周瑜傳》",
+          "through": "孤非周公瑾，不帝矣。」",
+          "quote": "江表傳曰",
+          "reason": "江表傳曰注（程普陵侮瑜、蔣幹說瑜、權送備歎瑜、曹公書權、權稱尊號非周公瑾不帝），所注正文未摘錄，且注主體為周瑜／程普／蔣幹／孫權、與馬超無關，排除。"
+        },
+        {
+          "id": "machao-excl-yuezhi-qian",
+          "work": "jinshu",
+          "source": "a05-023-ahcb",
+          "paragraph": 2,
+          "from": "及魏受命",
+          "citation": "《晉書·卷二十三·志第十三·樂志》",
+          "through": "言曹公平荊州也。",
+          "quote": "及魏受命",
+          "reason": "樂志改曲前半（朱鷺／思悲翁／艾如張／上之回／雍離／戰城南／巫山高／上陵八曲改易，皆曹公破呂布、官渡、柳城、荊州事），未涉馬超，排除。"
+        },
+        {
+          "id": "machao-excl-yuezhi-hou",
+          "work": "jinshu",
+          "source": "a05-023-ahcb",
+          "paragraph": 2,
+          "from": "改有所思爲應帝期",
+          "citation": "《晉書·卷二十三·志第十三·樂志》",
+          "through": "其餘並同舊名。",
+          "quote": "改有所思爲應帝期",
+          "reason": "樂志改曲後半（有所思／芳樹／上邪三曲改易，文帝受命、魏氏邕熙、明帝太和事），未涉馬超，排除。"
+        },
+        {
+          "id": "machao-excl-jin-shihuo-qian",
+          "work": "jinshu",
+          "source": "a05-026-ahcb",
+          "paragraph": 5,
+          "from": "漢自董卓之亂",
+          "citation": "《晉書·卷二十六·志第十六·食貨志》",
+          "through": "以故國用不匱。",
+          "quote": "漢自董卓之亂",
+          "reason": "食貨志前半（董卓之亂穀貴、棗祗屯田、衛覬監鹽、劉馥廣屯田、賈逵修陂通渠、黃初中郡守墾田），皆屯田食貨事，未涉馬超，排除。"
+        },
+        {
+          "id": "machao-excl-jin-shihuo-hou",
+          "work": "jinshu",
+          "source": "a05-026-ahcb",
+          "paragraph": 5,
+          "from": "斐又課百姓",
+          "citation": "《晉書·卷二十六·志第十六·食貨志》",
+          "through": "西方以豐。",
+          "quote": "斐又課百姓",
+          "reason": "食貨志後半（顏斐課百姓取車材養豬買牛、鄭渾興陂堨、徐邈修鹽池開水田、皇甫隆教耬犁灌溉），皆屯田治績，未涉馬超，排除。"
+        },
+        {
+          "id": "machao-excl-huayang-qian",
+          "work": "huayang",
+          "source": "a06-005",
+          "paragraph": 18,
+          "from": "去斫頭顔正色曰",
+          "citation": "《華陽國志》卷五·四部叢刊本",
+          "through": "圍成都而",
+          "quote": "去斫頭顔正色曰",
+          "reason": "華陽國志前半（張飛斫頭、趙雲分定江陽犍為、飛攻巴西、亮定德陽、龔諆迎飛、張裔拒亮敗于柏下、夏劉主克雒城與飛等令圍成都），皆張飛／趙雲／亮／劉主事，未涉馬超，排除；段內無句號，through 止於「圍成都而」（段界截句同類例外）。"
+        },
+        {
+          "id": "machao-excl-huayang-hou",
+          "work": "huayang",
+          "source": "a06-005",
+          "paragraph": 18,
+          "from": "所署蜀郡太守",
+          "citation": "《華陽國志》卷五·四部叢刊本",
+          "through": "劉主又遣從事中郎涿郡簡雍說",
+          "quote": "所署蜀郡太守",
+          "reason": "華陽國志後半（許靖踰城出降、璋知不敢誅、被圍數十日、璋以父子無恩德自責、遣張裔奉使、劉主許裔禮其君安其民、又遣簡雍說璋），皆劉璋出降事，未涉馬超，排除；句未完整、續於下段 a06-005:19（段界截句同類例外）。"
         }
       ],
       "unresolved": []
