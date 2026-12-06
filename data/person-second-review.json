@@ -257032,9 +257032,9 @@
           "work": "sanguozhi",
           "source": "a04-017",
           "paragraph": 24,
-          "from": "羽見四冢欲壞，自將步騎五千出戰",
-          "through": "或自投沔水死",
-          "citation": "《三國志·魏書十七·張樂于張徐傳》"
+          "from": "復遣晃助曹仁討關羽，屯宛。",
+          "through": "或自投沔水死。",
+          "citation": "《三國志·魏書十七·張樂于張徐傳·徐晃傳》"
         },
         {
           "id": "guanyu-litong-jiangling-jue-beidao",
@@ -257042,8 +257042,8 @@
           "source": "a04-018",
           "paragraph": 9,
           "from": "劉備與周瑜圍曹仁於江陵，別遣關羽絕北道",
-          "through": "以迎仁軍",
-          "citation": "《三國志·魏書十八·二李臧文呂許典二龐閻傳》"
+          "through": "勇冠諸將。",
+          "citation": "《三國志·魏書十八·二李臧文呂許典二龐閻傳·李通傳》"
         },
         {
           "id": "guanyu-wenpin-xunkou-hanjin-shaochuan",
@@ -257051,17 +257051,17 @@
           "source": "a04-018",
           "paragraph": 15,
           "from": "與樂進討關羽於尋口",
-          "through": "燒其船於荊城",
-          "citation": "《三國志·魏書十八·二李臧文呂許典二龐閻傳》"
+          "through": "燒其船於荊城。",
+          "citation": "《三國志·魏書十八·二李臧文呂許典二龐閻傳·文聘傳》"
         },
         {
           "id": "guanyu-pangde-fancheng-shuizhan-beisha",
           "work": "sanguozhi",
           "source": "a04-018",
           "paragraph": 29,
-          "from": "羽乘船攻之",
-          "through": "遂為羽所殺",
-          "citation": "《三國志·魏書十八·二李臧文呂許典二龐閻傳》"
+          "from": "仁使悳屯樊北十里，會天霖雨十餘日，漢水暴溢，樊下平地五六丈，悳與諸將避水上隄。",
+          "through": "遂為羽所殺。",
+          "citation": "《三國志·魏書十八·二李臧文呂許典二龐閻傳·龐德傳》"
         },
         {
           "id": "guanyu-caozhi-219-zui-bu-neng-shouming",
@@ -257647,6 +257647,24 @@
           "from": "帝使豫於陵屋畫關羽戰克、龐悳憤怒、禁降服之狀。",
           "through": "帝使豫於陵屋畫關羽戰克、龐悳憤怒、禁降服之狀。",
           "citation": "《三國志·魏書十七·張樂于張徐傳·于禁傳》注引《魏書》"
+        },
+        {
+          "id": "guanyu-pangde-wan-nantun-fan-tao-guan",
+          "work": "sanguozhi",
+          "source": "a04-018",
+          "paragraph": 29,
+          "from": "侯音、衞開等以宛叛，悳將所領與曹仁共攻拔宛，斬音、開，遂南屯樊，討關羽。",
+          "through": "樊下諸將以悳兄在漢中，頗疑之。",
+          "citation": "《三國志·魏書十八·二李臧文呂許典二龐閻傳·龐德傳》"
+        },
+        {
+          "id": "guanyu-pangde-weilue-shenji-yu",
+          "work": "peizhu",
+          "source": "a04-018",
+          "paragraph": 29,
+          "from": "魏略曰：悳從兄名柔，時在蜀。",
+          "through": "時悳常乘白馬，羽軍謂之白馬將軍，皆憚之。",
+          "citation": "《三國志·魏書十八·二李臧文呂許典二龐閻傳·龐德傳》裴松之注引《魏略》"
         }
       ],
       "exclusions": [
@@ -259198,6 +259216,149 @@
           "citation": "《三國志·魏書十七·張樂于張徐傳·徐晃傳》",
           "quote": "十五年，討太原反",
           "reason": "徐晃傳正文：十五年討太原反者、韓遂馬超反關右屯汾陰、太祖至潼關問晃渡蒲阪、破超平隃麋汧氐鄜夏陽餘賊、從征張魯討櫝仇夷山氐、遷平寇將軍解張順圍擊陳福等事，與關羽無關。"
+        },
+        {
+          "id": "guanyu-excl-xuhuang-hanzhong-mamingge",
+          "source": "a04-017",
+          "paragraph": 24,
+          "from": "太祖還鄴，留晃與",
+          "through": "太祖遂自至陽平，引出漢中諸軍。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書十七·張樂于張徐傳·徐晃傳》",
+          "quote": "太祖還鄴，留晃與",
+          "reason": "徐晃傳正文：太祖還鄴留晃與夏侯淵拒劉備於陽平、備遣陳式絕馬鳴閣道晃別征破之、太祖假晃節令曰閣道為漢中險要咽喉、太祖自至陽平引出漢中諸軍事，與關羽無關。"
+        },
+        {
+          "id": "guanyu-excl-xuhuang-fancheng-bao-huang",
+          "source": "a04-017",
+          "paragraph": 24,
+          "from": "太祖令曰：「賊圍",
+          "through": "太祖歎曰：「徐將軍可謂有周亞夫之風矣。」",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書十七·張樂于張徐傳·徐晃傳》",
+          "quote": "太祖令曰：「賊圍",
+          "reason": "徐晃傳正文：太祖令曰褒晃長驅徑入敵圍、晃振旅還摩陂太祖迎晃七里置酒大會、舉巵酒勸晃勞之、太祖歎晃有周亞夫之風事，為太祖褒獎徐晃之語，關羽僅為背景，無關羽具體事蹟，與關羽無關。"
+        },
+        {
+          "id": "guanyu-excl-litong-kaipian-taoshan",
+          "source": "a04-018",
+          "paragraph": 9,
+          "from": "時賊張赤等五千餘",
+          "through": "時賊張赤等五千餘家聚桃山，通攻破之。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書十八·二李臧文呂許典二龐閻傳·李通傳》",
+          "quote": "時賊張赤等五千餘",
+          "reason": "李通傳正文：賊張赤等五千餘家聚桃山、通攻破之事，與關羽無關。"
+        },
+        {
+          "id": "guanyu-excl-litong-bing-si-zhao",
+          "source": "a04-018",
+          "paragraph": 9,
+          "from": "通道得病薨，時年",
+          "through": "世篤其勞，以基為奉義中郎將，緒平虜中郎將，以寵異焉。」",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書十八·二李臧文呂許典二龐閻傳·李通傳》",
+          "quote": "通道得病薨，時年",
+          "reason": "李通傳正文：通道得病薨年四十二、追增邑二百戶并前四百戶、文帝踐阼謚曰剛侯、詔曰嘉通秉義以基為奉義中郎將緒平虜中郎將事，與關羽無關。"
+        },
+        {
+          "id": "guanyu-excl-litong-wangyin-bing-jiajie",
+          "source": "a04-018",
+          "paragraph": 9,
+          "from": "王隱晉書曰：緒子",
+          "through": "少知名，歷位吏部郎、平陽太守。",
+          "work": "peizhu",
+          "citation": "《三國志·魏書十八·二李臧文呂許典二龐閻傳·李通傳》裴松之注引《王隱晉書》",
+          "quote": "王隱晉書曰：緒子",
+          "reason": "李通傳裴注：王隱晉書曰緒子秉字玄胄有儁才官至秦州刺史、秉荅司馬文王問以為家誡、秉子重字茂曾歷位吏部郎平陽太守事，與關羽無關；所注正文（通病薨謚剛侯）未摘錄。"
+        },
+        {
+          "id": "guanyu-excl-litong-jinzhugongzan-zhong",
+          "source": "a04-018",
+          "paragraph": 9,
+          "from": "晉諸公贊曰：重以",
+          "through": "重子式，字景則，官至侍中。",
+          "work": "peizhu",
+          "citation": "《三國志·魏書十八·二李臧文呂許典二龐閻傳·李通傳》裴松之注引《晉諸公贊》",
+          "quote": "晉諸公贊曰：重以",
+          "reason": "李通傳裴注：晉諸公贊曰重以清尚稱、相國趙王倫以重望取為右司馬、重辭疾不就扶曳受拜數日卒、重二弟尚矩並典郡、重子式官至侍中事，為李秉子重一門事，與關羽無關。"
+        },
+        {
+          "id": "guanyu-excl-wenpin-kaipian-jiangxia",
+          "source": "a04-018",
+          "paragraph": 15,
+          "from": "文聘字仲業，南陽",
+          "through": "乃以聘為江夏太守，使典北兵，委以邊事，賜爵關內侯。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書十八·二李臧文呂許典二龐閻傳·文聘傳》",
+          "quote": "文聘字仲業，南陽",
+          "reason": "文聘傳正文：文聘字仲業南陽宛人為劉表大將、表死子琮立太祖征荊州琮舉州降、聘詣太祖自陳不能輔弼劉荊州、太祖以聘為江夏太守典北兵事，與關羽無關。"
+        },
+        {
+          "id": "guanyu-excl-wenpin-sunsheng-zhongxiao",
+          "source": "a04-018",
+          "paragraph": 15,
+          "from": "孫盛曰：資父事君",
+          "through": "豈直壯武見知於倉卒之間哉！",
+          "work": "peizhu",
+          "citation": "《三國志·魏書十八·二李臧文呂許典二龐閻傳·文聘傳》裴松之注引孫盛曰",
+          "quote": "孫盛曰：資父事君",
+          "reason": "文聘傳裴注：孫盛曰資父事君忠孝道一、臧霸孝烈文聘垂泣之誠、魏武一面委之二方之任事，為孫盛評文聘忠誠之語，所注正文未摘錄，與關羽無關。"
+        },
+        {
+          "id": "guanyu-excl-wenpin-houban-shiyang",
+          "source": "a04-018",
+          "paragraph": 15,
+          "from": "文帝踐阼，進爵長",
+          "through": "聘追擊破之。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書十八·二李臧文呂許典二龐閻傳·文聘傳》",
+          "quote": "文帝踐阼，進爵長",
+          "reason": "文聘傳正文：文帝踐阼進爵長安鄉侯假節、與夏侯尚圍江陵別屯沔口止石梵禦賊有功遷後將軍封新野侯、孫權以五萬衆圍聘於石陽聘堅守不動權解去聘追擊破之事，與關羽無關。"
+        },
+        {
+          "id": "guanyu-excl-wenpin-weilue-shiyang",
+          "source": "a04-018",
+          "paragraph": 15,
+          "from": "魏略曰：孫權嘗自",
+          "through": "增邑五百戶，并前千九百戶。",
+          "work": "peizhu",
+          "citation": "《三國志·魏書十八·二李臧文呂許典二龐閻傳·文聘傳》裴松之注引《魏略》",
+          "quote": "魏略曰：孫權嘗自",
+          "reason": "文聘傳裴注：魏略曰孫權自將數萬衆卒至石陽、聘潛默疑之權不敢攻而去、松之評魏略此語與本傳反，及正文恢復增邑五百戶并前千九百戶事，與關羽無關。"
+        },
+        {
+          "id": "guanyu-excl-pangde-si-hou-baozeng",
+          "source": "a04-018",
+          "paragraph": 29,
+          "from": "太祖聞而悲之，為",
+          "through": "會勇烈有父風，官至中尉將軍，封列侯。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書十八·二李臧文呂許典二龐閻傳·龐德傳》",
+          "quote": "太祖聞而悲之，為",
+          "reason": "龐德傳正文：太祖聞悳死悲之流涕封其二子為列侯、文帝遣使就悳墓賜謚策曰壯侯、賜子會等爵邑、會勇烈有父風官至中尉將軍封列侯事，為龐德死後褒贈及子會事，與關羽無關。"
+        },
+        {
+          "id": "guanyu-excl-pangde-wangyin-shiji",
+          "source": "a04-018",
+          "paragraph": 29,
+          "from": "王隱蜀記曰：鍾會",
+          "through": "王隱蜀記曰：鍾會平蜀，前後鼓吹，迎悳屍喪還葬鄴，冢中身首如生。",
+          "work": "peizhu",
+          "citation": "《三國志·魏書十八·二李臧文呂許典二龐閻傳·龐德傳》裴松之注引《王隱蜀記》",
+          "quote": "王隱蜀記曰：鍾會",
+          "reason": "龐德傳裴注：王隱蜀記曰鍾會平蜀迎悳屍喪還葬鄴冢中身首如生事，與關羽無關；松之案已駁其虛。"
+        },
+        {
+          "id": "guanyu-excl-pangde-songzhi-an",
+          "source": "a04-018",
+          "paragraph": 29,
+          "from": "臣松之案悳死於樊",
+          "through": "此王隱之虛說也。",
+          "work": "peizhu",
+          "citation": "《三國志·魏書十八·二李臧文呂許典二龐閻傳·龐德傳》裴松之案",
+          "quote": "臣松之案悳死於樊",
+          "reason": "龐德傳裴注：臣松之案悳死於樊城、文帝遣使至悳墓所、則其屍喪不應在蜀、此王隱之虛說也，為松之駁王隱虛說之語，與關羽無關。"
         }
       ],
       "unresolved": []
