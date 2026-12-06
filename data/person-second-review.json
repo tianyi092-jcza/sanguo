@@ -256898,7 +256898,7 @@
           "source": "a04-001",
           "paragraph": 15,
           "from": "關羽亡歸劉備",
-          "through": "關羽亡歸劉備",
+          "through": "關羽亡歸劉備。",
           "citation": "《三國志·魏書一·武帝紀》"
         },
         {
@@ -256907,7 +256907,7 @@
           "source": "a04-001",
           "paragraph": 38,
           "from": "時關羽彊盛",
-          "through": "時關羽彊盛",
+          "through": "時關羽彊盛，而王在鄴，留必典兵督許中事。",
           "citation": "《三國志·魏書一·武帝紀》"
         },
         {
@@ -256916,7 +256916,7 @@
           "source": "a04-001",
           "paragraph": 39,
           "from": "遣于禁助曹仁擊關羽",
-          "through": "羽獲禁，遂圍仁",
+          "through": "羽獲禁，遂圍仁。",
           "citation": "《三國志·魏書一·武帝紀》"
         },
         {
@@ -256925,7 +256925,7 @@
           "source": "a04-003",
           "paragraph": 18,
           "from": "布之被圍，關羽屢請於太祖，求以杜氏為妻",
-          "through": "及城陷，太祖見之，乃自納之",
+          "through": "及城陷，太祖見之，乃自納之。",
           "citation": "《三國志·魏書三·明帝紀》注引《獻帝傳》"
         },
         {
@@ -257575,6 +257575,42 @@
           "from": "羽甞為流矢所中",
           "through": "言笑自若",
           "citation": "《三國志·蜀書六·關張馬黃趙傳·關羽傳》"
+        },
+        {
+          "id": "guanyu-wudiji-xiapi-jiang",
+          "source": "a04-001",
+          "paragraph": 15,
+          "from": "備將關羽屯下邳，復進攻之，羽降。",
+          "through": "備將關羽屯下邳，復進攻之，羽降。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "guanyu-wudiji-baima-zhan-yanliang",
+          "source": "a04-001",
+          "paragraph": 15,
+          "from": "使張遼、關羽前登，擊破，斬良。",
+          "through": "使張遼、關羽前登，擊破，斬良。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "guanyu-wudiji-caoren-tao-guan-yu-wei-wan",
+          "source": "a04-001",
+          "paragraph": 38,
+          "from": "初，曹仁討關羽，屯樊城，是月使仁圍宛。",
+          "through": "初，曹仁討關羽，屯樊城，是月使仁圍宛。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》"
+        },
+        {
+          "id": "guanyu-caomanzhuan-nanzheng-yu",
+          "source": "a04-001",
+          "paragraph": 39,
+          "from": "曹瞞傳曰：王更脩治北部尉廨，令過於舊。",
+          "through": "王軍摩陂。",
+          "work": "peizhu",
+          "citation": "《三國志·魏書一·武帝紀》注引《曹瞞傳》"
         }
       ],
       "exclusions": [
@@ -258192,6 +258228,413 @@
           "citation": "《後漢書·劉焉傳》",
           "quote": "備自江陵馳至涪城",
           "reason": "四庫本此段與 sidneyluo 本 a03-075:11 同文，僅「為／爲」異體字二處不同；以 sidneyluo 本為準，不重複摘錄；全段劉璋事，關羽僅末注順帶一語。"
+        },
+        {
+          "id": "guanyu-excl-wudiji-dongcheng-mouxie",
+          "source": "a04-001",
+          "paragraph": 15,
+          "from": "五年春正月，董承",
+          "through": "必為後患。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "quote": "五年春正月，董承",
+          "reason": "董承等謀泄伏誅、公將東征備、諸將諫止、公言劉備人傑必為後患，皆董承、劉備事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-weishichunqiu-liubei-renjie",
+          "source": "a04-001",
+          "paragraph": 15,
+          "from": "孫盛魏氏春秋云：",
+          "through": "將生憂寡人。」",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "quote": "孫盛魏氏春秋云：",
+          "reason": "孫盛魏氏春秋云引荅諸將曰劉備人傑將生憂寡人，劉備事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-songzhi-shiji-runse",
+          "source": "a04-001",
+          "paragraph": 15,
+          "from": "臣松之以為史之記",
+          "through": "必不動也。」",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "quote": "臣松之以為史之記",
+          "reason": "臣松之以為史之記言多潤色、孫盛製書多用左氏易舊文，松之評議，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-wudiji-dongji-bei-zou",
+          "source": "a04-001",
+          "paragraph": 15,
+          "from": "郭嘉亦勸公，遂東",
+          "through": "獲其妻子。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "quote": "郭嘉亦勸公，遂東",
+          "reason": "郭嘉勸公東擊備、破之禽夏侯博、備走奔紹獲其妻子，皆備、嘉事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-wudiji-changxi-gong-huangu",
+          "source": "a04-001",
+          "paragraph": 15,
+          "from": "昌狶叛為備，又攻",
+          "through": "來逆戰。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "quote": "昌狶叛為備，又攻",
+          "reason": "昌狶叛為備、公還官渡、紹遣郭圖等攻白馬、荀攸說分勢、公趣白馬良大驚來逆戰，皆昌狶、袁紹、荀攸事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-wudiji-jie-baima-wei-zhui",
+          "source": "a04-001",
+          "paragraph": 15,
+          "from": "遂解白馬圍，徙其",
+          "through": "紹進保陽武。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "quote": "遂解白馬圍，徙其",
+          "reason": "解白馬圍徙民循河而西、紹渡河追公至延津、文醜至大破之斬醜良、公還軍官渡紹進保陽武，皆官渡戰事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-wudiji-shao-lianying-hezhan",
+          "source": "a04-001",
+          "paragraph": 15,
+          "from": "八月，紹連營稍前",
+          "through": "合戰不利。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "quote": "八月，紹連營稍前",
+          "reason": "八月紹連營依沙塠為屯、公分營相當合戰不利，皆紹、公事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-hanjinchunqiu-xuyou-shuo-shao",
+          "source": "a04-001",
+          "paragraph": 15,
+          "from": "羽鑿齒漢晉春秋曰",
+          "through": "傷者十二三。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "quote": "羽鑿齒漢晉春秋曰",
+          "reason": "羽鑿齒漢晉春秋曰許攸說紹分軍迎天子、紹不從，皆許攸、紹事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-songzhi-weijun-shao",
+          "source": "a04-001",
+          "paragraph": 15,
+          "from": "臣松之以為魏武初",
+          "through": "繇馬為安在哉？",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "quote": "臣松之以為魏武初",
+          "reason": "臣松之以為魏武初起兵衆寡、紹衆十餘萬相持、鍾繇送馬二千匹，松之辨兵數，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-wudiji-shao-jin-linguan",
+          "source": "a04-001",
+          "paragraph": 15,
+          "from": "紹復進臨官渡，起",
+          "through": "皆斬之。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "quote": "紹復進臨官渡，起",
+          "reason": "紹復進臨官渡起土山地道、公糧少欲還許荀彧勸、孫策謀襲許未發被殺、劉辟叛應紹、徐晃史渙邀擊運穀車，皆紹、彧、策、辟事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-caomanzhuan-xuyou-laiben",
+          "source": "a04-001",
+          "paragraph": 15,
+          "from": "曹瞞傳曰：公聞攸",
+          "through": "虜其衆。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "quote": "曹瞞傳曰：公聞攸",
+          "reason": "曹瞞傳曰許攸來奔說襲烏巢、大破瓊等斬之、郃覽來降紹衆大潰，皆許攸、淳于瓊事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-xiandi-qiju-shao-ni",
+          "source": "a04-001",
+          "paragraph": 15,
+          "from": "獻帝起居注曰：公",
+          "through": "皆焚之。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "quote": "獻帝起居注曰：公",
+          "reason": "獻帝起居注曰公上言紹立劉虞刻金璽擅鑄印、官渡大破斬首七萬餘級，皆紹事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-weishichunqiu-po-shao-tianwen",
+          "source": "a04-001",
+          "paragraph": 15,
+          "from": "魏氏春秋曰：公云",
+          "through": "天下莫敵矣。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "quote": "魏氏春秋曰：公云",
+          "reason": "魏氏春秋曰公破紹天下莫敵、桓帝時黃星見殷馗言真人起梁沛，皆讖緯事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-wudiji-jiben-fan-xu",
+          "source": "a04-001",
+          "paragraph": 38,
+          "from": "二十三年春正月，",
+          "through": "南援劉備。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "quote": "二十三年春正月，",
+          "reason": "二十三年春正月吉本耿紀韋晃等反攻許燒王必營、魏武故事載令曰領長史王必忠能勤事、邈穆禕慷慨欲挾天子攻魏南援劉備，皆吉本、王必事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-wudiji-wenran-shao-men-gong-bi",
+          "source": "a04-001",
+          "paragraph": 38,
+          "from": "文然等率雜人及家",
+          "through": "必竟以創死。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "quote": "文然等率雜人及家",
+          "reason": "文然等率雜人夜燒門攻必、禕遣人內應射必中肩、必走投禕夜喚德禕、扶必奔南城衆散必竟以創死，皆文然、王必事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-xiandichunqiu-ji-huang-beizhan",
+          "source": "a04-001",
+          "paragraph": 38,
+          "from": "獻帝春秋曰：收紀",
+          "through": "以至於死。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "quote": "獻帝春秋曰：收紀",
+          "reason": "獻帝春秋曰收紀晃等將斬之、紀呼魏王名恨為羣兒所誤、晃頓首搏頰以至於死，皆紀、晃事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-shanyangong-zaiji-wangbi-si",
+          "source": "a04-001",
+          "paragraph": 38,
+          "from": "山陽公載記曰：王",
+          "through": "皆殺之。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "quote": "山陽公載記曰：王",
+          "reason": "山陽公載記曰王聞王必死盛怒召漢百官詣鄴、以救火不救火分左右皆殺之，皆王必死後事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-wudiji-caohong-po-wulan",
+          "source": "a04-001",
+          "paragraph": 38,
+          "from": "曹洪破吳蘭，斬其",
+          "through": "彰討破之。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "quote": "曹洪破吳蘭，斬其",
+          "reason": "曹洪破吳蘭斬任夔、三月張飛馬超走漢中陰平氐強端斬吳蘭傳首、夏四月代郡上谷烏丸叛遣彰討破之，皆曹洪、張飛、馬超、烏丸事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-weishu-zai-wangling",
+          "source": "a04-001",
+          "paragraph": 38,
+          "from": "魏書載王令曰：「",
+          "through": "使足相容。」",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "quote": "魏書載王令曰：「",
+          "reason": "魏書載王令曰去冬疫癘民凋傷廩食終身、六月令曰古之葬者必居瘠薄壽陵陪陵，皆王令事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-wudiji-qiuqi-zhixi-zheng-bei",
+          "source": "a04-001",
+          "paragraph": 38,
+          "from": "秋七月，治兵，遂",
+          "through": "劫略吏民，保宛。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "quote": "秋七月，治兵，遂",
+          "reason": "秋七月治兵遂西征劉備、九月至長安、冬十月宛守將侯音等反執南陽太守劫略吏民保宛，皆西征、侯音事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-wudiji-ren-tu-wan-zhan-yin",
+          "source": "a04-001",
+          "paragraph": 39,
+          "from": "二十四年春正月，",
+          "through": "仁屠宛，斬音。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "quote": "二十四年春正月，",
+          "reason": "二十四年春正月仁屠宛斬音，曹仁、侯音事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-caomanzhuan-houyin-lianhe",
+          "source": "a04-001",
+          "paragraph": 39,
+          "from": "曹瞞傳曰：是時南",
+          "through": "至，共滅之。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "quote": "曹瞞傳曰：是時南",
+          "reason": "曹瞞傳曰南陽間苦繇役音執太守與吏民共反與關羽連和、宗子卿往說音，侯音、宗子卿事，關羽僅與關羽連和一語順帶。"
+        },
+        {
+          "id": "guanyu-excl-wudiji-xiahouyuan-zhan-yangping",
+          "source": "a04-001",
+          "paragraph": 39,
+          "from": "夏侯淵與劉備戰於",
+          "through": "備因險拒守。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "quote": "夏侯淵與劉備戰於",
+          "reason": "夏侯淵與劉備戰於陽平為備所殺、三月王自長安出斜谷軍遮要臨漢中遂至陽平備因險拒守，皆夏侯淵、劉備事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-jiuzhouchunqiu-jile",
+          "source": "a04-001",
+          "paragraph": 39,
+          "from": "九州春秋曰：時王",
+          "through": "知王欲還也。」",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "quote": "九州春秋曰：時王",
+          "reason": "九州春秋曰時王欲還出令曰雞肋、楊脩解雞肋知王欲還，皆楊脩事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-wudiji-yin-jun-huan-changan",
+          "source": "a04-001",
+          "paragraph": 39,
+          "from": "夏五月，引軍還長",
+          "through": "以夫人卞氏為王后。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "quote": "夏五月，引軍還長",
+          "reason": "夏五月引軍還長安、秋七月以夫人卞氏為王后，皆王事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-wudiji-xuhuang-jiu-zhi",
+          "source": "a04-001",
+          "paragraph": 39,
+          "from": "使徐晃救之。九月",
+          "through": "魏諷反免。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "quote": "使徐晃救之。九月",
+          "reason": "使徐晃救之、九月相國鍾繇坐西曹掾魏諷反免，皆徐晃、鍾繇、魏諷事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-shiyu-weifeng-fan",
+          "source": "a04-001",
+          "paragraph": 39,
+          "from": "世語曰：諷字子京",
+          "through": "未詳。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "quote": "世語曰：諷字子京",
+          "reason": "世語曰諷字子京沛人有惑衆才傾動鄴都、諷潛結徒黨謀襲鄴未及期告太子誅諷坐死者數十人，皆魏諷事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-wudiji-jun-huan-luoyang",
+          "source": "a04-001",
+          "paragraph": 39,
+          "from": "冬十月，軍還洛陽",
+          "through": "軍還洛陽。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "quote": "冬十月，軍還洛陽",
+          "reason": "冬十月軍還洛陽，王事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-weilue-quan-shangshu-chengchen",
+          "source": "a04-001",
+          "paragraph": 39,
+          "from": "魏略曰：孫權上書",
+          "through": "無所與讓也。」",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "quote": "魏略曰：孫權上書",
+          "reason": "魏略曰孫權上書稱臣稱說天命、王以權書示外、陳羣桓階奏漢統數絕歷數已終，皆孫權稱臣事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-weishichunqiu-xiahoudun-quanjin",
+          "source": "a04-001",
+          "paragraph": 39,
+          "from": "魏氏春秋曰：夏侯",
+          "through": "發病卒。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "quote": "魏氏春秋曰：夏侯",
+          "reason": "魏氏春秋曰夏侯惇謂王天下咸知漢祚已盡應天順民、王從之及至王薨惇追恨前言發病卒，皆夏侯惇事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-sunsheng-ping-xiahoudun",
+          "source": "a04-001",
+          "paragraph": 39,
+          "from": "孫盛評曰：夏侯惇",
+          "through": "世語為妄矣。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書一·武帝紀》",
+          "quote": "孫盛評曰：夏侯惇",
+          "reason": "孫盛評曰夏侯惇恥為漢官求受魏印、桓階方惇有義直之節、考其傳記世語為妄矣，皆夏侯惇、桓階事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-mingdiji-budugen-jiang",
+          "source": "a04-003",
+          "paragraph": 18,
+          "from": "冬十月，步度根部",
+          "through": "朗引軍還。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書三·明帝紀》",
+          "quote": "冬十月，步度根部",
+          "reason": "冬十月步度根部落大人戴胡阿狼泥等詣并州降、朗引軍還，皆步度根、秦朗事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-weishichunqiu-lang-ziyuanming",
+          "source": "a04-003",
+          "paragraph": 18,
+          "from": "魏氏春秋曰：朗字",
+          "through": "朗字元明，新興人。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書三·明帝紀》",
+          "quote": "魏氏春秋曰：朗字",
+          "reason": "魏氏春秋曰朗字元明新興人，秦朗字里事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-xiandizhuan-yilu-shu-qi",
+          "source": "a04-003",
+          "paragraph": 18,
+          "from": "獻帝傳曰：朗父名",
+          "through": "其前妻杜氏留下邳。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書三·明帝紀》",
+          "quote": "獻帝傳曰：朗父名",
+          "reason": "獻帝傳曰朗父名宜祿為呂布使詣袁術、術妻以漢宗室女、其前妻杜氏留下邳，皆宜祿事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-xiandizhuan-yilu-guijiang-feisha",
+          "source": "a04-003",
+          "paragraph": 18,
+          "from": "宜祿歸降，以為銍",
+          "through": "豈有人愛假子如孤者乎？」",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書三·明帝紀》",
+          "quote": "宜祿歸降，以為銍",
+          "reason": "宜祿歸降以為銍長、劉備走小沛張飛隨之過謂宜祿、宜祿從之數里悔欲還飛殺之、朗隨母氏畜于公宮太祖甚愛之，皆宜祿、張飛、秦朗事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-weilue-lang-youlao",
+          "source": "a04-003",
+          "paragraph": 18,
+          "from": "魏略曰：朗游遨諸",
+          "through": "富均公侯。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書三·明帝紀》",
+          "quote": "魏略曰：朗游遨諸",
+          "reason": "魏略曰朗游遨諸侯間歷武文之世而無尤、明帝即位授以內官為驍騎將軍、明帝喜發舉朗終不能諫止、帝親愛賞賜為起大第富均公侯，皆秦朗事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-shiyu-langzi-xiu-guig",
+          "source": "a04-003",
+          "paragraph": 18,
+          "from": "世語曰：朗子秀，",
+          "through": "而況下斯者乎？",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書三·明帝紀》",
+          "quote": "世語曰：朗子秀，",
+          "reason": "世語曰朗子秀勁厲能直言為晉武帝博士、魏略以朗與孔桂俱在佞倖篇、桂字叔林便辟曉博弈蹹鞠太祖愛之，皆朗子秀、孔桂事，無關羽。"
         }
       ],
       "unresolved": []
