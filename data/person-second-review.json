@@ -258437,9 +258437,11 @@
           "work": "sanguozhi",
           "source": "a04-036",
           "paragraph": 19,
-          "term": "關羽",
-          "quote": "忠之名望，素非關、馬之倫也",
-          "reason": "本段主角為黃忠（定軍山斬夏侯淵、拜後將軍事），關羽僅在諸葛亮論忠名望素非關馬之倫、及與羽等齊位處作比較與並列，無關羽獨立事蹟，不另錄。"
+          "quote": "黃忠字漢升，南陽人也。",
+          "reason": "本段主角為黃忠（定軍山斬夏侯淵、拜後將軍事），關羽僅在諸葛亮論忠名望素非關馬之倫、及與羽等齊位處作比較與並列，無關羽獨立事蹟，不另錄。",
+          "from": "黃忠字漢升，南陽人也。",
+          "through": "子叙，早沒，無後。",
+          "citation": "《三國志·蜀書六·關張馬黃趙傳·黃忠傳》"
         },
         {
           "id": "guanyu-excl-zhangfei-zhuan-dangqu-po-zhanghe",
@@ -258523,27 +258525,33 @@
           "work": "sanguozhi",
           "source": "a04-036",
           "paragraph": 18,
-          "term": "關羽",
           "quote": "黃忠傳",
-          "reason": "本段僅為黃忠傳篇目題名，主角為黃忠，關羽未出現，不另錄。"
+          "reason": "本段僅為黃忠傳篇目題名，主角為黃忠，關羽未出現，不另錄。",
+          "from": "黃忠傳",
+          "through": "黃忠傳",
+          "citation": "《三國志·蜀書六·關張馬黃趙傳·黃忠傳》"
         },
         {
           "id": "guanyu-excl-zhaoyun-zhuan-timu",
           "work": "sanguozhi",
           "source": "a04-036",
           "paragraph": 20,
-          "term": "關羽",
           "quote": "趙雲傳",
-          "reason": "本段僅為趙雲傳篇目題名，主角為趙雲，關羽未出現，不另錄。"
+          "reason": "本段僅為趙雲傳篇目題名，主角為趙雲，關羽未出現，不另錄。",
+          "from": "趙雲傳",
+          "through": "趙雲傳",
+          "citation": "《三國志·蜀書六·關張馬黃趙傳·趙雲傳》"
         },
         {
           "id": "guanyu-excl-zhaoyun-zhuan-zilong-changshan",
           "work": "sanguozhi",
           "source": "a04-036",
           "paragraph": 21,
-          "term": "關羽",
-          "quote": "趙雲字子龍，常山真定人也",
-          "reason": "本段主角為趙雲（常山真定人，本屬公孫瓚，後隨先主，長阪懷抱後主、截江留後主等事），關羽未出現，不另錄。"
+          "quote": "趙雲字子龍，常山真定人也。",
+          "reason": "本段主角為趙雲（常山真定人，本屬公孫瓚，後隨先主，長阪懷抱後主、截江留後主等事），關羽未出現，不另錄。",
+          "from": "趙雲字子龍，常山真定人也。",
+          "through": "雲與張飛勒兵截江，乃得後主還。",
+          "citation": "《三國志·蜀書六·關張馬黃趙傳·趙雲傳》"
         },
         {
           "id": "guanyu-excl-zhaoyun-zhuan-yizhou-hanzhong",
