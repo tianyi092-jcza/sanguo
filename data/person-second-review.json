@@ -256183,18 +256183,22 @@
           "work": "jinshu",
           "source": "a05-002",
           "paragraph": 21,
-          "term": "諸葛瞻",
-          "quote": "破蜀將諸葛瞻於緜竹，斬瞻，傳首。",
-          "reason": "與已錄 a05-002-ahcb:51（《晉書·卷二·文帝紀》四庫本同段）同文異本重出，不重錄。"
+          "quote": "十一月，鄧艾帥萬餘人自陰平踰絕險至江由，破蜀將諸葛瞻於緜竹，斬瞻，傳首。",
+          "reason": "與已錄 a05-002-ahcb:51（《晉書·卷二·文帝紀》四庫本同段）同文異本重出，不重錄。",
+          "from": "十一月，鄧艾帥萬餘人自陰平踰絕險至江由，破蜀將諸葛瞻於緜竹，斬瞻，傳首。",
+          "through": "十一月，鄧艾帥萬餘人自陰平踰絕險至江由，破蜀將諸葛瞻於緜竹，斬瞻，傳首。",
+          "citation": "《晉書·卷二·文帝紀》"
         },
         {
           "id": "zhugezhan-excl-murongzhen-yinyu",
           "work": "jinshu",
           "source": "a05-128-ahcb",
           "paragraph": 12,
-          "term": "諸葛瞻",
-          "quote": "諸葛瞻不據束馬之嶮，卒擒于鄧艾。",
-          "reason": "後世慕容鎮議事引古為喻，借緜竹舊事作反例，無關於瞻的新史實，不作本人史實錄入。"
+          "quote": "慕容鎮曰：「若如聖旨，必須平原用馬爲便，",
+          "reason": "後世慕容鎮議事引古為喻，借緜竹舊事作反例，無關於瞻的新史實，不作本人史實錄入。",
+          "from": "慕容鎮曰：「若如聖旨，必須平原用馬爲便，",
+          "through": "臣以爲天時不如地利，阻守大峴，策之上也。」",
+          "citation": "《晉書·卷一百二十八·載記第二十八·慕容超載記》"
         },
         {
           "id": "zhugezhan-excl-changxu-shundai-tiji",
@@ -256688,6 +256692,116 @@
           "citation": "《三國志·蜀書十五·宗預傳》",
           "quote": "廖化過預，欲與預共詣瞻許。",
           "reason": "廖化過預欲與預共詣瞻許、預曰吾等年踰七十所竊已過但少一死耳何求於年少輩而屑屑造門遂不往，皆預、化事；為「時都護諸葛瞻初統朝事」之續句，瞻部分已立摘錄。"
+        },
+        {
+          "id": "zhugezhan-excl-wendi-jinluo-xiangguo",
+          "source": "a05-002-ahcb",
+          "paragraph": 51,
+          "from": "進軍雒縣，劉禪降。",
+          "through": "會潛謀叛逆，因密使譖艾。",
+          "work": "jinshu",
+          "citation": "《晉書·卷二·文帝紀》",
+          "quote": "進軍雒縣，劉禪降。",
+          "reason": "進軍雒縣、劉禪降、晉公以相國總百揆、上節傳、表鄧艾為太尉鍾會為司徒及會潛謀譖艾事，無瞻新史實。"
+        },
+        {
+          "id": "zhugezhan-excl-zhengchong-quanjin",
+          "source": "a05-002",
+          "paragraph": 21,
+          "from": "公卿將校皆詣府喻旨，帝以禮辭讓。",
+          "through": "帝乃受命。",
+          "work": "jinshu",
+          "citation": "《晉書·卷二·文帝紀》",
+          "quote": "公卿將校皆詣府喻旨，帝以禮辭讓。",
+          "reason": "公卿將校詣府喻旨、司空鄭沖率羣官勸進司馬昭長引及帝乃受命事，無瞻提及。"
+        },
+        {
+          "id": "zhugezhan-excl-wendi-jinluo-xiangguo-yiben",
+          "source": "a05-002",
+          "paragraph": 21,
+          "from": "進軍雒縣，劉禪降。",
+          "through": "會潛謀叛逆，因密使譖艾。",
+          "work": "jinshu",
+          "citation": "《晉書·卷二·文帝紀》",
+          "quote": "進軍雒縣，劉禪降。",
+          "reason": "進軍雒縣、劉禪降、晉公總百揆、表鄧艾為太尉鍾會為司徒及會潛謀譖艾事，與 a05-002-ahcb:51 同文異本重出，無瞻新史實。"
+        },
+        {
+          "id": "zhugezhan-excl-chenshou-zaonian-fu",
+          "source": "a05-082-ahcb",
+          "paragraph": 0,
+          "from": "陳壽字承祚，巴西安漢人也。",
+          "through": "壽父亦坐被髡，",
+          "work": "jinshu",
+          "citation": "《晉書·卷八十二·陳壽傳》",
+          "quote": "陳壽字承祚，巴西安漢人也。",
+          "reason": "陳壽字承祚早年、師事譙周、黃皓專權、父喪、壽父為馬謖參軍坐被髡事，提及者為諸葛亮（父），非瞻；末句止於逗號，句之收束在後摘錄「諸葛瞻又輕壽」句內。"
+        },
+        {
+          "id": "zhugezhan-excl-chenshou-yizhe-shaozhi",
+          "source": "a05-082-ahcb",
+          "paragraph": 0,
+          "from": "議者以此少之。",
+          "through": "議者以此少之。",
+          "work": "jinshu",
+          "citation": "《晉書·卷八十二·陳壽傳》",
+          "quote": "議者以此少之。",
+          "reason": "議者以此少之，議者評壽輕亮之事，非瞻史實。"
+        },
+        {
+          "id": "zhugezhan-excl-chao-gongsun-rukou-yishi",
+          "source": "a05-128-ahcb",
+          "paragraph": 12,
+          "from": "又遣公孫歸等率騎三千入寇濟南，執太守趙元，略男女千餘人而去。",
+          "through": "超引見群臣于東陽殿，議距王師。",
+          "work": "jinshu",
+          "citation": "《晉書·卷一百二十八·載記第二十八·慕容超載記》",
+          "quote": "又遣公孫歸等率騎三千入寇濟南，執太守趙元，略男女千餘人而去。",
+          "reason": "公孫歸入寇濟南、劉裕將討、超引見群臣于東陽殿議距王師事，無瞻提及。"
+        },
+        {
+          "id": "zhugezhan-excl-wulou-sance",
+          "source": "a05-128-ahcb",
+          "paragraph": 12,
+          "from": "公孫五樓曰：「吳兵輕果，所利在戰，初鋒勇銳，不可爭也。",
+          "through": "縱賊入峴，出城逆戰，下策也。」",
+          "work": "jinshu",
+          "citation": "《晉書·卷一百二十八·載記第二十八·慕容超載記》",
+          "quote": "公孫五樓曰：「吳兵輕果，所利在戰，初鋒勇銳，不可爭也。",
+          "reason": "公孫五樓三策長引（據大峴、堅壁清野、縱賊入峴），無瞻提及。"
+        },
+        {
+          "id": "zhugezhan-excl-chao-ju-wuzhou-qiang",
+          "source": "a05-128-ahcb",
+          "paragraph": 12,
+          "from": "超曰：「京都殷盛，戶口眾多，非可一時入守。",
+          "through": "徐以精騎踐之，此成擒也。」",
+          "work": "jinshu",
+          "citation": "《晉書·卷一百二十八·載記第二十八·慕容超載記》",
+          "quote": "超曰：「京都殷盛，戶口眾多，非可一時入守。",
+          "reason": "慕容超言京都殷盛、據五州之強縱令過峴精騎踐之言，無瞻提及。"
+        },
+        {
+          "id": "zhugezhan-excl-helailu-kujian",
+          "source": "a05-128-ahcb",
+          "paragraph": 12,
+          "from": "賀賴盧苦諫，不從，",
+          "through": "退謂五樓曰：「上不用吾計，亡無日矣。」",
+          "work": "jinshu",
+          "citation": "《晉書·卷一百二十八·載記第二十八·慕容超載記》",
+          "quote": "賀賴盧苦諫，不從，",
+          "reason": "賀賴盧苦諫不從、退謂五樓上不用吾計亡無日矣言，無瞻提及。"
+        },
+        {
+          "id": "zhugezhan-excl-zhen-chu-chao-nu-xia-yu",
+          "source": "a05-128-ahcb",
+          "paragraph": 12,
+          "from": "超不從。",
+          "through": "修城隍，簡士馬，畜銳以待之。",
+          "work": "jinshu",
+          "citation": "《晉書·卷一百二十八·載記第二十八·慕容超載記》",
+          "quote": "超不從。",
+          "reason": "超不從、鎮出謂韓𧨳主上酷似劉璋言、超怒收鎮下獄、攝莒梁父二戍修城隍簡士馬事，無瞻新史實。"
         }
       ],
       "unresolved": []
