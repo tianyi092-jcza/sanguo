@@ -257583,9 +257583,11 @@
           "work": "houhanshu",
           "source": "a03-075",
           "paragraph": 11,
-          "term": "關羽",
-          "quote": "孫權破關羽，取荊州",
-          "reason": "本段主角為劉璋（劉焉傳所附），關羽僅順帶一語；荊州敗亡事實將由本傳及吳書正錄覆蓋，本段無關於羽的新史實，不另錄。"
+          "quote": "蜀志曰：「先主遷",
+          "reason": "本段主角為劉璋（劉焉傳所附），關羽僅順帶一語；荊州敗亡事實將由本傳及吳書正錄覆蓋，本段無關於羽的新史實，不另錄。",
+          "from": "蜀志曰：「先主遷",
+          "through": "孫權破關羽，取荊州，以璋為益州牧，留住秭歸。」",
+          "citation": "《後漢書·劉焉傳》"
         },
         {
           "id": "guanyu-excl-huzhao-sunlang-nanfu-shundai",
@@ -258135,6 +258137,61 @@
           "term": "關羽",
           "quote": "七年卒，追謚順平侯。",
           "reason": "本段為趙雲傳結尾，承前段趙雲入蜀、漢水退曹、箕谷斷後等事；「七年」指建興七年趙雲卒、追謚順平侯，關羽未出現，不另錄。"
+        },
+        {
+          "id": "guanyu-excl-yanliang-baima-jushou-linxing",
+          "source": "a03-074",
+          "paragraph": 34,
+          "from": "乃先遣顏良攻曹操",
+          "through": "六國悖惑，侵弱周室，終為秦所併也。",
+          "work": "houhanshu",
+          "citation": "《後漢書·袁紹傳》",
+          "quote": "乃先遣顏良攻曹操",
+          "reason": "顏良攻白馬、袁紹引兵至黎陽、沮授臨行散資財與弟宗論曹，皆紹、授事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-shao-duhe-jushou-tanhe",
+          "source": "a03-074",
+          "paragraph": 34,
+          "from": "紹乃度河，壁延津南。",
+          "through": "遂以疾退，紹不許而意恨之，復省其所部，并屬郭圖。",
+          "work": "houhanshu",
+          "citation": "《後漢書·袁紹傳》",
+          "quote": "紹乃度河，壁延津南。",
+          "reason": "紹度河壁延津、沮授歎息、疾退見恨、省部屬郭圖，皆紹、授事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-ahcb-yuanshao-baima",
+          "source": "a03-074-ahcb",
+          "paragraph": 33,
+          "from": "乃先遣顏良攻曹操",
+          "through": "遂以疾退，紹不許而意恨之，復省其所部，并屬郭圖。",
+          "work": "houhanshu",
+          "citation": "《後漢書·袁紹傳》",
+          "quote": "乃先遣顏良攻曹操",
+          "reason": "四庫本此段與 sidneyluo 本 a03-074:34 同文，僅「為／爲」異體字四處不同；白馬斬顏良已錄於 sidneyluo 本摘錄 guanyu-houhanshu-baima-zhan-yanliang，不重複摘錄；其餘皆紹、授事，亦與羽無關。"
+        },
+        {
+          "id": "guanyu-excl-liuzhang-huizhang-chujiang",
+          "source": "a03-075",
+          "paragraph": 11,
+          "from": "備自江陵馳至涪城",
+          "through": "歸其財寶，後以病卒。",
+          "work": "houhanshu",
+          "citation": "《後漢書·劉焉傳》",
+          "quote": "備自江陵馳至涪城",
+          "reason": "備自江陵馳至涪城與璋會、張松勸襲璋、肅白璋斬松、備還兵擊璋、圍成都璋出降、遷璋於公安病卒，皆劉璋事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-ahcb-liuzhang-huizhang",
+          "source": "a03-075-ahcb",
+          "paragraph": 10,
+          "from": "備自江陵馳至涪城",
+          "through": "孫權破關羽，取荊州，以璋爲益州牧，留住秭歸。」",
+          "work": "houhanshu",
+          "citation": "《後漢書·劉焉傳》",
+          "quote": "備自江陵馳至涪城",
+          "reason": "四庫本此段與 sidneyluo 本 a03-075:11 同文，僅「為／爲」異體字二處不同；以 sidneyluo 本為準，不重複摘錄；全段劉璋事，關羽僅末注順帶一語。"
         }
       ],
       "unresolved": []
