@@ -258013,6 +258013,15 @@
           "from": "關羽責\n之曰",
           "through": "安知此不為福也\n",
           "citation": "《華陽國志》卷六·四部叢刊本"
+        },
+        {
+          "id": "guanyu-hygz-keshu-banci",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 12,
+          "from": "賜諸葛亮法正關羽張飛金五百斤",
+          "through": "其餘各有差",
+          "citation": "《華陽國志》卷六·四部叢刊本"
         }
       ],
       "exclusions": [
@@ -261711,6 +261720,182 @@
           "through": "言新據",
           "citation": "《華陽國志》卷六·四部叢刊本",
           "reason": "此段末為諸葛孔明母兄在呉可令相并、主簿殷觀曰若為呉先驅大事去矣、今但可讃之言新據事，皆與關羽無關，不另錄。末句跨段界，續於下段「諸郡未可以動彼必不越我而」。"
+        },
+        {
+          "id": "guanyu-excl-xianzhu-bao-sunquan-cheji",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 12,
+          "quote": "諸郡未可以動彼必不越我而有蜀也先主乃報曰",
+          "reason": "先主報孫權及權輟計遷觀別駕：主角為先主、孫權，關羽未涉。首句「諸郡未可以動，彼必不越我而有蜀也」為 a06-006:11 末「言新據」句之後半，跨段截句，併入本塊排除。",
+          "from": "諸郡未可以動彼必不越我而有蜀也先主乃報曰",
+          "through": "權果輟\n計遷觀别駕",
+          "citation": "《華陽國志》卷六·四部叢刊本"
+        },
+        {
+          "id": "guanyu-excl-fazheng-ying-xianzhu-ru-shu",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 12,
+          "quote": "十六年益州牧劉璋遣法正迎遂西\n入益州",
+          "reason": "十六年劉璋遣法正迎先主入益州：主角為劉璋、法正、先主，關羽未涉。",
+          "from": "十六年益州牧劉璋遣法正迎遂西\n入益州",
+          "through": "十六年益州牧劉璋遣法正迎遂西\n入益州",
+          "citation": "《華陽國志》卷六·四部叢刊本"
+        },
+        {
+          "id": "guanyu-excl-keshu-zhijiuban-ci-jiangshi",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 12,
+          "quote": "建安十九年先主克蜀蜀中豐冨盛",
+          "reason": "建安十九年先主克蜀，置酒大㑹，取城中金銀頒賜將士、還其糓帛：先主克蜀後犒賞全軍之事，關羽未單獨見於此句；其所受頒賜另立摘錄 guanyu-hygz-keshu-banci。",
+          "from": "建安十九年先主克蜀蜀中豐冨盛",
+          "through": "金銀頒賜將士還其糓\n帛",
+          "citation": "《華陽國志》卷六·四部叢刊本"
+        },
+        {
+          "id": "guanyu-excl-liangzheng-bai-guan",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 12,
+          "quote": "以亮爲軍師將軍署左將\n軍府事",
+          "reason": "以亮為軍師將軍、正為楊武將軍蜀郡太守：諸葛亮、法正拜官，關羽未涉；關羽督荊州事已由舊摘 guanyu-hygz-du-jingzhou-shi 專錄。",
+          "from": "以亮爲軍師將軍署左將\n軍府事",
+          "through": "正楊武將軍蜀郡太守",
+          "citation": "《華陽國志》卷六·四部叢刊本"
+        },
+        {
+          "id": "guanyu-excl-machao-xujing-fazheng-shuo",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 12,
+          "quote": "馬超平西將軍不用許靖",
+          "reason": "馬超拜平西將軍、不用許靖及法正論許靖：主角為馬超、許靖、法正，關羽未涉。末句「人將謂」止於段界，句之後半在 a06-006:13「公輕士乃以爲長史」，段界截句。",
+          "from": "馬超平西將軍不用許靖",
+          "through": "人將謂",
+          "citation": "《華陽國志》卷六·四部叢刊本"
+        },
+        {
+          "id": "guanyu-excl-fazheng-quan-huan-sunfuren",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 14,
+          "quote": "宐啓主公亮曰公之在公安也",
+          "reason": "法正勸亮啓主公還孫夫人（亮論公安形勢）：主角為法正、諸葛亮、孫夫人，關羽未涉。",
+          "from": "宐啓主公亮曰公之在公安也",
+          "through": "如何禁法使不得行其志\n也",
+          "citation": "《華陽國志》卷六·四部叢刊本"
+        },
+        {
+          "id": "guanyu-excl-sunfuren-huan-wu",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 14,
+          "quote": "孫夫人才捷剛猛有諸兄風",
+          "reason": "孫夫人才捷剛猛、正勸先主還之：主角為孫夫人、法正，關羽未涉。",
+          "from": "孫夫人才捷剛猛有諸兄風",
+          "through": "正勸先主還之",
+          "citation": "《華陽國志》卷六·四部叢刊本"
+        },
+        {
+          "id": "guanyu-excl-sunquan-suo-jingzhou-lumeng-xiduo",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 14,
+          "quote": "二十\n年孫權使使報先主欲得荆州",
+          "reason": "二十年孫權索荊州、先主報以圖涼州、呂蒙襲奪長沙零陵桂陽三郡：主角為孫權、先主、呂蒙，關羽未涉；關羽入益陽事已由舊摘 guanyu-hygz-yiyang-fen-jingzhou 專錄。",
+          "from": "二十\n年孫權使使報先主欲得荆州",
+          "through": "孫權怒遣吕蒙襲奪長沙零\n陵桂陽三郡",
+          "citation": "《華陽國志》卷六·四部叢刊本"
+        },
+        {
+          "id": "guanyu-excl-yin-jun-huan-jiangxia",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 14,
+          "quote": "引軍還江夏以",
+          "reason": "「引軍還江夏以」六字為段界截句之殘句，句之後半在 a06-006:15（「權爲護軍迎魯魯……」），本段無法立整句，整塊排除。",
+          "from": "引軍還江夏以",
+          "through": "引軍還江夏以",
+          "citation": "《華陽國志》卷六·四部叢刊本"
+        },
+        {
+          "id": "guanyu-excl-huangzhong-feng-jue-wei",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 18,
+          "quote": "悅先主曰吾自解之",
+          "reason": "「悅，先主曰：吾自解之」為 a06-006:17 末黃忠封爵句之後半（「關遥聞之，恐必不悅」），跨段截句，併入本塊排除；主角為黃忠、先主，關羽未涉。",
+          "from": "悅先主曰吾自解之",
+          "through": "悅先主曰吾自解之",
+          "citation": "《華陽國志》卷六·四部叢刊本"
+        },
+        {
+          "id": "guanyu-excl-guagu-liaodu-shou",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 18,
+          "quote": "羽臂嘗中毒矢每",
+          "reason": "「羽臂嘗中毒矢，每」為刮骨療毒句之首半，句之後半在 a06-006:19（「天隂疼痛……」），段界截句；刮骨事本傳已有 guanyu-ben-zhuan-guagu-liaodu 專錄。a06-006:19 單字「羽」提及未入向量覆蓋集，留待專輪。",
+          "from": "羽臂嘗中毒矢每",
+          "through": "羽臂嘗中毒矢每",
+          "citation": "《華陽國志》卷六·四部叢刊本"
+        },
+        {
+          "id": "guanyu-excl-xianzhu-jidi-bai-guan",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 22,
+          "quote": "夏四月丙午先主即帝位大赦攺元章武",
+          "reason": "章武元年夏四月先主即帝位、大赦改元及拜諸葛亮、許靖、張飛、馬超、吳懿、魏延、李嚴、馬良、楊儀、何宗：主角為先主及諸臣，關羽（已卒於建安二十四年）未涉。",
+          "from": "夏四月丙午先主即帝位大赦攺元章武",
+          "through": "立宗廟祫祭髙皇帝世\n祖光武皇帝",
+          "citation": "《華陽國志》卷六·四部叢刊本"
+        },
+        {
+          "id": "guanyu-excl-li-huanghou-taizi",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 22,
+          "quote": "五月辛巳立皇后呉氏呉懿妹劉璋\n兄瑁妻也子禪爲皇太子",
+          "reason": "五月立皇后吳氏、子禪為皇太子：主角為先主、吳氏、劉禪，關羽未涉。",
+          "from": "五月辛巳立皇后呉氏呉懿妹劉璋\n兄瑁妻也子禪爲皇太子",
+          "through": "五月辛巳立皇后呉氏呉懿妹劉璋\n兄瑁妻也子禪爲皇太子",
+          "citation": "《華陽國志》卷六·四部叢刊本"
+        },
+        {
+          "id": "guanyu-excl-li-lu-wang-liang-wang",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 22,
+          "quote": "六月立子永爲魯王理\n爲梁王",
+          "reason": "六月立子永為魯王、理為梁王：主角為先主諸子，關羽未涉。",
+          "from": "六月立子永爲魯王理\n爲梁王",
+          "through": "六月立子永爲魯王理\n爲梁王",
+          "citation": "《華陽國志》卷六·四部叢刊本"
+        },
+        {
+          "id": "guanyu-excl-zhangfei-bei-sha",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 22,
+          "quote": "飛帳下將張達范疆殺飛持其首\n奔呉",
+          "reason": "飛帳下將張達、范疆殺飛，持其首奔吳：主角為張飛，關羽未涉；先主東征復關羽之恥已由舊摘 guanyu-hygz-dongzheng-fu-chou 專錄。",
+          "from": "飛帳下將張達范疆殺飛持其首\n奔呉",
+          "through": "飛帳下將張達范疆殺飛持其首\n奔呉",
+          "citation": "《華陽國志》卷六·四部叢刊本"
+        },
+        {
+          "id": "guanyu-excl-feiyu-binglun-qian",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 22,
+          "quote": "初飛羽勇冠三國俱稱萬人之敵",
+          "reason": "「初，飛、羽勇冠三國，俱稱萬人之敵，羽善待小人」為飛羽並論句之前半，句之後半在 a06-006:23（「而驕士大夫飛愛敬君子而不䘏小人是，是以皆敗……」），段界截句；本傳 a04-036:12 已整段排除（張飛傳主體）。a06-006:23 單字「羽」提及未入向量覆蓋集，留待專輪。",
+          "from": "初飛羽勇冠三國俱稱萬人之敵",
+          "through": "羽善待小人",
+          "citation": "《華陽國志》卷六·四部叢刊本"
         }
       ],
       "unresolved": []
