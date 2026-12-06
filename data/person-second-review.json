@@ -262235,12 +262235,12 @@
         },
         {
           "id": "zhangfei-zhugeliangzhuan-buyue-yushui",
-          "work": "sanguozhi",
+          "work": "peizhu",
           "source": "a04-035",
           "paragraph": 1,
           "from": "關羽、張飛等不恱",
           "through": "羽、飛乃止。",
-          "citation": "《三國志·蜀書五·諸葛亮傳第五》"
+          "citation": "《三國志·蜀書五·諸葛亮傳第五》裴松之注引《襄陽記》"
         },
         {
           "id": "zhangfei-zhugeliangzhuan-rushu-weichengdu",
@@ -262253,12 +262253,12 @@
         },
         {
           "id": "zhangfei-yuanzi-juqi-zhuaya",
-          "work": "sanguozhi",
+          "work": "peizhu",
           "source": "a04-035",
           "paragraph": 30,
           "from": "張飛、關羽與劉備俱起",
           "through": "而武人也。",
-          "citation": "《三國志·蜀書五·諸葛亮傳第五》"
+          "citation": "《三國志·蜀書五·諸葛亮傳第五》裴松之注引《袁子》"
         },
         {
           "id": "zhangfei-guanyuzhuan-xiangli-biebu",
@@ -264020,6 +264020,83 @@
           "citation": "《三國志·蜀書二·先主傳第二》裴注引《魏書》",
           "reason": "魏書曰是時公方有急於官渡、分留諸將屯官渡、自勒精兵征備、備初謂公與大敵連不得東、候騎卒至言曹公自來、備大驚棄衆而走、曹公盡收其衆虜先主妻子并禽關羽以歸，皆魏書東征禽關羽事，無張飛提及，不摘錄；所注正文未摘錄。",
           "quote": "魏書曰：是時公方有急於官渡，乃分留諸將屯官渡，自勒精兵征備。"
+        },
+        {
+          "id": "zhangfei-excl-feizizhuan-jingai-shengping",
+          "work": "sanguozhi",
+          "source": "a04-034",
+          "paragraph": 5,
+          "from": "章武元年，納為太子妃。",
+          "through": "十五年薨，葬南陵。",
+          "citation": "《三國志·蜀書四·二主妃子傳第四》",
+          "reason": "敬哀皇后生平事：章武元年納為太子妃、建興元年立為皇后、十五年薨葬南陵，張飛僅於首句見為其父、已摘錄，餘事無張飛提及，不摘錄。",
+          "quote": "章武元年，納為太子妃。"
+        },
+        {
+          "id": "zhangfei-excl-zhugeliangzhuan-xushu-jianliang",
+          "work": "sanguozhi",
+          "source": "a04-035",
+          "paragraph": 1,
+          "from": "時先主屯新野。徐庶見先主，先主器之，謂先主曰：「諸葛孔明者，卧龍也，將軍豈願見之乎？」",
+          "through": "時先主屯新野。徐庶見先主，先主器之，謂先主曰：「諸葛孔明者，卧龍也，將軍豈願見之乎？」",
+          "citation": "《三國志·蜀書五·諸葛亮傳第五》",
+          "reason": "先主屯新野、徐庶見先主謂孔明為卧龍，皆徐庶薦亮事，無張飛提及，不摘錄。",
+          "quote": "時先主屯新野。徐庶見先主，先主器之，謂先主曰：「諸葛孔明者，卧龍也，將軍豈願見之乎？」"
+        },
+        {
+          "id": "zhangfei-excl-xiangyangji-sangu-maolu-qian",
+          "work": "peizhu",
+          "source": "a04-035",
+          "paragraph": 1,
+          "from": "襄陽記曰：劉備訪世事於司馬德操。德操曰：「儒生俗士，豈識時務？識時務者在乎俊傑。此間自有伏龍、鳳雛。」",
+          "through": "於是與亮情好日密。",
+          "citation": "《三國志·蜀書五·諸葛亮傳第五》裴松之注引《襄陽記》",
+          "reason": "襄陽記曰劉備訪世事於司馬德操、伏龍鳳雛、三顧草廬、屏人問計、隆中對、先主曰善情好日密，皆亮出山隆中對事，張飛僅於後段「關羽、張飛等不恱」句見、已摘錄，餘不摘錄；引號自成對。",
+          "quote": "襄陽記曰：劉備訪世事於司馬德操。德操曰：「儒生俗士，豈識時務？識時務者在乎俊傑。此間自有伏龍、鳳雛。」"
+        },
+        {
+          "id": "zhangfei-excl-weilue-liang-beixing-jianbei",
+          "work": "peizhu",
+          "source": "a04-035",
+          "paragraph": 1,
+          "from": "魏略曰：劉備屯於樊城。",
+          "through": "九州春秋所言亦如之。",
+          "citation": "《三國志·蜀書五·諸葛亮傳第五》裴松之注引《魏略》",
+          "reason": "魏略曰劉備屯樊城、亮北行見備結毦、勸令游戶自實以益衆，皆亮初見備事，無張飛提及，不摘錄；所注正文未摘錄。",
+          "quote": "魏略曰：劉備屯於樊城。"
+        },
+        {
+          "id": "zhangfei-excl-songzhi-sangu-zhenwei",
+          "work": "peizhu",
+          "source": "a04-035",
+          "paragraph": 1,
+          "from": "臣松之以為亮表云「先帝不以臣卑鄙，猥自枉屈，三顧臣於草廬之中，諮臣以當世之事」，則非亮先詣備，明矣。",
+          "through": "雖聞見異辭，各生彼此，然乖背至是，亦良為可怪。",
+          "citation": "《三國志·蜀書五·諸葛亮傳第五》裴松之案",
+          "reason": "臣松之以為亮表云三顧草廬、則非亮先詣備、聞見異辭乖背可怪，皆松之案三顧先後事，無張飛提及，不摘錄；所評正文未摘錄。",
+          "quote": "臣松之以為亮表云「先帝不以臣卑鄙，猥自枉屈，三顧臣於草廬之中，諮臣以當世之事」，則非亮先詣備，明矣。"
+        },
+        {
+          "id": "zhangfei-excl-yuanzi-wenliang-yin",
+          "work": "peizhu",
+          "source": "a04-035",
+          "paragraph": 30,
+          "from": "袁子曰：或問諸葛亮何如人也，袁子曰：",
+          "through": "袁子曰：或問諸葛亮何如人也，袁子曰：",
+          "citation": "《三國志·蜀書五·諸葛亮傳第五》裴松之注引《袁子》",
+          "reason": "袁子曰或問諸葛亮何如人也、袁子曰引言，問亮何如人、未及張飛句，through 止於冒號（同劉璋 batch9 冒號結尾例）；不摘錄。",
+          "quote": "袁子曰：或問諸葛亮何如人也，袁子曰："
+        },
+        {
+          "id": "zhangfei-excl-yuanzi-lunliang-wei",
+          "work": "peizhu",
+          "source": "a04-035",
+          "paragraph": 30,
+          "from": "晚得諸葛亮，因以為佐相，而羣臣恱服，劉備足信、亮足重故也。",
+          "through": "夫前識與言而不中，亮之所不用也，此吾之所謂可也。",
+          "citation": "《三國志·蜀書五·諸葛亮傳第五》裴松之注引《袁子》",
+          "reason": "晚得諸葛亮以為佐相、羣臣恱服、受六尺之孤攝一國之政、行法嚴國人恱服、用兵止如山、亮死國人歌思、始出隴右三郡反應、治實不治名、持本者也，皆袁子論亮事，張飛僅於首句見、已摘錄，餘不摘錄。",
+          "quote": "晚得諸葛亮，因以為佐相，而羣臣恱服，劉備足信、亮足重故也。"
         }
       ],
       "unresolved": []
