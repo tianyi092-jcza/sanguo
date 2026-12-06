@@ -262154,12 +262154,12 @@
         },
         {
           "id": "zhangfei-xianzhuzhuan-tun-zigui",
-          "work": "sanguozhi",
+          "work": "peizhu",
           "source": "a04-032",
           "paragraph": 11,
           "from": "使關羽屯江陵，張飛屯秭歸，諸葛亮據南郡，備自住潺陵。",
           "through": "使關羽屯江陵，張飛屯秭歸，諸葛亮據南郡，備自住潺陵。",
-          "citation": "《三國志·蜀書二·先主傳第二》"
+          "citation": "《三國志·蜀書二·先主傳》裴松之注引《獻帝春秋》"
         },
         {
           "id": "zhangfei-xianzhuzhuan-suliu-ding-jiangzhou",
@@ -262184,17 +262184,17 @@
           "work": "peizhu",
           "source": "a04-032",
           "paragraph": 14,
-          "from": "張飛、關羽勇而有義，皆萬人之敵，而為之將",
-          "through": "張飛、關羽勇而有義，皆萬人之敵，而為之將",
-          "citation": "裴注引《傅子》"
+          "from": "傅子曰：初，劉備襲蜀，丞相掾趙戩曰：「劉備其不濟乎？拙於用兵，每戰則敗，奔亡不暇，何以圖人？蜀雖小區，險固四塞，獨守之國，難卒并也。」",
+          "through": "徵士傅幹曰：「劉備寬仁有度，能得人死力。諸葛亮達治知變，正而有謀，而為之相；張飛、關羽勇而有義，皆萬人之敵，而為之將：此三人者，皆人傑也。以備之略，三傑佐之，何為不濟？」",
+          "citation": "《三國志·蜀書二·先主傳》裴松之注引《傅子》"
         },
         {
           "id": "zhangfei-xianzhuzhuan-dangqu-po-he",
           "work": "sanguozhi",
           "source": "a04-032",
           "paragraph": 15,
-          "from": "先主令張飛進兵宕渠，與郃等戰於瓦口，破郃等，郃收兵還南鄭",
-          "through": "先主令張飛進兵宕渠，與郃等戰於瓦口，破郃等，郃收兵還南鄭",
+          "from": "先主令張飛進兵宕渠，與郃等戰於瓦口，破郃等，郃收兵還南鄭。",
+          "through": "先主令張飛進兵宕渠，與郃等戰於瓦口，破郃等，郃收兵還南鄭。",
           "citation": "《三國志·蜀書二·先主傳第二》"
         },
         {
@@ -262565,51 +262565,6 @@
           "from": "諸葛亮詣吳未還，備聞曹公軍下，恐懼，",
           "through": "蓋為進退之計也。",
           "citation": "《三國志·蜀書二·先主傳第二》"
-        },
-        {
-          "id": "zhangfei-xianzhu-zigui-tunshou",
-          "work": "peizhu",
-          "source": "a04-032",
-          "paragraph": 11,
-          "from": "使關羽屯江陵，張飛屯秭歸，諸葛亮據南郡，備自住潺陵。",
-          "through": "使關羽屯江陵，張飛屯秭歸，諸葛亮據南郡，備自住潺陵。",
-          "citation": "《三國志·蜀書二·先主傳》裴松之注引《獻帝春秋》"
-        },
-        {
-          "id": "zhangfei-xianzhu-suliu-ding-baidi-jiangzhou",
-          "work": "sanguozhi",
-          "source": "a04-032",
-          "paragraph": 13,
-          "from": "諸葛亮、張飛、趙雲等將兵泝流定白帝、江州、江陽，惟關羽留鎮荊州。",
-          "through": "諸葛亮、張飛、趙雲等將兵泝流定白帝、江州、江陽，惟關羽留鎮荊州。",
-          "citation": "《三國志·蜀書二·先主傳》"
-        },
-        {
-          "id": "zhangfei-xianzhu-fuzi-sanjie",
-          "work": "peizhu",
-          "source": "a04-032",
-          "paragraph": 14,
-          "from": "傅子曰：初，劉備襲蜀，丞相掾趙戩曰：「劉備其不濟乎？拙於用兵，每戰則敗，奔亡不暇，何以圖人？蜀雖小區，險固四塞，獨守之國，難卒并也。」",
-          "through": "徵士傅幹曰：「劉備寬仁有度，能得人死力。諸葛亮達治知變，正而有謀，而為之相；張飛、關羽勇而有義，皆萬人之敵，而為之將：此三人者，皆人傑也。以備之略，三傑佐之，何為不濟？」",
-          "citation": "《三國志·蜀書二·先主傳》裴松之注引《傅子》"
-        },
-        {
-          "id": "zhangfei-xianzhu-yizhou-zhuaya",
-          "work": "sanguozhi",
-          "source": "a04-032",
-          "paragraph": 14,
-          "from": "先主復領益州牧，諸葛亮為股肱，法正為謀主，關羽、張飛、馬超為爪牙，許靖、麋笁、簡雍為賔友。",
-          "through": "先主復領益州牧，諸葛亮為股肱，法正為謀主，關羽、張飛、馬超為爪牙，許靖、麋笁、簡雍為賔友。",
-          "citation": "《三國志·蜀書二·先主傳》"
-        },
-        {
-          "id": "zhangfei-xianzhu-dangqu-wakou",
-          "work": "sanguozhi",
-          "source": "a04-032",
-          "paragraph": 15,
-          "from": "先主令張飛進兵宕渠，與郃等戰於瓦口，破郃等，郃收兵還南鄭。",
-          "through": "先主令張飛進兵宕渠，與郃等戰於瓦口，破郃等，郃收兵還南鄭。",
-          "citation": "《三國志·蜀書二·先主傳》"
         }
       ],
       "exclusions": [
