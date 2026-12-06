@@ -256969,9 +256969,9 @@
           "work": "sanguozhi",
           "source": "a04-014",
           "paragraph": 32,
-          "from": "且關羽與備，義為君臣，恩猶父子",
-          "through": "後備果出兵擊吳",
-          "citation": "《三國志·魏書十四·程昱郭嘉董昭劉曄蔣濟劉放傳》"
+          "from": "曄獨曰：「蜀雖狹",
+          "through": "後備果出兵擊吳。",
+          "citation": "《三國志·魏書十四·程昱郭嘉董昭劉曄蔣濟劉放傳·劉曄傳》"
         },
         {
           "id": "guanyu-jiangji-quanwu-xi-houfang",
@@ -256979,17 +256979,17 @@
           "source": "a04-014",
           "paragraph": 37,
           "from": "關羽圍樊、襄陽",
-          "through": "羽遂見禽",
-          "citation": "《三國志·魏書十四·程昱郭嘉董昭劉曄蔣濟劉放傳》"
+          "through": "羽遂見禽。",
+          "citation": "《三國志·魏書十四·程昱郭嘉董昭劉曄蔣濟劉放傳·蔣濟傳》"
         },
         {
           "id": "guanyu-wenhui-yu-fancheng-zhi-huan",
           "work": "sanguozhi",
           "source": "a04-015",
           "paragraph": 23,
-          "from": "關羽驍銳，乘利而進",
-          "through": "必將為患",
-          "citation": "《三國志·魏書十五·劉司馬梁張溫賈傳》"
+          "from": "恢謂兖州刺史裴潛曰",
+          "through": "於是有樊城之事。",
+          "citation": "《三國志·魏書十五·劉司馬梁張溫賈傳·溫恢傳》"
         },
         {
           "id": "guanyu-zhangliao-fancheng-zhao-huan",
@@ -257611,6 +257611,15 @@
           "through": "王軍摩陂。",
           "work": "peizhu",
           "citation": "《三國志·魏書一·武帝紀》注引《曹瞞傳》"
+        },
+        {
+          "id": "guanyu-liuye-fuzi-fa-wu",
+          "source": "a04-014",
+          "paragraph": 32,
+          "from": "傅子曰：孫權遣使",
+          "through": "不可但知其情而已。」",
+          "work": "peizhu",
+          "citation": "《三國志·魏書十四·程昱郭嘉董昭劉曄蔣濟劉放傳·劉曄傳》注引《傅子》"
         }
       ],
       "exclusions": [
@@ -257674,9 +257683,11 @@
           "work": "sanguozhi",
           "source": "a04-014",
           "paragraph": 31,
-          "term": "關羽",
-          "quote": "關羽、張飛勇冠三軍而為將",
-          "reason": "本段主角為劉曄勸太祖乘勢取蜀；關羽僅與張飛並稱勇冠三軍，為通用評價，無具體事蹟新史實，且與程昱、郭嘉傳同類評價重複，不另錄。"
+          "quote": "太祖征張魯，轉曄",
+          "reason": "本段主角為劉曄勸太祖乘勢取蜀；關羽僅與張飛並稱勇冠三軍，為通用評價，無具體事蹟新史實，且與程昱、郭嘉傳同類評價重複，不另錄。",
+          "from": "太祖征張魯，轉曄",
+          "through": "太祖不從，",
+          "citation": "《三國志·魏書十四·程昱郭嘉董昭劉曄蔣濟劉放傳·劉曄傳》"
         },
         {
           "id": "guanyu-excl-fugu-zhengwu-beijing",
@@ -258984,6 +258995,72 @@
           "citation": "《三國志·魏書十四·程昱郭嘉董昭劉曄蔣濟劉放傳·郭嘉傳》",
           "quote": "魏書曰：劉備來奔",
           "reason": "魏書曰注：劉備來奔為豫州牧、嘉論勿害備以招俊桀事，與關羽無關；所注正文未摘錄。"
+        },
+        {
+          "id": "guanyu-excl-liuye-fuzi-mengda-weifeng",
+          "source": "a04-014",
+          "paragraph": 31,
+          "from": "傅子曰：居七日，",
+          "through": "卒如其言。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書十四·程昱郭嘉董昭劉曄蔣濟劉放傳·劉曄傳》",
+          "quote": "傅子曰：居七日，",
+          "reason": "傅子曰注：居七日蜀降者說、曄論孟達必反、魏諷孟達皆云必反事，與關羽無關；所注正文未摘錄。兩注相鄰同題皆述孟達，且首注末句「後達終於叛敗」底本無句號，故合併一 span（同張魯 zhanglu-excl-a04-014-p31 例）。"
+        },
+        {
+          "id": "guanyu-excl-liuye-huangchu-zhaowen",
+          "source": "a04-014",
+          "paragraph": 32,
+          "from": "黃初元年，以曄為",
+          "through": "無緣復出。」",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書十四·程昱郭嘉董昭劉曄蔣濟劉放傳·劉曄傳》",
+          "quote": "黃初元年，以曄為",
+          "reason": "劉曄傳正文：黃初元年拜侍中賜爵、詔問羣臣令料劉備當為關羽出報吳、衆議云蜀小國名將唯羽無緣復出事；衆議為群臣誤料，無關羽具體事蹟，曄之正料另立摘錄。"
+        },
+        {
+          "id": "guanyu-excl-liuye-wu-jiang-fan",
+          "source": "a04-014",
+          "paragraph": 32,
+          "from": "吳悉國應之，而遣",
+          "through": "帝不聽。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書十四·程昱郭嘉董昭劉曄蔣濟劉放傳·劉曄傳》",
+          "quote": "吳悉國應之，而遣",
+          "reason": "劉曄傳正文：吳悉國應而遣使稱藩、曄論吳偽降不可信、備軍敗退吳禮敬轉廢帝欲興衆伐吳曄諫止事，與關羽無關。"
+        },
+        {
+          "id": "guanyu-excl-jiangji-hefei-xihuai",
+          "source": "a04-014",
+          "paragraph": 37,
+          "from": "蔣濟字子通，楚國",
+          "through": "望於賢屬矣。」",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書十四·程昱郭嘉董昭劉曄蔣濟劉放傳·蔣濟傳》",
+          "quote": "蔣濟字子通，楚國",
+          "reason": "蔣濟傳正文：建安十三年合肥解圍、使於譙論徙淮南民、拜丹楊太守、大軍南征還為揚州別駕、辟丞相主簿西曹屬事，與關羽無關。"
+        },
+        {
+          "id": "guanyu-excl-wenhui-jianan-hefei",
+          "source": "a04-015",
+          "paragraph": 23,
+          "from": "建安二十四年，孫",
+          "through": "是時諸州皆屯戍。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書十五·劉司馬梁張溫賈傳·溫恢傳》",
+          "quote": "建安二十四年，孫",
+          "reason": "溫恢傳正文：建安二十四年孫權攻合肥、是時諸州皆屯戍事，為本段時間背景，與關羽無關；恢料關羽為患句另立摘錄。"
+        },
+        {
+          "id": "guanyu-excl-wenhui-zhaoxian-liaodeng",
+          "source": "a04-015",
+          "paragraph": 23,
+          "from": "詔書召潛及豫州刺",
+          "through": "如恢所策。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書十五·劉司馬梁張溫賈傳·溫恢傳》",
+          "quote": "詔書召潛及豫州刺",
+          "reason": "溫恢傳正文：詔書召潛及呂貢等潛緩之、恢密語潛促其輕裝速發、張遼等尋各見召如恢所策事，與關羽無關。"
         }
       ],
       "unresolved": []
