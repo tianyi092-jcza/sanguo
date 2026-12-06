@@ -262436,7 +262436,7 @@
           "work": "huayang",
           "source": "a06-006",
           "paragraph": 4,
-          "from": "先主還得妻子從公還許爲左將軍",
+          "from": "又拜關羽張飛皆\n",
           "through": "中郎將",
           "citation": "《華陽國志》卷六·四部叢刊本"
         },
@@ -262499,7 +262499,7 @@
           "work": "huayang",
           "source": "a06-006",
           "paragraph": 22,
-          "from": "命張飛率巴",
+          "from": "先主將東征以復關羽之恥命張飛率巴\n",
           "through": "奔呉",
           "citation": "《華陽國志》卷六·四部叢刊本"
         },
@@ -262508,8 +262508,8 @@
           "work": "huayang",
           "source": "a06-007",
           "paragraph": 26,
-          "from": "追諡故前將軍關羽曰壯繆侯車騎",
-          "through": "張飛曰桓侯",
+          "from": "三年魏景初元\n年也",
+          "through": "黄忠曰剛侯",
           "citation": "《華陽國志》卷七·四部叢刊本"
         },
         {
@@ -265169,6 +265169,215 @@
           "quote": "軍師諸葛亮曰黄忠名望本非關張馬超之倫也",
           "citation": "《華陽國志》卷六·四部叢刊本",
           "reason": "軍師諸葛亮曰黃忠名望本非關張馬超之倫也，今張馬在近親見其功，猶可喻指，關遙聞之恐必不……。諸葛亮論黃忠名望事，張僅單字提及、非全字「張飛」，依人名全字匹配不摘；段末截句。"
+        },
+        {
+          "id": "zhangfei-excl-huayang-zhangwu-jidi-baiguan",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 22,
+          "from": "夏四月丙午先主即帝位大赦攺",
+          "through": "書許靖爲右司徒",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "章武元年夏四月先主即帝位、拜諸葛亮為丞相、許靖為右司徒事，皆與張飛無關，不另錄。",
+          "quote": "夏四月丙午先主即帝位大赦攺"
+        },
+        {
+          "id": "zhangfei-excl-huayang-zhangwu-machao-lizongmiao",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 22,
+          "from": "馬超驃騎將軍領凉州\n",
+          "through": "世\n祖光武皇帝",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "馬超為驃騎將軍、吳懿為關中都督、魏延為鎮北將軍、李嚴為輔漢將軍、馬良為侍中、楊儀為尚書、何宗為鴻臚、立宗廟祫祭事，皆與張飛無關，不另錄。",
+          "quote": "馬超驃騎將軍領凉州\n"
+        },
+        {
+          "id": "zhangfei-excl-huayang-zhangwu-lihou-taizi",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 22,
+          "from": "五月辛巳立皇后呉氏呉",
+          "through": "也子禪爲皇太子",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "五月立皇后吳氏、子禪為皇太子事，皆與張飛無關，不另錄。",
+          "quote": "五月辛巳立皇后呉氏呉"
+        },
+        {
+          "id": "zhangfei-excl-huayang-zhangwu-lierwang",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 22,
+          "from": "六月立子永爲魯王理\n爲梁王",
+          "through": "六月立子永爲魯王理\n爲梁王",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "六月立子永為魯王、理為梁王事，皆與張飛無關，不另錄。",
+          "quote": "六月立子永爲魯王理\n爲梁王"
+        },
+        {
+          "id": "zhangfei-excl-huayang-feiyu-binglun-qian",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 22,
+          "from": "初飛羽勇冠三國俱稱萬人之",
+          "through": "敵羽善待小人",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "「初，飛、羽勇冠三國，俱稱萬人之敵，羽善待小人」為飛羽並論句之前半，句之後半在 a06-006:23（「而驕士大夫飛愛敬君子而不䘏小人是以皆敗」），段界截句；同內容本傳 a04-036:12 已摘錄（zhangfei-feizhuan-xingge-yuci-zhuishi）。a06-006:23 不在本輪段宇宙，留待專輪。",
+          "quote": "初飛羽勇冠三國俱稱萬人之"
+        },
+        {
+          "id": "zhangfei-excl-huayang-mizhu-xiaopei-xiahoudun",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 4,
+          "from": "所敗先主失妻子轉軍海西糜竺",
+          "through": "公使夏侯惇助先主不\n能克",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "此段前半為先主失妻子轉軍海西、糜竺進妹資之、先主復振連和呂布、移軍小沛、夏侯惇助先主不能克事，皆與張飛無關，不另錄。",
+          "quote": "所敗先主失妻子轉軍海西糜竺"
+        },
+        {
+          "id": "zhangfei-excl-huayang-zhengbu-shabu",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 4,
+          "from": "三年公自征布生禽之布",
+          "through": "遂殺布",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "此段為建安三年曹公自征呂布、生禽之、布曰、先主曰、布目先主曰、遂殺布事，皆與張飛無關，不另錄。",
+          "quote": "三年公自征布生禽之布"
+        },
+        {
+          "id": "zhangfei-excl-huayang-huanxu-lizhishenzhong",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 4,
+          "from": "先主還得妻子從公還許爲左將軍\n公",
+          "through": "重出則同輿坐則同席",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "此段為先主還得妻子、從公還許為左將軍、公禮之甚重、出則同輿坐則同席事，皆與張飛無關，不另錄。",
+          "quote": "先主還得妻子從公還許爲左將軍\n公"
+        },
+        {
+          "id": "zhangfei-excl-huayang-chengyu-guojia-quansha",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 4,
+          "from": "公謀臣程昱郭嘉勸公殺先主公",
+          "through": "公慮失英豪",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "此段末為公謀臣程昱郭嘉勸公殺先主、公慮失英豪事，與張飛無關，不另錄。末句跨段界，續於下段「望不許」。",
+          "quote": "公謀臣程昱郭嘉勸公殺先主公"
+        },
+        {
+          "id": "zhangfei-excl-huayang-juanqi-houzhu-shengping",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 0,
+          "from": "華陽國志卷苐七\n劉後主志\n",
+          "through": "襲位時\n年十七",
+          "citation": "《華陽國志》卷七·四部叢刊本",
+          "reason": "卷首（華陽國志卷苐七、劉後主志）與後主諱禪、字公嗣、甘夫人所生、襲位時年十七事，皆與張飛無關，不另錄。",
+          "quote": "華陽國志卷苐七\n劉後主志\n"
+        },
+        {
+          "id": "zhangfei-excl-huayang-houzhu-jianxing-jiyuan",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 0,
+          "from": "建興元年夏五月後主即位尊皇",
+          "through": "黄武二年也",
+          "citation": "《華陽國志》卷七·四部叢刊本",
+          "reason": "建興元年夏五月後主即位、尊皇后吳氏曰皇太后、大赦改元事，皆與張飛無關，不另錄。",
+          "quote": "建興元年夏五月後主即位尊皇"
+        },
+        {
+          "id": "zhangfei-excl-huayang-houzhu-jianxing-baiguan",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 0,
+          "from": "封丞相亮武鄊\n侯中護軍李嚴",
+          "through": "關内侯",
+          "citation": "《華陽國志》卷七·四部叢刊本",
+          "reason": "封丞相亮武鄉侯、中護軍李嚴、衛尉劉琰、中護軍趙雲、江州都督費觀、丞相長史王連、襄陽向寵、魏延、吳懿皆封都亭侯、楊洪王謀等關內侯事，皆與張飛無關，不另錄。",
+          "quote": "封丞相亮武鄊\n侯中護軍李嚴"
+        },
+        {
+          "id": "zhangfei-excl-huayang-nanzhong-panluan-qian",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 0,
+          "from": "南中諸郡竝叛亂亮以新",
+          "through": "遣尚書",
+          "citation": "《華陽國志》卷七·四部叢刊本",
+          "reason": "南中諸郡並叛亂、亮以新遭大喪未便加兵、遣尚書事，皆與張飛無關，不另錄。末句截於段界（句之後半在下段 a06-007:1）。",
+          "quote": "南中諸郡竝叛亂亮以新"
+        },
+        {
+          "id": "zhangfei-excl-huayang-xian-weiwu-shi-weicheng",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 26,
+          "from": "城又扵西安建威武衛石",
+          "through": "皆立圍\n守",
+          "citation": "《華陽國志》卷七·四部叢刊本",
+          "reason": "西安建威武衛、石門、武城、建昌、臨逺皆立圍守：城防事，張飛未涉。",
+          "quote": "城又扵西安建威武衛石"
+        },
+        {
+          "id": "zhangfei-excl-huayang-li-san-zi-wei-wang",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 26,
+          "from": "二年夏六月立子諶爲北",
+          "through": "爲上黨王",
+          "citation": "《華陽國志》卷七·四部叢刊本",
+          "reason": "二年夏六月立子諶為北地王、恂為新興王、䖍為上黨王：主角為後主諸子，張飛未涉。",
+          "quote": "二年夏六月立子諶爲北"
+        },
+        {
+          "id": "zhangfei-excl-huayang-zhangyi-liaohua-yanyu-baiguan",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 26,
+          "from": "以征西張翼爲左車騎將",
+          "through": "右衛大將軍",
+          "citation": "《華陽國志》卷七·四部叢刊本",
+          "reason": "張翼為左車騎將軍、廖化為右車騎將軍、閻宇為右衛大將軍：主角為張翼、廖化、閻宇，張飛未涉。",
+          "quote": "以征西張翼爲左車騎將"
+        },
+        {
+          "id": "zhangfei-excl-huayang-chenzhi-zu-shi-dongjue-shangshuling",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 26,
+          "from": "秋八月丙子領中護軍陳",
+          "through": "厥爲尚書令",
+          "citation": "《華陽國志》卷七·四部叢刊本",
+          "reason": "陳祗卒謚忠侯、董厥為尚書令：主角為陳祗、董厥，張飛未涉。",
+          "quote": "秋八月丙子領中護軍陳"
+        },
+        {
+          "id": "zhangfei-excl-huayang-gaogui-xiang-gong-zu-jiwei",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 26,
+          "from": "是歲魏帝髙貴鄊公\n卒",
+          "through": "鄊公即帝位",
+          "citation": "《華陽國志》卷七·四部叢刊本",
+          "reason": "魏帝髙貴鄊公卒、常道鄊公即帝位：魏朝事，張飛未涉。",
+          "quote": "是歲魏帝髙貴鄊公\n卒"
+        },
+        {
+          "id": "zhangfei-excl-huayang-zhaoyun-zhuishi-qian",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 26,
+          "from": "四年春三月",
+          "through": "追諡故鎮軍趙",
+          "citation": "《華陽國志》卷七·四部叢刊本",
+          "reason": "「四年春三月追諡故鎮軍趙」為趙雲追諡句之首半，句之後半在 a06-007:27「雲曰順平侯」，段界截句；主角為趙雲，張飛未涉。",
+          "quote": "四年春三月"
         }
       ],
       "unresolved": []
