@@ -256880,7 +256880,8 @@
         "辨人：關羽字雲長，河東解人，與劉備、張飛及子關平、關興嚴格區分；同卷合傳張飛、馬超、黃忠、趙雲各段按主角分開，不把合傳人物事蹟記入關羽名下；本傳段中單稱「羽」者確指本人方錄。",
         "生平繫年：早年從劉備起兵，建安五年（200 年）白馬斬顏良、封漢壽亭侯；赤壁後鎮荊州；建安二十四年（219 年）圍樊城、水淹七軍、擒于禁斬龐德，後孫權襲荊州，敗走麥城被擒遇害。",
         "本傳補齊：本傳《三國志·蜀書六·關張馬黃趙傳·關羽傳》（a04-036）共 26 段，本輪補最後未覆蓋段 23（趙雲建興七年卒、追謚順平侯，列為排除）後全部覆蓋；向量候選枯竭、未解決為 0，遂收尾。",
-        "生卒：生年不詳，卒建安二十四年（219 年冬至 220 年初）。"
+        "生卒：生年不詳，卒建安二十四年（219 年冬至 220 年初）。",
+        "層塊法回補完成：段宇宙 142 段逐段平鋪 0 缺口（僅 U+3000 塊間分隔符及 a06-005:14 段首殘字「軍」、a06-006:11 段首殘字「主」兩處豁免）；終態正摘錄 125 條、排除 360 條、QO 0（回補前 77/62/QO 62；回補新增摘錄 48、新增排除 298）；字雲長見於摘錄（2 處）；末段 a06-007:26 追諡關羽曰壯繆侯舊摘 from 擴含年頭「三年魏景初元年也」，a06-006:17 漢中王拜前將軍＋黄忠不悅新立摘錄；a06-006:19、a06-006:23 單字「羽」提及未入向量覆蓋集，留待專輪。"
       ],
       "excerpts": [
         {
@@ -257527,7 +257528,7 @@
           "work": "huayang",
           "source": "a06-007",
           "paragraph": 26,
-          "from": "秋九月追諡故前將軍關羽曰壯繆侯",
+          "from": "三年魏景初元\n年也",
           "through": "黄忠曰剛侯",
           "citation": "《華陽國志》卷七·四部叢刊本"
         },
@@ -258021,6 +258022,15 @@
           "paragraph": 12,
           "from": "賜諸葛亮法正關羽張飛金五百斤",
           "through": "其餘各有差",
+          "citation": "《華陽國志》卷六·四部叢刊本"
+        },
+        {
+          "id": "guanyu-hygz-hanzhongwang-qian-jiangjun",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 17,
+          "from": "羣下上先主為漢中王",
+          "through": "關遥聞之恐必不",
           "citation": "《華陽國志》卷六·四部叢刊本"
         }
       ],
@@ -261896,6 +261906,94 @@
           "from": "初飛羽勇冠三國俱稱萬人之敵",
           "through": "羽善待小人",
           "citation": "《華陽國志》卷六·四部叢刊本"
+        },
+        {
+          "id": "guanyu-excl-wulan-leitong-wudu-zhangyu-zhanyan",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 17,
+          "quote": "内徙先主遣",
+          "reason": "先主遣將呉蘭、雷同入武都皆没，張𥙿占術坐漏言誅：主角為先主、張𥙿，關羽未涉。",
+          "from": "内徙先主遣",
+          "through": "年在庚子誅",
+          "citation": "《華陽國志》卷六·四部叢刊本"
+        },
+        {
+          "id": "guanyu-excl-caogong-weiwang-fazheng-ce",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 17,
+          "quote": "曺公為魏王",
+          "reason": "曹操為魏王西征、聞法正策：主角為曹操、法正，關羽未涉。",
+          "from": "曺公為魏王",
+          "through": "獨不得正邪",
+          "citation": "《華陽國志》卷六·四部叢刊本"
+        },
+        {
+          "id": "guanyu-excl-xian-weiwu-shi-weicheng",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 26,
+          "quote": "城又扵西安",
+          "reason": "西安建威武衛、石門、武城、建昌、臨逺皆立圍守：城防事，關羽未涉。",
+          "from": "城又扵西安",
+          "through": "皆立圍\n守",
+          "citation": "《華陽國志》卷七·四部叢刊本"
+        },
+        {
+          "id": "guanyu-excl-li-san-zi-wei-wang",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 26,
+          "quote": "二年夏六月",
+          "reason": "二年夏六月立子諶為北地王、恂為新興王、䖍為上黨王：主角為後主諸子，關羽未涉。",
+          "from": "二年夏六月",
+          "through": "\n爲上黨王",
+          "citation": "《華陽國志》卷七·四部叢刊本"
+        },
+        {
+          "id": "guanyu-excl-zhangyi-liaohua-yanyu-baiguan",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 26,
+          "quote": "以征西張翼",
+          "reason": "張翼為左車騎將軍、廖化為右車騎將軍、閻宇為右衛大將軍：主角為張翼、廖化、閻宇，關羽未涉。",
+          "from": "以征西張翼",
+          "through": "右衛大將軍",
+          "citation": "《華陽國志》卷七·四部叢刊本"
+        },
+        {
+          "id": "guanyu-excl-chenzhi-zu-shi-dongjue-shangshuling",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 26,
+          "quote": "秋八月丙子",
+          "reason": "陳祗卒謚忠侯、董厥為尚書令：主角為陳祗、董厥，關羽未涉。",
+          "from": "秋八月丙子",
+          "through": "厥爲尚書令",
+          "citation": "《華陽國志》卷七·四部叢刊本"
+        },
+        {
+          "id": "guanyu-excl-gaogui-xiang-gong-zu-jiwei",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 26,
+          "quote": "是歲魏帝髙",
+          "reason": "魏帝髙貴鄊公卒、常道鄊公即帝位：魏朝事，關羽未涉。",
+          "from": "是歲魏帝髙",
+          "through": "鄊公即帝位",
+          "citation": "《華陽國志》卷七·四部叢刊本"
+        },
+        {
+          "id": "guanyu-excl-zhaoyun-zhuishi-qian",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 26,
+          "quote": "四年春三月",
+          "reason": "「四年春三月追諡故鎮軍趙」為趙雲追諡句之首半，句之後半在 a06-007:27「雲曰順平侯」，段界截句；主角為趙雲，關羽未涉。",
+          "from": "四年春三月",
+          "through": "諡故鎮軍趙",
+          "citation": "《華陽國志》卷七·四部叢刊本"
         }
       ],
       "unresolved": []
