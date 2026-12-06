@@ -269600,18 +269600,20 @@
           "work": "sanguozhi",
           "source": "a04-032",
           "paragraph": 13,
-          "from": "乃使黃忠、卓膺勒兵向璋",
+          "from": "璋勑關戍諸將文書勿復關通先主。",
           "citation": "《三國志·蜀書二·先主傳第二》",
-          "through": "乃使黃忠、卓膺勒兵向璋"
+          "through": "引兵與忠、膺等進到涪，據其城。",
+          "note": "層塊法回補：舊摘僅錄單句「乃使黃忠、卓膺勒兵向璋」（無句號、無事起結果），今擴為整事件（璋勑關戍勿復關通→先主怒斬楊懷→使忠膺勒兵向璋→進到涪據其城）；其餘不動。"
         },
         {
           "id": "huangzhong-xianzhuan-dingjun-zhan-yuan",
           "work": "sanguozhi",
           "source": "a04-032",
           "paragraph": 17,
-          "from": "先主命黃忠乘高鼓譟攻之，大破淵軍，斬淵",
+          "from": "二十四年春，自陽平南渡沔水，緣山稍前，於定軍山勢作營。",
           "citation": "《三國志·蜀書二·先主傳第二》",
-          "through": "先主命黃忠乘高鼓譟攻之，大破淵軍，斬淵"
+          "through": "先主命黃忠乘高鼓譟攻之，大破淵軍，斬淵及曹公所署益州刺史趙顒等。",
+          "note": "層塊法回補：舊摘僅錄半句「先主命黃忠乘高鼓譟攻之，大破淵軍，斬淵」（無句號、無時間頭），今擴為整事件（二十四年春渡沔水、定軍山作營、淵爭地、命忠攻之、大破斬淵及趙顒）；其餘不動。"
         },
         {
           "id": "huangzhong-benjuang-quanwen",
@@ -269701,9 +269703,11 @@
           "work": "houhanshu",
           "source": "a03-053",
           "paragraph": 32,
-          "term": "黃忠",
-          "quote": "使蟠同郡黃忠書勸曰",
-          "reason": "此黃忠為隱士蟠之同郡人、代大將軍何進致書勸蟠出仕，與南陽黃忠（荊州牧劉表部將、後歸先主）籍貫與事蹟皆不相合，疑為同名異人，排除。"
+          "quote": "大將軍何進連徵不詣，進必欲致之，使蟠同郡黃忠書勸曰：「前莫府初開，至如先生，特加殊禮，優而不名，申以手筆，設几杖之坐。",
+          "reason": "此黃忠為隱士蟠之同郡人、代大將軍何進致書勸蟠出仕，與南陽黃忠（荊州牧劉表部將、後歸先主）籍貫與事蹟皆不相合，疑為同名異人，排除。",
+          "from": "大將軍何進連徵不詣，進必欲致之，使蟠同郡黃忠書勸曰：「前莫府初開，至如先生，特加殊禮，優而不名，申以手筆，設几杖之坐。",
+          "through": "蟠不荅。",
+          "citation": "《後漢書·卷五十三·周黃徐姜申屠列傳第四十三·申屠蟠傳》"
         },
         {
           "id": "huangzhong-excl-biaoti-huangzhongzhuan",
@@ -269713,6 +269717,94 @@
           "term": "黃忠",
           "quote": "黃忠傳",
           "reason": "此段僅為《關張馬黃趙傳》中黃忠傳篇首標題，無史事敘述，不具摘錄價值。"
+        },
+        {
+          "id": "huangzhong-excl-houhanshu-pan-tongjun-ahcb",
+          "work": "houhanshu",
+          "source": "a03-053-ahcb",
+          "paragraph": 31,
+          "from": "大將軍何進連徵不詣，進必欲致之，使蟠同郡黃忠書勸曰：「前莫府初開，至如先生，特加殊禮，優而不名，申以手筆，設几杖之坐。",
+          "citation": "《後漢書·卷五十三·周黃徐姜申屠列傳第四十三·申屠蟠傳》",
+          "through": "蟠不荅。",
+          "quote": "大將軍何進連徵不詣，進必欲致之，使蟠同郡黃忠書勸曰：「前莫府初開，至如先生，特加殊禮，優而不名，申以手筆，設几杖之坐。",
+          "reason": "鏡像段（與 a03-053:32 同文）：隱士申屠蟠之同郡人黃忠代何進致書勸蟠出仕，與南陽黃忠籍貫與事蹟皆不相合，疑為同名異人；只立鏡像排除，不重複錄入。"
+        },
+        {
+          "id": "huangzhong-excl-xianzhuan-zhang-qiubing",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 13,
+          "from": "明年，曹公征孫權，權呼先主自救。",
+          "citation": "《三國志·蜀書二·先主傳第二》",
+          "through": "璋但許兵四千，其餘皆給半。",
+          "quote": "明年，曹公征孫權，權呼先主自救。",
+          "reason": "先主遣使告璋、求兵四千事，未涉黃忠，排除。"
+        },
+        {
+          "id": "huangzhong-excl-weishu-zhangsong",
+          "work": "peizhu",
+          "source": "a04-032",
+          "paragraph": 13,
+          "from": "魏書曰：備因激怒其衆曰：",
+          "citation": "《三國志·蜀書二·先主傳第二》裴松之注引《魏書》",
+          "through": "於是璋收斬松，嫌隙始構矣。",
+          "quote": "魏書曰：備因激怒其衆曰：",
+          "reason": "魏書曰注述備激怒其衆、張松獻策、璋收斬松事，未涉黃忠；所注正文未摘錄，排除。"
+        },
+        {
+          "id": "huangzhong-excl-yibuji-zhangsu",
+          "work": "peizhu",
+          "source": "a04-032",
+          "paragraph": 13,
+          "from": "益部耆舊雜記曰：張肅有威儀，容貌甚偉。",
+          "citation": "《三國志·蜀書二·先主傳第二》裴松之注引《益部耆舊雜記》",
+          "through": "脩以此益異之。",
+          "quote": "益部耆舊雜記曰：張肅有威儀，容貌甚偉。",
+          "reason": "益部耆舊雜記曰注述張肅小傳及張松詣曹公、楊脩異之事，未涉黃忠，排除。"
+        },
+        {
+          "id": "huangzhong-excl-xianzhuan-liuwei-jufu",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 13,
+          "from": "璋遣劉璝、冷苞、張任、鄧賢等拒先主於涪，",
+          "citation": "《三國志·蜀書二·先主傳第二》",
+          "through": "璋遣劉璝、冷苞、張任、鄧賢等拒先主於涪，",
+          "quote": "璋遣劉璝、冷苞、張任、鄧賢等拒先主於涪，",
+          "reason": "璋遣劉璝等拒先主於涪，句之收束「皆破敗，退保緜竹。」在後排除 span 內；未涉黃忠，排除（同劉璋 liuzhang-sgz-xianzhu-zhan-yanghuai-fu 逗號結尾例）。"
+        },
+        {
+          "id": "huangzhong-excl-yibuji-zhangren",
+          "work": "peizhu",
+          "source": "a04-032",
+          "paragraph": 13,
+          "from": "益部耆舊雜記曰：張任，蜀郡人，家世寒門。",
+          "citation": "《三國志·蜀書二·先主傳第二》裴松之注引《益部耆舊雜記》",
+          "through": "仕州為從事。",
+          "quote": "益部耆舊雜記曰：張任，蜀郡人，家世寒門。",
+          "reason": "益部耆舊雜記曰注述張任小傳，未涉黃忠，排除。"
+        },
+        {
+          "id": "huangzhong-excl-xianzhuan-weiluo",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 13,
+          "from": "皆破敗，退保緜竹。",
+          "citation": "《三國志·蜀書二·先主傳第二》",
+          "through": "先主進軍圍雒；時璋子循守城，被攻且一年。",
+          "quote": "皆破敗，退保緜竹。",
+          "reason": "劉璝等破敗退保緜竹、李嚴降、先主進軍圍雒事，未涉黃忠，排除。"
+        },
+        {
+          "id": "huangzhong-excl-xianzhuan-caogong-nanzheng",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 17,
+          "from": "曹公自長安舉衆南征。",
+          "citation": "《三國志·蜀書二·先主傳第二》",
+          "through": "遣劉封、孟達、李平等攻申耽於上庸。",
+          "quote": "曹公自長安舉衆南征。",
+          "reason": "曹公南征、先主遙策、曹公引軍還、先主遂有漢中、遣劉封等攻上庸事，未涉黃忠，排除。"
         }
       ],
       "unresolved": []
