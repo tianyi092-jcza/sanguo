@@ -266606,7 +266606,7 @@
           "work": "huayang",
           "source": "a06-006",
           "paragraph": 12,
-          "from": "馬超平西將軍不用許靖",
+          "from": "建安十九年先主克蜀",
           "citation": "《華陽國志》卷六·四部叢刊本",
           "through": "馬超平西將軍不用許靖"
         },
@@ -266999,9 +266999,9 @@
           "work": "huayang",
           "source": "a06-006",
           "paragraph": 17,
-          "from": "馬超為左將軍皆假節",
+          "from": "羣下上先主為漢中王大司馬",
           "citation": "《華陽國志》卷六·四部叢刊本",
-          "through": "馬超為左將軍皆假節"
+          "through": "其餘各進官\n號"
         },
         {
           "id": "machao-huayang-liang-ping-mengqi",
@@ -267010,16 +267010,16 @@
           "paragraph": 18,
           "from": "初羽聞馬超來降素非知故書與諸葛亮問其人才",
           "citation": "《華陽國志》卷六·四部叢刊本",
-          "through": "亮知羽忌前答曰孟起黥彭之徒一世之桀"
+          "through": "羽美鬢髭故亮稱云髯也"
         },
         {
           "id": "machao-huayang-piaoji-liangzhou",
           "work": "huayang",
           "source": "a06-006",
           "paragraph": 22,
-          "from": "馬超驃騎將軍領凉州",
+          "from": "夏四月丙午先主即帝位",
           "citation": "《華陽國志》卷六·四部叢刊本",
-          "through": "刺史封斄鄊侯"
+          "through": "立宗廟祫祭髙皇帝世\n祖光武皇帝"
         },
         {
           "id": "machao-huayang-zhuishi-weihou",
@@ -269434,6 +269434,83 @@
           "through": "劉主又遣從事中郎涿郡簡雍說",
           "quote": "所署蜀郡太守",
           "reason": "華陽國志後半（許靖踰城出降、璋知不敢誅、被圍數十日、璋以父子無恩德自責、遣張裔奉使、劉主許裔禮其君安其民、又遣簡雍說璋），皆劉璋出降事，未涉馬超，排除；句未完整、續於下段 a06-005:19（段界截句同類例外）。"
+        },
+        {
+          "id": "machao-excl-huayang-baoquan-qian",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 12,
+          "from": "諸郡未可以動",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "through": "十六年益州牧劉璋遣法正迎遂西\n入益州",
+          "quote": "諸郡未可以動",
+          "reason": "先主報權書、遷觀别駕、劉璋遣法正迎先主西入益州三事，未涉馬超，排除；段內無句號。"
+        },
+        {
+          "id": "machao-excl-huayang-fazheng-xujing",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 12,
+          "from": "法正說曰有\n獲虗譽而無實者靖也",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "through": "人將謂",
+          "quote": "法正說曰有\n獲虗譽而無實者靖也",
+          "reason": "法正說許靖事，未涉馬超，排除；句截於段界「人將謂」，句之後半在下段 a06-006:13「公輕士乃以爲長史」；段內無句號。"
+        },
+        {
+          "id": "machao-excl-huayang-wudu-caogong",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 17,
+          "from": "内徙先主遣將呉蘭雷同入武都皆没",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "through": "吾收姧雄\n略盡獨不得正邪",
+          "quote": "内徙先主遣將呉蘭雷同入武都皆没",
+          "reason": "先主遣吳蘭雷同入武都皆沒、州後部司馬占術漏言見誅、曹公西征聞法正策三事，未涉馬超，排除；段內無句號。"
+        },
+        {
+          "id": "machao-excl-huayang-liang-huangzhong",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 17,
+          "from": "軍師諸葛亮曰黄忠名望本非關張馬超之倫也",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "through": "恐必不",
+          "quote": "軍師諸葛亮曰黄忠名望本非關張馬超之倫也",
+          "reason": "軍師諸葛亮論黄忠名望事，馬超僅作比較對象（「黄忠名望本非關張馬超之倫」「張馬在近親見其功」），主體屬黄忠，排除；句截於段界「恐必不」，句之收束在下段 a06-006:18 首句「悅先主曰吾自解之」；段內無句號。"
+        },
+        {
+          "id": "machao-excl-huayang-feishi-baiyu",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 18,
+          "from": "悅先主曰吾自解之",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "through": "羽即受拜",
+          "quote": "悅先主曰吾自解之",
+          "reason": "上段亮論黄忠句之續（「悅先主曰吾自解之」）及關羽圍樊城、費詩拜羽受拜事，未涉馬超，排除；段內無句號。"
+        },
+        {
+          "id": "machao-excl-huayang-yubi-zhongdu",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 18,
+          "from": "羽臂嘗中毒矢每",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "through": "羽臂嘗中毒矢每",
+          "quote": "羽臂嘗中毒矢每",
+          "reason": "關羽臂中毒矢事起句，未涉馬超，排除；句截於段界，段內無句號。"
+        },
+        {
+          "id": "machao-excl-huayang-lihou-dongzheng",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 22,
+          "from": "五月辛巳立皇后呉氏",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "through": "羽善待小人",
+          "quote": "五月辛巳立皇后呉氏",
+          "reason": "五月立皇后吳氏、立皇太子，六月立魯王梁王，先主將東征、張達范疆殺張飛事，未涉馬超，排除；末句截於段界，段內無句號。"
         }
       ],
       "unresolved": []
