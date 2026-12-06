@@ -256961,8 +256961,8 @@
           "source": "a04-014",
           "paragraph": 23,
           "from": "及關羽圍曹仁於樊",
-          "through": "羽乃破敗",
-          "citation": "《三國志·魏書十四·程昱郭嘉董昭劉曄蔣濟劉放傳》"
+          "through": "羽乃破敗。",
+          "citation": "《三國志·魏書十四·程昱郭嘉董昭劉曄蔣濟劉放傳·董昭傳》"
         },
         {
           "id": "guanyu-liuye-yu-bei-fawu-baochou",
@@ -257641,27 +257641,33 @@
           "work": "sanguozhi",
           "source": "a04-014",
           "paragraph": 5,
-          "term": "關羽",
-          "quote": "關羽、張飛皆萬人敵也",
-          "reason": "本段主角為程昱料孫權必資劉備以禦太祖；關羽僅與張飛並稱萬人敵一語，為通用勇名評價，無關羽具體事蹟與生平新史實，不另錄。"
+          "quote": "太祖征荊州，劉備",
+          "reason": "本段主角為程昱料孫權必資劉備以禦太祖；關羽僅與張飛並稱萬人敵一語，為通用勇名評價，無關羽具體事蹟與生平新史實，不另錄。",
+          "from": "太祖征荊州，劉備",
+          "through": "權果多與備兵，以禦太祖。",
+          "citation": "《三國志·魏書十四·程昱郭嘉董昭劉曄蔣濟劉放傳·程昱傳》"
         },
         {
           "id": "guanyu-excl-guojia-wanren-di-shundai",
           "work": "sanguozhi",
           "source": "a04-014",
           "paragraph": 10,
-          "term": "關羽",
-          "quote": "張飛、關羽者，皆萬人之敵也，為之死用",
-          "reason": "本段主角為郭嘉諫太祖早圖劉備；關羽僅與張飛並稱萬人之敵、為備死用一語，為通用評價，無具體事蹟新史實，且與程昱傳同類評價重複，不另錄。"
+          "quote": "傅子曰：初，劉備",
+          "reason": "本段主角為郭嘉諫太祖早圖劉備；關羽僅與張飛並稱萬人之敵、為備死用一語，為通用評價，無具體事蹟新史實，且與程昱傳同類評價重複，不另錄。",
+          "from": "傅子曰：初，劉備",
+          "through": "案魏書所云，與傅子正反也。",
+          "citation": "《三國志·魏書十四·程昱郭嘉董昭劉曄蔣濟劉放傳·郭嘉傳》"
         },
         {
           "id": "guanyu-excl-dongzhao-yuyi-shundai",
           "work": "sanguozhi",
           "source": "a04-014",
           "paragraph": 21,
-          "term": "關羽",
-          "quote": "備勇而志大，關羽、張飛為之羽翼",
-          "reason": "本段主角為董昭諫太祖勿令劉備拒袁術及招降袁紹同族事；關羽僅與張飛並稱劉備羽翼，為通用評價，無具體事蹟新史實，且與程昱、郭嘉傳同類評價重複，不另錄。"
+          "quote": "太祖令劉備拒袁術",
+          "reason": "本段主角為董昭諫太祖勿令劉備拒袁術及招降袁紹同族事；關羽僅與張飛並稱劉備羽翼，為通用評價，無具體事蹟新史實，且與程昱、郭嘉傳同類評價重複，不另錄。",
+          "from": "太祖令劉備拒袁術",
+          "through": "太祖表封千秋亭侯，轉拜司空軍祭酒。",
+          "citation": "《三國志·魏書十四·程昱郭嘉董昭劉曄蔣濟劉放傳·董昭傳》"
         },
         {
           "id": "guanyu-excl-liuye-yongguan-shundai",
@@ -258912,6 +258918,72 @@
           "citation": "《三國志·魏書十三·鍾繇華歆王朗傳·王肅傳》",
           "quote": "世語曰：恂字良夫，有通識，在朝忠正。",
           "reason": "世語曰注：王恂生平（內含晉諸公贊曰恂兄弟事），與關羽無關。"
+        },
+        {
+          "id": "guanyu-excl-chengyu-kaipian-zhushu",
+          "source": "a04-014",
+          "paragraph": 5,
+          "from": "天子都許，以昱為",
+          "through": "譚、尚破走，拜昱奮武將軍，封安國亭侯。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書十四·程昱郭嘉董昭劉曄蔣濟劉放傳·程昱傳》",
+          "quote": "天子都許，以昱為",
+          "reason": "程昱傳正文：天子都許拜尚書、說太祖殺備不聽、諫借兵與備、鄄城拒益兵、黎陽會討袁譚袁尚事，皆程昱事，無關羽。"
+        },
+        {
+          "id": "guanyu-excl-chengyu-zibiao-guibing",
+          "source": "a04-014",
+          "paragraph": 5,
+          "from": "是後中夏漸平，太",
+          "through": "乃自表歸兵，闔門不出。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書十四·程昱郭嘉董昭劉曄蔣濟劉放傳·程昱傳》",
+          "quote": "是後中夏漸平，太",
+          "reason": "程昱傳正文：中夏漸平、太祖拊昱背、昱自表歸兵闔門不出事，與關羽無關。"
+        },
+        {
+          "id": "guanyu-excl-chengyu-weishu-tianyin-subo",
+          "source": "a04-014",
+          "paragraph": 5,
+          "from": "魏書曰：太祖征馬",
+          "through": "太祖還，聞之甚說，謂昱曰：「君非徒明於軍計，又善處人父子之間。」",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書十四·程昱郭嘉董昭劉曄蔣濟劉放傳·程昱傳》",
+          "quote": "魏書曰：太祖征馬",
+          "reason": "魏書曰注：太祖征馬超、文帝留守、田銀蘇伯反、賈信討降事，皆程昱事，無關羽；所注正文未摘錄。"
+        },
+        {
+          "id": "guanyu-excl-guojia-zhengwen-lvbu",
+          "source": "a04-014",
+          "paragraph": 10,
+          "from": "征呂布，三戰破之",
+          "through": "語在荀攸傳。",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書十四·程昱郭嘉董昭劉曄蔣濟劉放傳·郭嘉傳》",
+          "quote": "征呂布，三戰破之",
+          "reason": "郭嘉傳正文：征呂布三戰破之事，與關羽無關。"
+        },
+        {
+          "id": "guanyu-excl-guojia-fuzi-xiangji",
+          "source": "a04-014",
+          "paragraph": 10,
+          "from": "傅子曰：太祖欲引",
+          "through": "太祖曰：「善。」",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書十四·程昱郭嘉董昭劉曄蔣濟劉放傳·郭嘉傳》",
+          "quote": "傅子曰：太祖欲引",
+          "reason": "傅子曰注：太祖欲引軍還、嘉引項籍為喻勸急攻事，與關羽無關；所注正文未摘錄。"
+        },
+        {
+          "id": "guanyu-excl-guojia-weishu-beilaiben",
+          "source": "a04-014",
+          "paragraph": 10,
+          "from": "魏書曰：劉備來奔",
+          "through": "太祖笑曰：「君得之矣。」",
+          "work": "sanguozhi",
+          "citation": "《三國志·魏書十四·程昱郭嘉董昭劉曄蔣濟劉放傳·郭嘉傳》",
+          "quote": "魏書曰：劉備來奔",
+          "reason": "魏書曰注：劉備來奔為豫州牧、嘉論勿害備以招俊桀事，與關羽無關；所注正文未摘錄。"
         }
       ],
       "unresolved": []
