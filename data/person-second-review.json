@@ -262388,12 +262388,12 @@
         },
         {
           "id": "zhangfei-pei-wulu-nanjun-yide-qianren",
-          "work": "sanguozhi",
+          "work": "peizhu",
           "source": "a04-054",
           "paragraph": 6,
           "from": "使張益德將千人隨卿，卿分二千人追我，相為從夏水入截仁後，仁聞吾入必走。",
           "through": "瑜以二千人益之。",
-          "citation": "裴注引《吳錄》"
+          "citation": "《三國志·吳書九·周瑜魯肅呂蒙傳第九·周瑜傳》裴松之注引《吳錄》"
         },
         {
           "id": "zhangfei-zhouyuzhuan-xionghuji",
@@ -262680,9 +262680,11 @@
           "work": "jinshu",
           "source": "a05-081-ahcb",
           "paragraph": 61,
-          "term": "張飛",
-          "quote": "冀方比之張飛、關羽",
-          "reason": "本段為《晉書》劉遐傳，稱冀方以劉遐比之張飛、關羽，僅借張飛勇名作比況，不載張飛本人事跡，不另錄。"
+          "quote": "劉遐字正長，廣平易陽人也。",
+          "reason": "本段為《晉書》劉遐傳，稱冀方以劉遐比之張飛、關羽，僅借張飛勇名作比況，不載張飛本人事跡，不另錄。",
+          "from": "劉遐字正長，廣平易陽人也。",
+          "through": "以遐爲下邳內史，將軍如故。」",
+          "citation": "《晉書·卷八十一·列傳第五十一·劉遐傳》（異版文本）"
         },
         {
           "id": "zhangfei-excl-huayang-yanyan-jianfei",
@@ -264727,6 +264729,116 @@
           "citation": "《三國志·蜀書十五·鄧張宗楊傳第十五·楊戲傳》",
           "reason": "結贊「濟濟脩志，蜀之芬香。」及贊標籤，所贊為王國山等八人，無張飛提及；標籤止於塊界，through 止於人名「彊」。",
           "quote": "濟濟脩志，蜀之芬香。"
+        },
+        {
+          "id": "zhangfei-excl-zongyu-zideyan",
+          "work": "sanguozhi",
+          "source": "a04-045",
+          "paragraph": 8,
+          "from": "宗預字德豔，南陽安衆人也。",
+          "through": "宗預字德豔，南陽安衆人也。",
+          "citation": "《三國志·蜀書十五·鄧張宗楊傳第十五·宗預傳》",
+          "reason": "宗預字、籍貫事，無張飛提及，不摘錄。",
+          "quote": "宗預字德豔，南陽安衆人也。"
+        },
+        {
+          "id": "zhangfei-excl-zongyu-jianxing-shiwu",
+          "work": "sanguozhi",
+          "source": "a04-045",
+          "paragraph": 8,
+          "from": "建興初，丞相亮以為主簿，遷參軍右中郎將。",
+          "through": "預荅曰：「卿七十不還兵，我六十何為不受邪？」",
+          "citation": "《三國志·蜀書十五·鄧張宗楊傳第十五·宗預傳》",
+          "reason": "宗預建興初為主簿參軍、使吳問答、鄧芝問答事，無張飛提及，不摘錄。",
+          "quote": "建興初，丞相亮以為主簿，遷參軍右中郎將。"
+        },
+        {
+          "id": "zhangfei-excl-zongyu-songzhi-ping",
+          "work": "peizhu",
+          "source": "a04-045",
+          "paragraph": 8,
+          "from": "臣松之以為芝以年啁預，是不自顧。",
+          "through": "又自說「年老多病，恐不復得奉聖顏」。",
+          "citation": "《三國志·蜀書十五·鄧張宗楊傳第十五·宗預傳》裴松之案",
+          "reason": "松之評宗預抗直、吳歷曰預臨別勸孫權事，無張飛提及，不摘錄；所注正文（使吳、鄧芝問答）未摘錄。",
+          "quote": "臣松之以為芝以年啁預，是不自顧。"
+        },
+        {
+          "id": "zhangfei-excl-zongyu-sunsheng-yue",
+          "work": "peizhu",
+          "source": "a04-045",
+          "paragraph": 8,
+          "from": "孫盛曰：夫帝王之保，唯道與義，道義旣建，雖小可大，殷、周是也。",
+          "through": "而云「吳不可無蜀，蜀不可無吳」，豈不諂哉！",
+          "citation": "《三國志·蜀書十五·鄧張宗楊傳第十五·宗預傳》裴注引孫盛曰",
+          "reason": "孫盛論帝王之保、譏預「吳不可無蜀」之言，無張飛提及，不摘錄；所注正文未摘錄。",
+          "quote": "孫盛曰：夫帝王之保，唯道與義，道義旣建，雖小可大，殷、周是也。"
+        },
+        {
+          "id": "zhangfei-excl-zongyu-naihuan-hou",
+          "work": "sanguozhi",
+          "source": "a04-045",
+          "paragraph": 8,
+          "from": "乃還。遷後將軍，督永安，就拜征西大將軍，賜爵關內侯。",
+          "through": "遂不往。",
+          "citation": "《三國志·蜀書十五·鄧張宗楊傳第十五·宗預傳》",
+          "reason": "宗預還蜀後拜將、廖化過預事，無張飛提及，不摘錄。",
+          "quote": "乃還。遷後將軍，督永安，就拜征西大將軍，賜爵關內侯。"
+        },
+        {
+          "id": "zhangfei-excl-zhouyu-nanjun-bingwei",
+          "work": "sanguozhi",
+          "source": "a04-054",
+          "paragraph": 6,
+          "from": "瑜與程普又進南郡，與仁相對，各隔大江。",
+          "through": "兵未交鋒，",
+          "citation": "《三國志·吳書九·周瑜魯肅呂蒙傳第九·周瑜傳》",
+          "reason": "瑜、程普進南郡與曹仁對峙事，無張飛提及，不摘錄；through 止於逗號（句之收束在後正文「瑜即遣甘寧前據夷陵。」內，同 cr-excl-163 例）。",
+          "quote": "瑜與程普又進南郡，與仁相對，各隔大江。"
+        },
+        {
+          "id": "zhangfei-excl-wulu-ren-shoujiangling",
+          "work": "peizhu",
+          "source": "a04-054",
+          "paragraph": 6,
+          "from": "吳錄曰：備謂瑜云：「仁守江陵城，城中糧多，足為疾害。",
+          "through": "吳錄曰：備謂瑜云：「仁守江陵城，城中糧多，足為疾害。",
+          "citation": "《三國志·吳書九·周瑜魯肅呂蒙傳第九·周瑜傳》裴松之注引《吳錄》",
+          "reason": "吳錄曰備謂瑜云前半：仁守江陵、城中糧多事，無張飛提及（張益德句已摘錄）；引文開引號在本 span 內、閉引號在摘錄 span 內，單 span 免驗引號配對（同劉璋 a04-032:11 獻帝春秋曰例）。",
+          "quote": "吳錄曰：備謂瑜云：「仁守江陵城，城中糧多，足為疾害。"
+        },
+        {
+          "id": "zhangfei-excl-zhouyu-ganning-yiling",
+          "work": "sanguozhi",
+          "source": "a04-054",
+          "paragraph": 6,
+          "from": "瑜即遣甘寧前據夷陵。",
+          "through": "仁由是遂退。",
+          "citation": "《三國志·吳書九·周瑜魯肅呂蒙傳第九·周瑜傳》",
+          "reason": "瑜遣甘寧據夷陵、呂蒙計救寧、瑜中流矢、曹仁退事，無張飛提及，不摘錄。",
+          "quote": "瑜即遣甘寧前據夷陵。"
+        },
+        {
+          "id": "zhangfei-excl-zhouyu-bai-pianjiangjun",
+          "work": "sanguozhi",
+          "source": "a04-054",
+          "paragraph": 7,
+          "from": "權拜瑜偏將軍，領南郡太守。",
+          "through": "瑜上疏曰：「",
+          "citation": "《三國志·吳書九·周瑜魯肅呂蒙傳第九·周瑜傳》",
+          "reason": "權拜瑜偏將軍領南郡太守、備領荊州牧詣京見權、瑜上疏曰標籤事，無張飛提及，不摘錄；引文開引號在本 span 末、閉引號在尾排除 span 內，摘錄居引文內部，單 span 免驗引號配對（同孔融上疏 a03-070:17 例）。",
+          "quote": "權拜瑜偏將軍，領南郡太守。"
+        },
+        {
+          "id": "zhangfei-excl-zhouyu-quan-buna",
+          "work": "sanguozhi",
+          "source": "a04-054",
+          "paragraph": 7,
+          "from": "」權以曹公在北方，當廣擥英雄，又恐備難卒制，故不納。",
+          "through": "」權以曹公在北方，當廣擥英雄，又恐備難卒制，故不納。",
+          "citation": "《三國志·吳書九·周瑜魯肅呂蒙傳第九·周瑜傳》",
+          "reason": "瑜上疏閉引號、權以曹公在北不納疏事，無張飛提及，不摘錄；引文閉引號在本 span 首、開引號在前半排除 span 內，單 span 免驗引號配對（同孔融上疏例）。",
+          "quote": "」權以曹公在北方，當廣擥英雄，又恐備難卒制，故不納。"
         }
       ],
       "unresolved": []
