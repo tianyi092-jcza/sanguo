@@ -262472,7 +262472,7 @@
           "work": "huayang",
           "source": "a06-006",
           "paragraph": 15,
-          "from": "主率張飛等進軍宕渠之蒙頭拒郃",
+          "from": "先\n主率張飛等進軍宕渠之蒙頭拒郃",
           "through": "從間道還南也",
           "citation": "《華陽國志》卷六·四部叢刊本"
         },
@@ -262481,7 +262481,7 @@
           "work": "huayang",
           "source": "a06-006",
           "paragraph": 17,
-          "from": "羽爲前將軍張飛爲右將軍馬超為左將軍",
+          "from": "關\n羽爲前將軍張飛爲右將軍馬超為左將軍",
           "through": "鉞",
           "citation": "《華陽國志》卷六·四部叢刊本"
         },
@@ -264971,6 +264971,204 @@
           "quote": "亮曰事\n急矣請奉命求救扵孫將軍時權軍柴桑既服先主\n大名又悅亮竒雅即遣周瑜程普水軍三萬助先主\n拒曹公大破公軍扵赤壁㷊其舫舟公引軍北歸先",
           "citation": "《華陽國志》卷六·四部叢刊本",
           "reason": "《華陽國志》卷六：亮曰事急矣請奉命求救於孫將軍，權遣周瑜程普水軍三萬助先主拒曹公，大破公軍於赤壁，公引軍北歸先——句止於段界，句之後半在下段 a06-006:11（段界截句，同 p0117 batch17 例）；皆諸葛亮周瑜事，無張飛。"
+        },
+        {
+          "id": "zhangfei-excl-huayang-nanping-sijun-leixu",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 11,
+          "from": "主以劉表長子江夏太守琦爲荆州剌史",
+          "through": "江雷緒率部曲數萬口稽\n顙",
+          "quote": "主以劉表長子江夏太守琦爲荆州剌史",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "《華陽國志》卷六：先主南平四郡（武陵金旋、長沙韓玄、桂陽趙範、零陵劉度皆降），廬江雷緒率部曲數萬口稽顙。皆荊州南平諸事，無張飛。"
+        },
+        {
+          "id": "zhangfei-excl-huayang-qibingsi-liang-guan-bai",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 11,
+          "from": "琦病死先主領荆州牧治公安孫權進妹恩好\n綢",
+          "through": "冦將軍領襄陽太守住江北",
+          "quote": "琦病死先主領荆州牧治公安孫權進妹恩好\n綢",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "琦病死，先主領荊州牧治公安，孫權進妹，亮為軍師中郎將督南三郡事，關羽為盪冦將軍領襄陽太守住江北。皆荊州初定拜官事，無張飛。"
+        },
+        {
+          "id": "zhangfei-excl-huayang-xianzhu-baidongzou-guanyu-ze",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 11,
+          "from": "初先主之敗東走也徑徃鄂無土地關羽",
+          "through": "日先主曰安知此不為福也",
+          "quote": "初先主之敗東走也徑徃鄂無土地關羽",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "初先主之敗東走鄂，關羽責之曰早從獵中言無今日，先主曰安知此不為福也。先主敗走、關羽責問事，無張飛。"
+        },
+        {
+          "id": "zhangfei-excl-huayang-dejingzhou-sunquan-gongfashu",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 11,
+          "from": "及得荆州復有人衆孫權遣使求共伐蜀",
+          "through": "伐蜀又曰雅頋\n以隆成",
+          "quote": "及得荆州復有人衆孫權遣使求共伐蜀",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "及得荊州復有人眾，孫權遣使求共伐蜀。孫權求共伐蜀事，無張飛。"
+        },
+        {
+          "id": "zhangfei-excl-huayang-kongming-muxiong-yinguan",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 11,
+          "from": "諸葛孔明母兄在呉可令相并主簿\n殷",
+          "through": "去矣今但可讃之言新據",
+          "quote": "諸葛孔明母兄在呉可令相并主簿\n殷",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "諸葛孔明母兄在吳可令相并，主簿殷觀曰若為吳先驅大事去矣，今但可讚之言新據。殷觀諫止為吳先驅事，無張飛；段末截句，續於下段。"
+        },
+        {
+          "id": "zhangfei-excl-huayang-xianzhu-bao-sunquan-cheji",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 12,
+          "from": "諸郡未可以動彼必不越我而有蜀也先主乃報曰",
+          "through": "命權果輟\n計遷觀别駕",
+          "quote": "諸郡未可以動彼必不越我而有蜀也先主乃報曰",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "先主報孫權曰益州不明、得罪左右，庶幾將軍高義上匡漢下輔宗室，若必尋干戈備將放髮於山林，權果輟計，遷觀別駕。先主覆孫權共伐蜀事，無張飛。"
+        },
+        {
+          "id": "zhangfei-excl-huayang-fazheng-ying-xianzhu-rushu",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 12,
+          "from": "十六年益州牧劉璋遣法正迎遂西\n入益州",
+          "through": "十六年益州牧劉璋遣法正迎遂西\n入益州",
+          "quote": "十六年益州牧劉璋遣法正迎遂西\n入益州",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "十六年益州牧劉璋遣法正迎，先主遂西入益州。法正迎先主入蜀事，無張飛。"
+        },
+        {
+          "id": "zhangfei-excl-huayang-keshu-zhijiuban-ci-jiangshi",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 12,
+          "from": "建安十九年先主克蜀蜀中豐冨盛樂置",
+          "through": "中金銀頒賜將士還其糓\n帛",
+          "quote": "建安十九年先主克蜀蜀中豐冨盛樂置",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "建安十九年先主克蜀，蜀中豐冨盛樂，置酒大會饗食三軍，取蜀城中金銀頒賜將士還其穀帛。克蜀置酒、頒賜將士通敘，無張飛專指（有名賞賜已另摘）。"
+        },
+        {
+          "id": "zhangfei-excl-huayang-machao-xujing-fazheng-shuo",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 12,
+          "from": "馬超平西將軍不用許靖法正說曰有",
+          "through": "也然其浮名稱播海内人將謂",
+          "quote": "馬超平西將軍不用許靖法正說曰有",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "馬超平西將軍不用許靖，法正說曰有獲虛譽而無實者靖也，然其浮名稱播海內，人將謂……。馬超拜官、法正論許靖事，無張飛；段末截句，續於下段。"
+        },
+        {
+          "id": "zhangfei-excl-huayang-quan-yinglu-posanba",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 15,
+          "from": "權爲護軍迎魯魯已北降曹公權破公所署三巴太",
+          "through": "三巴太\n守杜濩",
+          "quote": "權爲護軍迎魯魯已北降曹公權破公所署三巴太",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "權為護軍迎魯，魯已北降曹公，權破曹公所署三巴太守杜濩。迎魯、破三巴太守事，無張飛。"
+        },
+        {
+          "id": "zhangfei-excl-huayang-caogong-liu-shou-hanzhong",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 15,
+          "from": "朴胡袁約等公留征西將軍夏侯&KR1697;益",
+          "through": "中公東還郃數犯掠巴界",
+          "quote": "朴胡袁約等公留征西將軍夏侯&KR1697;益",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "公留征西將軍夏侯淵、益州剌史趙顒及張郃守漢中，公東還，郃數犯掠巴界。曹公留守漢中、張郃犯掠巴界事，無張飛。"
+        },
+        {
+          "id": "zhangfei-excl-huayang-jianan21-xianzhu-huanchengdu",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 15,
+          "from": "二十一年先主\n還成都",
+          "through": "二十一年先主\n還成都",
+          "quote": "二十一年先主\n還成都",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "二十一年先主還成都。先主還成都事，無張飛。"
+        },
+        {
+          "id": "zhangfei-excl-huayang-fazheng-jin-hanzhong-ce",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 15,
+          "from": "二十二年蜀郡太守法正進曰曺操一舉",
+          "through": "從之以問儒林校尉西周羣羣對曰",
+          "quote": "二十二年蜀郡太守法正進曰曺操一舉",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "二十二年蜀郡太守法正進曰曹操一舉降張魯定漢中，不因此勢以圖巴蜀而留淵郃身遽北還，非智不逮力不足，將內有憂逼耳，今算淵郃才略不勝我將，率舉眾往討則必可擒，天以與我時不可失也，先主從之，以問儒林校尉西周群，群對曰……。法正進取漢中之策事，無張飛；段末截句，續於下段。"
+        },
+        {
+          "id": "zhangfei-excl-huayang-wulan-leitong-zhangyu-zhanyan",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 17,
+          "from": "内徙先主遣將呉蘭雷同入武都皆没乃舉群茂才",
+          "through": "卯之間當失漢㐫年在庚子誅",
+          "quote": "内徙先主遣將呉蘭雷同入武都皆没乃舉群茂才",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "內徙，先主遣將吳蘭、雷同入武都皆沒，乃舉群茂才；時州後部司馬張裕亦知占術，坐漏言言先主得蜀寅卯之間當失漢，凶年在庚子，誅。吳蘭雷同入武都、張裕漏言被誅事，無張飛。"
+        },
+        {
+          "id": "zhangfei-excl-huayang-caogong-weiwang-fazheng-ce",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 17,
+          "from": "曺公為魏王王\n西征聞法正",
+          "through": "略盡獨不得正邪",
+          "quote": "曺公為魏王王\n西征聞法正",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "曹公為魏王，王西征，聞法正策曰固知玄德不辨此，又曰吾收姧雄略盡，獨不得正邪。曹公為魏王、聞法正策事，無張飛。"
+        },
+        {
+          "id": "zhangfei-excl-huayang-hanzhongwang-bai-guan-qian",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 17,
+          "from": "羣下上先主為漢中王大司馬\n以許靖",
+          "through": "府武陵廖丘爲侍中",
+          "quote": "羣下上先主為漢中王大司馬\n以許靖",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "群下上先主為漢中王，大司馬以許靖為太傅，法正為尚書令，零陵賴恭為太常，南陽黃權為光祿勳，王謀為少府，武陵廖丘為侍中。漢中王拜官前半事，無張飛（關羽以下拜官已另摘）。"
+        },
+        {
+          "id": "zhangfei-excl-huayang-huangzhong-zhaoyun-bai-guan",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 17,
+          "from": "又以黄忠為後將軍趙雲翊軍將軍其餘",
+          "through": "軍其餘各進官\n號",
+          "quote": "又以黄忠為後將軍趙雲翊軍將軍其餘",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "又以黃忠為後將軍，趙雲翊軍將軍，其餘各進官號。黃忠、趙雲拜官事，無張飛。"
+        },
+        {
+          "id": "zhangfei-excl-huayang-zhugeliang-lun-huangzhong",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 17,
+          "from": "軍師諸葛亮曰黄忠名望本非關張馬超之倫也",
+          "through": "今張馬在近親見其功猶可喻指關遥聞之恐必不",
+          "quote": "軍師諸葛亮曰黄忠名望本非關張馬超之倫也",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "軍師諸葛亮曰黃忠名望本非關張馬超之倫也，今張馬在近親見其功，猶可喻指，關遙聞之恐必不……。諸葛亮論黃忠名望事，張僅單字提及、非全字「張飛」，依人名全字匹配不摘；段末截句。"
         }
       ],
       "unresolved": []
