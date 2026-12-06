@@ -257464,7 +257464,7 @@
           "work": "huayang",
           "source": "a06-006",
           "paragraph": 6,
-          "from": "關羽見獲",
+          "from": "妻子及\n關羽見獲",
           "through": "公聞而義之",
           "citation": "《華陽國志》卷六·四部叢刊本"
         },
@@ -258004,6 +258004,15 @@
           "from": "吳書曰：肅欲與羽會語，諸將疑恐有變，議不可往。肅曰：「今日之事，宜相開譬。劉備負",
           "through": "，而負恃弱衆以圖力爭，師曲為老，將何獲濟？」羽無以荅。備遂割湘水為界，於是罷軍。",
           "citation": "《三國志·吳書九·周瑜魯肅呂蒙傳第九 魯肅傳》裴松之注引《吳書》"
+        },
+        {
+          "id": "guanyu-hygz-ze-xianzhu-liezhong-yan",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 11,
+          "from": "關羽責\n之曰",
+          "through": "安知此不為福也\n",
+          "citation": "《華陽國志》卷六·四部叢刊本"
         }
       ],
       "exclusions": [
@@ -261537,6 +261546,171 @@
           "through": "公慮失英豪",
           "citation": "《華陽國志》卷六·四部叢刊本",
           "reason": "此段末為公謀臣程昱郭嘉勸公殺先主、公慮失英豪事，與關羽無關，不另錄。末句跨段界，續於下段「望不許」。"
+        },
+        {
+          "id": "guanyu-excl-yuanshu-dongcheng-yidaizhao",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 5,
+          "quote": "望不許　袁術自淮南欲經徐州北就袁紹獻帝舅\n車騎將軍董承",
+          "from": "望不許　袁術自淮南欲經徐州北就袁紹獻帝舅\n車騎將軍董承",
+          "through": "將行未發",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "此段前半為袁術自淮南欲經徐州北就袁紹、獻帝舅車騎將軍董承受命衣帶中宻詔當殺曺公、承先與先主及種輯吳子蘭王子服等同謀以將行未發事，皆與關羽無關，不另錄。段首「望不許」承上段「公慮失英豪」之句。"
+        },
+        {
+          "id": "guanyu-excl-qingmei-zhujiu",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 5,
+          "quote": "公從容謂先主曰天下英雄惟使君與操\n",
+          "from": "公從容謂先主曰天下英雄惟使君與操\n",
+          "through": "公亦悔失言",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "此段為公從容謂先主曰天下英雄惟使君與操、青梅煮酒、先主方食失匕箸、會天震雷、先主曰聖人言迅雷風烈必變、公亦悔失言事，皆與關羽無關，不另錄。"
+        },
+        {
+          "id": "guanyu-excl-huanpei-dongxing-sha-chezhou",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 5,
+          "quote": "先主還沛解公使覘之見其\n方披",
+          "from": "先主還沛解公使覘之見其\n方披",
+          "through": "先主遂殺徐州剌史車胄以叛",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "此段為先主還沛、解公使覘之、方披䓗、厮人不端正舉杖擊之、其夜先主急東行、昱嘉復言之、公馳使追之不及、先主遂殺徐州剌史車胄以叛事，皆與關羽無關，不另錄。"
+        },
+        {
+          "id": "guanyu-excl-shenhuan-xiaopei-chengmouxie",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 5,
+          "quote": "身還小沛而承等謀洩受誅　",
+          "from": "身還小沛而承等謀洩受誅　",
+          "through": "先主衆數",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "此段末為先主身還小沛、承等謀洩受誅事，與關羽無關，不另錄。末句跨段界，續於下段「萬遣從事北海孫乾自結扵袁紹」。"
+        },
+        {
+          "id": "guanyu-excl-sunqian-liudai-wangzhong",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 6,
+          "quote": "萬遣從事北海孫乾自結扵袁紹",
+          "from": "萬遣從事北海孫乾自結扵袁紹",
+          "through": "公遣將軍劉岱王\n忠擊之不克",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "此段前半為先主衆數萬遣從事北海孫乾自結扵袁紹、公遣將軍劉岱王忠擊之不克事，皆與關羽無關，不另錄。段首「萬」承上段「先主衆數」之句。"
+        },
+        {
+          "id": "guanyu-excl-wunian-dongzheng-baisha",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 6,
+          "quote": "五年公東征先主",
+          "from": "五年公東征先主",
+          "through": "先主敗績",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "此段為建安五年公東征先主、先主敗績事，與關羽無關，不另錄；其後「妻子及關羽見獲」已另立摘錄。"
+        },
+        {
+          "id": "guanyu-excl-shisui",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 6,
+          "quote": "是歲",
+          "from": "是歲",
+          "through": "是歲",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "此段末僅「是歲」二字，句跨段界，續於下段「紹征官渡遣梟將顔良攻東郡」，無獨立內容，不另錄。"
+        },
+        {
+          "id": "guanyu-excl-longzhong-dui-yushui",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 9,
+          "quote": "璋闇弱張魯在北國冨民殷而不知卹賢能之士思\n得眀君",
+          "from": "璋闇弱張魯在北國冨民殷而不知卹賢能之士思\n得眀君",
+          "through": "自以爲猶魚得\n水也",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "此段前半為諸葛亮隆中對（璋闇弱、張魯在北、跨有荆益、西和諸戎、南撫夷越、結好孫權、内脩政理、命一上將將荆州之軍、將軍身率益州之衆、霸業可成漢室可興）及先主曰善、與亮情好日宻猶魚得水事，皆與關羽無關，不另錄。"
+        },
+        {
+          "id": "guanyu-excl-shisannian-biaozu-dangyang",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 9,
+          "quote": "十三年表卒少子琮襲位",
+          "from": "十三年表卒少子琮襲位",
+          "through": "日行十餘\n里",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "此段為建安十三年劉表卒、少子琮襲位、曹公南征、琮遣使請降、先主屯樊不知曹公卒至、至宛乃知、遂將其衆去、比到當陽衆十餘萬人車數千兩日行十餘里事，皆與關羽無關，不另錄。"
+        },
+        {
+          "id": "guanyu-excl-huowei-suxing",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 9,
+          "quote": "或謂先主曰宐速行",
+          "from": "或謂先主曰宐速行",
+          "through": "雖擁",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "此段末為或謂先主曰宐速行雖擁，句跨段界，續於下段「大衆被甲者少曹公軍至何以」，無關於羽的新史實，不另錄。"
+        },
+        {
+          "id": "guanyu-excl-qi-jingzhou-nanping-sijun",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 11,
+          "quote": "以劉表長子江夏太守琦爲荆州剌史",
+          "from": "以劉表長子江夏太守琦爲荆州剌史",
+          "through": "廬江雷緒率部曲數萬口稽\n顙",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "此段前半為先主以劉表長子江夏太守琦為荆州剌史、先主南平四郡（武陵太守金旋、長沙太守韓玄、桂陽太守趙範、零陵太守劉度皆降）、廬江雷緒率部曲數萬口稽顙事，皆與關羽無關，不另錄。段首「主」字承上段末「先」字（「先主」一詞跨段切分），作豁免間隙。"
+        },
+        {
+          "id": "guanyu-excl-qibingsi-ling-jingzhoumu",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 11,
+          "quote": "琦病死先主領荆州牧治公安孫權",
+          "from": "琦病死先主領荆州牧治公安孫權",
+          "through": "進妹恩好\n綢繆以亮爲軍師中郎將督南三郡事",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "此段為琦病死、先主領荆州牧治公安、孫權進妹恩好綢繆、以亮為軍師中郎將督南三郡事，皆與關羽無關，不另錄。"
+        },
+        {
+          "id": "guanyu-excl-zhangfei-zhenglu-chubaizou-e",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 11,
+          "quote": "張飛爲征虜將軍宐都\n太守　",
+          "from": "張飛爲征虜將軍宐都\n太守　",
+          "through": "初先主之敗東走也徑徃鄂無土地",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "此段為張飛為征虜將軍宐都太守、初先主之敗東走徑徃鄂無土地事，主角為張飛、先主，與關羽無關，不另錄；其後「關羽責之曰」已另立摘錄。"
+        },
+        {
+          "id": "guanyu-excl-dejingzhou-qiu-gongfashu",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 11,
+          "quote": "及得荆州復有人衆",
+          "from": "及得荆州復有人衆",
+          "through": "雅頋\n以隆成",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "此段為及得荆州復有人衆、孫權遣使求共伐蜀、又曰雅頋以隆成事，皆與關羽無關，不另錄。"
+        },
+        {
+          "id": "guanyu-excl-kongming-muxiong-yinguan",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 11,
+          "quote": "諸葛孔明母兄在呉可令相并主",
+          "from": "諸葛孔明母兄在呉可令相并主",
+          "through": "言新據",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "此段末為諸葛孔明母兄在呉可令相并、主簿殷觀曰若為呉先驅大事去矣、今但可讃之言新據事，皆與關羽無關，不另錄。末句跨段界，續於下段「諸郡未可以動彼必不越我而」。"
         }
       ],
       "unresolved": []
