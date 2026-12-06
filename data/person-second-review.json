@@ -262319,18 +262319,18 @@
           "work": "sanguozhi",
           "source": "a04-037",
           "paragraph": 9,
-          "from": "張益德數萬之衆已定巴東",
-          "through": "將何以禦之？",
+          "from": "空爾相守，猶不相堪，今張益德數萬之衆已定巴東，",
+          "through": "，將何以禦之？",
           "citation": "《三國志·蜀書七·龐統法正傳第七·法正傳》"
         },
         {
           "id": "zhangfei-liuba-su",
-          "work": "sanguozhi",
+          "work": "peizhu",
           "source": "a04-039",
           "paragraph": 5,
-          "from": "張飛甞就巴宿",
-          "through": "飛遂忿恚。",
-          "citation": "《三國志·蜀書九·劉彭廖李劉魏楊傳第九·劉巴傳》"
+          "from": "零陵先賢傳曰：張飛甞就巴宿，",
+          "through": "當與人議之耳。」",
+          "citation": "《三國志·蜀書九·董劉馬陳董呂傳第九·劉巴傳》裴松之注引《零陵先賢傳》"
         },
         {
           "id": "zhangfei-liufengzhuan-suliu-xishang",
@@ -262527,7 +262527,7 @@
           "source": "a04-036",
           "paragraph": 9,
           "from": "飛呵顏曰",
-          "through": "引為賔客",
+          "through": "引為賔客。",
           "citation": "《三國志·蜀書六·關張馬黃趙傳第六·張飛傳》"
         },
         {
@@ -262592,6 +262592,42 @@
           "from": "張飛字益德，涿郡人也，少與關羽俱事先主。",
           "through": "表卒，曹公入荊州，先主奔江南。",
           "citation": "《三國志·蜀書六·關張馬黃趙傳第六·張飛傳》"
+        },
+        {
+          "id": "zhangfei-feizhuan-yidu-suliu-jiangzhou",
+          "work": "sanguozhi",
+          "source": "a04-036",
+          "paragraph": 9,
+          "from": "先主旣定江南，以飛為宜都太守、征",
+          "through": "至江州，破璋將巴郡太守嚴顏，生獲顏。",
+          "citation": "《三國志·蜀書六·關張馬黃趙傳第六·張飛傳》"
+        },
+        {
+          "id": "zhangfei-pei-huayang-yan-tan",
+          "work": "peizhu",
+          "source": "a04-036",
+          "paragraph": 9,
+          "from": "華陽國志曰：初，先主入蜀，至巴郡，顏拊心",
+          "through": "放虎自衞也！」",
+          "citation": "《三國志·蜀書六·關張馬黃趙傳第六·張飛傳》裴注引《華陽國志》"
+        },
+        {
+          "id": "zhangfei-feizhuan-huichengdu-cijin-baxi",
+          "work": "sanguozhi",
+          "source": "a04-036",
+          "paragraph": 9,
+          "from": "飛所過戰克，",
+          "through": "以飛領巴西太守。",
+          "citation": "《三國志·蜀書六·關張馬黃趙傳第六·張飛傳》"
+        },
+        {
+          "id": "zhangfei-liuba-zhangzhao-lun-ba",
+          "work": "peizhu",
+          "source": "a04-039",
+          "paragraph": 5,
+          "from": "零陵先賢傳曰：輔吳將軍張昭甞對孫權論巴褊阨，不當拒張飛太甚。權曰",
+          "through": "何足稱為高士乎？」",
+          "citation": "《三國志·蜀書九·董劉馬陳董呂傳第九·劉巴傳》裴松之注引《零陵先賢傳》"
         }
       ],
       "exclusions": [
@@ -264372,6 +264408,116 @@
           "citation": "《三國志·蜀書六·關張馬黃趙傳第六》",
           "reason": "馬超阻戎負勇以覆其族惜哉能因窮致泰不猶愈乎、黃忠趙雲彊摯壯猛並作爪牙其灌滕之徒歟，皆評曰論馬超、黃忠、趙雲句，無張飛提及（關張評句已摘錄），不摘錄；評曰非單傳、保留卷題合稱。",
           "quote": "馬超阻戎負勇，以覆其族，惜哉！"
+        },
+        {
+          "id": "zhangfei-excl-liuba-cong-jiaozhi",
+          "work": "sanguozhi",
+          "source": "a04-039",
+          "paragraph": 5,
+          "from": "巴復從交阯至蜀。",
+          "through": "巴復從交阯至蜀。",
+          "citation": "《三國志·蜀書九·董劉馬陳董呂傳第九·劉巴傳》",
+          "reason": "劉巴自交阯還蜀事，無張飛提及，不摘錄。",
+          "quote": "巴復從交阯至蜀。"
+        },
+        {
+          "id": "zhangfei-excl-liuba-ru-jiaozhi",
+          "work": "peizhu",
+          "source": "a04-039",
+          "paragraph": 5,
+          "from": "零陵先賢傳曰：巴入交阯，更姓為張。",
+          "through": "每大事輒以咨訪。",
+          "citation": "《三國志·蜀書九·董劉馬陳董呂傳第九·劉巴傳》裴松之注引《零陵先賢傳》",
+          "reason": "劉巴入交阯、更姓為張、與士爕計議不合、見劉璋事，無張飛提及，不摘錄。",
+          "quote": "零陵先賢傳曰：巴入交阯，更姓為張。"
+        },
+        {
+          "id": "zhangfei-excl-songzhi-liuba-xiaolian",
+          "work": "peizhu",
+          "source": "a04-039",
+          "paragraph": 5,
+          "from": "臣松之案：劉焉在漢靈帝時已經宗正太常，",
+          "through": "先主不責。",
+          "citation": "《三國志·蜀書九·董劉馬陳董呂傳第九·劉巴傳》裴松之案",
+          "reason": "松之案劉焉舉孝廉年代、巴辭謝罪負事，無張飛提及，不摘錄。",
+          "quote": "臣松之案：劉焉在漢靈帝時已經宗正太常，"
+        },
+        {
+          "id": "zhangfei-excl-liuba-jian-bei",
+          "work": "peizhu",
+          "source": "a04-039",
+          "paragraph": 5,
+          "from": "零陵先賢傳曰：璋遣法正迎劉備，巴諫曰：「備，雄人",
+          "through": "先主辟為左將軍西曹掾。",
+          "citation": "《三國志·蜀書九·董劉馬陳董呂傳第九·劉巴傳》裴松之注引《零陵先賢傳》",
+          "reason": "劉巴諫璋迎備、閉門稱疾、先主辟為左將軍西曹掾事，無張飛提及，不摘錄。",
+          "quote": "零陵先賢傳曰：璋遣法正迎劉備，巴諫曰：「備，雄人"
+        },
+        {
+          "id": "zhangfei-excl-liuba-zhibaiqian",
+          "work": "peizhu",
+          "source": "a04-039",
+          "paragraph": 5,
+          "from": "初攻劉璋，備與士衆約：",
+          "through": "非公事不言。",
+          "citation": "《三國志·蜀書九·董劉馬陳董呂傳第九·劉巴傳》裴松之注引《零陵先賢傳》",
+          "reason": "劉巴鑄直百錢平物賈、府庫充實、為尚書後代法正為尚書令、躬履清儉事，無張飛提及，不摘錄。",
+          "quote": "初攻劉璋，備與士衆約："
+        },
+        {
+          "id": "zhangfei-excl-liuba-jian-mao",
+          "work": "peizhu",
+          "source": "a04-039",
+          "paragraph": 5,
+          "from": "零陵先賢傳曰：是時中夏人情未一，",
+          "through": "甚敬重焉。",
+          "citation": "《三國志·蜀書九·董劉馬陳董呂傳第九·劉巴傳》裴松之注引《零陵先賢傳》",
+          "reason": "劉巴諫備即真、雍茂被殺、巴作策命、章武二年卒、陳羣問巴消息事，無張飛提及，不摘錄。",
+          "quote": "零陵先賢傳曰：是時中夏人情未一，"
+        },
+        {
+          "id": "zhangfei-excl-fazheng-zhengdu-shuo-zhang",
+          "work": "sanguozhi",
+          "source": "a04-037",
+          "paragraph": 9,
+          "from": "鄭度說璋曰：華陽國志曰：度，廣漢人，為州從事。",
+          "through": "將不復以持乆也。",
+          "citation": "《三國志·蜀書七·龐統法正傳第七·法正傳》",
+          "reason": "鄭度說璋堅壁清野、法正料其不用、璋黜度、正牋前半論形勢事，無張飛提及（張益德句已摘錄）；正牋引文開引號在本 span 內、閉引號在後半排除 span 末，單 span 免驗引號配對（同楊阜 a04-025:22 營宮室上疏例）。",
+          "quote": "鄭度說璋曰：華陽國志曰：度，廣漢人，為州從事。"
+        },
+        {
+          "id": "zhangfei-excl-fazheng-jian-houban",
+          "work": "sanguozhi",
+          "source": "a04-037",
+          "paragraph": 9,
+          "from": "本為明將軍計者，必謂此軍縣遠無糧",
+          "through": "以保尊門。」",
+          "citation": "《三國志·蜀書七·龐統法正傳第七·法正傳》",
+          "reason": "法正牋後半論荊州道通、孫車騎後繼、益州三分亡二、勸璋圖變化事，無張飛提及；正牋引文閉引號在本 span 末、開引號在前半排除 span 內，單 span 免驗引號配對（同楊阜例）。",
+          "quote": "本為明將軍計者，必謂此軍縣遠無糧"
+        },
+        {
+          "id": "zhangfei-excl-liufeng-shi",
+          "work": "sanguozhi",
+          "source": "a04-040",
+          "paragraph": 1,
+          "from": "劉封者，本羅侯寇氏之子，長沙劉氏之甥也。先",
+          "through": "氣力過人，",
+          "citation": "《三國志·蜀書十·劉彭廖李劉魏楊傳第十·劉封傳》",
+          "reason": "劉封出身、為先主養子、年二十餘有武藝事，無張飛提及；through 止於逗號（句之收束在後摘錄 span 內，同 zhanghe-excl-218 例）。",
+          "quote": "劉封者，本羅侯寇氏之子，長沙劉氏之甥也。先"
+        },
+        {
+          "id": "zhangfei-excl-liufeng-fu-jun",
+          "work": "sanguozhi",
+          "source": "a04-040",
+          "paragraph": 1,
+          "from": "益州旣定，以封為副軍中郎將。",
+          "through": "益州旣定，以封為副軍中郎將。",
+          "citation": "《三國志·蜀書十·劉彭廖李劉魏楊傳第十·劉封傳》",
+          "reason": "益州既定、以封為副軍中郎將事，無張飛提及，不摘錄。",
+          "quote": "益州旣定，以封為副軍中郎將。"
         }
       ],
       "unresolved": []
