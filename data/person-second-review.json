@@ -287897,7 +287897,7 @@
           "work": "huayang",
           "source": "a06-010",
           "paragraph": 63,
-          "from": "楊洪字",
+          "from": "劉后初載實多良才季休忠亮經事能治",
           "through": "漢嘉太守黄元反後主從其計克元封關内侯後",
           "citation": "《華陽國志》卷十·四部叢刊本"
         },
@@ -287966,9 +287966,11 @@
           "work": "huayang",
           "source": "a06-010",
           "paragraph": 22,
-          "term": "楊洪",
-          "quote": "祗爲洪門下書佐",
-          "reason": "此段為《華陽國志》卷十何祗事蹟，楊洪僅作為何祗曾任職的上官背景出現，無楊洪具體事蹟，不另立條目。"
+          "quote": "君肅矯矯頴類倬群",
+          "reason": "此段為《華陽國志》卷十何祗事蹟，楊洪僅作為何祗曾任職的上官背景出現，無楊洪具體事蹟，不另立條目。",
+          "from": "君肅矯矯頴類倬群",
+          "through": "是以西土咸服諸葛亮之能攬㧞秀異也祗",
+          "citation": "《華陽國志》卷十·四部叢刊本"
         },
         {
           "id": "yhong-excl-004",
@@ -288099,6 +288101,105 @@
           "through": "等乃勸",
           "citation": "《華陽國志》卷六·四部叢刊本",
           "reason": "勸進表文（河洛符驗、周群黃氣）及章武元年再勸開端，楊洪僅為聯署人之一、列名句已另摘，表文本身無楊洪事蹟；尾句「等乃勸」止於段界、句未完整，續句在下段 a06-006:21「先主紹漢絶統即帝號」；同劉璋 liuzhang-excl-xianzhu-biao-qian 例。"
+        },
+        {
+          "id": "yhong-excl-016",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 25,
+          "quote": "直若在則能制主上使不東行",
+          "from": "直若在則能制主上使不東行",
+          "through": "拜&KR0686;子僉左右郎將",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "段首承上段丞相亮歎法孝直句之續，八月司徒靖卒、是歲驃騎將軍馬超卒臨沒上疏事，無楊洪提及。"
+        },
+        {
+          "id": "yhong-excl-017",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 25,
+          "quote": "冬十月詔丞相亮營南北",
+          "from": "冬十月詔丞相亮營南北",
+          "through": "元燒臨卭城",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "冬十月詔丞相亮營南北郊、孫權聞先主在白帝遣使請和、先主寢疾、黃元舉郡拒守、三年春正月召亮省疾、元燒臨卭城事，無楊洪提及；楊洪啟太子伐元句已另摘（yhong-hy-003）。"
+        },
+        {
+          "id": "yhong-excl-018",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 25,
+          "quote": "　二月",
+          "from": "　二月",
+          "through": "二月",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "段界截句：「二月」為下段「亮至永安」句之時間頭，句之收束不在本段；同劉璋 liuzhang-excl-huayang-zhuan-guanshang 例。"
+        },
+        {
+          "id": "yhong-excl-019",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 0,
+          "quote": "華陽國志卷苐七",
+          "from": "華陽國志卷苐七",
+          "through": "襲位時\n年十七",
+          "citation": "《華陽國志》卷七·四部叢刊本",
+          "reason": "卷題「華陽國志卷苐七、劉後主志」及後主諱禪字公嗣、襲位時年十七事，無楊洪提及。"
+        },
+        {
+          "id": "yhong-excl-020",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 0,
+          "quote": "建興元年夏五月後主即位",
+          "from": "建興元年夏五月後主即位",
+          "through": "襄陽向\n寵及",
+          "citation": "《華陽國志》卷七·四部叢刊本",
+          "reason": "建興元年夏五月後主即位、尊皇后吳氏曰皇太后、大赦改元、立皇后張氏、封丞相亮武鄉侯及李嚴、劉琰、趙雲、費觀、王連、向寵、魏延、吳懿諸將封侯前半事，無楊洪提及；楊洪封關內侯句已另摘（yhong-hy-004）。"
+        },
+        {
+          "id": "yhong-excl-021",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 0,
+          "quote": "南中諸郡竝叛亂",
+          "from": "南中諸郡竝叛亂",
+          "through": "遣尚書",
+          "citation": "《華陽國志》卷七·四部叢刊本",
+          "reason": "南中諸郡並叛亂、亮以新遭大喪未便加兵、遣尚書事，句未完整、止於段界；無楊洪提及；同劉璋 liuzhang-excl-huayang-zhuan-guanshang 例。"
+        },
+        {
+          "id": "yhong-excl-022",
+          "work": "huayang",
+          "source": "a06-010",
+          "paragraph": 22,
+          "quote": "伯紀成都人也",
+          "from": "伯紀成都人也",
+          "through": "讚立先主爲鴻臚方授公輔㑹䘚",
+          "citation": "《華陽國志》卷十·四部叢刊本",
+          "reason": "解文卿、鄭文伯諫公孫述降漢及何宗通經緯天官、讚立先主為鴻臚事，無楊洪提及。"
+        },
+        {
+          "id": "yhong-excl-023",
+          "work": "huayang",
+          "source": "a06-010",
+          "paragraph": 63,
+          "quote": "詣冀辟書不絶",
+          "from": "詣冀辟書不絶",
+          "through": "天子赦之",
+          "citation": "《華陽國志》卷十·四部叢刊本",
+          "reason": "段首承上段弔祭自拘、天子赦之事，無楊洪提及。"
+        },
+        {
+          "id": "yhong-excl-024",
+          "work": "huayang",
+          "source": "a06-010",
+          "paragraph": 63,
+          "quote": "叔通敦孝石生江汜",
+          "from": "叔通敦孝石生江汜",
+          "through": "察孝㢘永昌太守",
+          "citation": "《華陽國志》卷十·四部叢刊本",
+          "reason": "隗相養母至孝、吳順事母至孝事，無楊洪提及。"
         }
       ],
       "conclusions": [
