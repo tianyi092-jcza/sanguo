@@ -275307,6 +275307,46 @@
           "through": "見禮次麋笁，與簡雍同等。",
           "citation": "《三國志·蜀書八·孫乾傳》",
           "note": "他傳互證：先主定益州，孫乾自從事中郎為秉忠將軍，見禮次麋笁，與簡雍同等；以乾見禮次笁證麋竺見禮最優、為先主賓友之首。本段主角為孫乾，麋竺為見禮位次之準。"
+        },
+        {
+          "id": "mz-sg-xianzhu-taoqian-yiming",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 3,
+          "from": "謙病篤，謂別駕麋笁曰：「非劉備不能安此州也。」",
+          "through": "謙死，笁率州人迎先主，先主未敢當。",
+          "citation": "《三國志·蜀書二·先主傳》",
+          "note": "先主傳互證：陶謙病篤謂別駕麋笁曰「非劉備不能安此州也」，謙死，笁率州人迎先主；與本傳「後徐州牧陶謙辟為別駕從事……賴此復振」同事件、先主傳版，遺命引文見此。"
+        },
+        {
+          "id": "mz-sg-xianzhu-liubiao-xiangwen",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 8,
+          "from": "先主遣麋笁、孫乾與劉表相聞，表自郊迎，以上賔禮待之，益其兵，使屯新野。",
+          "through": "先主遣麋笁、孫乾與劉表相聞，表自郊迎，以上賔禮待之，益其兵，使屯新野。",
+          "citation": "《三國志·蜀書二·先主傳》",
+          "note": "先主傳：先主遣麋笁、孫乾與劉表相聞，表自郊迎，以上賔禮待之，益其兵，使屯新野；與孫乾傳「乾又與麋笁俱使劉表，皆如意指」同事件、先主傳版。"
+        },
+        {
+          "id": "mz-sg-xianzhu-binyou",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 14,
+          "from": "先主復領益州牧，諸葛亮為股肱，法正為謀主，關羽、張飛、馬超為爪牙，許靖、麋笁、簡雍為賔友。",
+          "through": "先主復領益州牧，諸葛亮為股肱，法正為謀主，關羽、張飛、馬超為爪牙，許靖、麋笁、簡雍為賔友。",
+          "citation": "《三國志·蜀書二·先主傳》",
+          "note": "先主復領益州牧，分任股肱、謀主、爪牙、賓友，許靖、麋笁、簡雍為賓友；證麋竺定蜀後為先主賓友。"
+        },
+        {
+          "id": "mz-sg-xianzhu-quanjin-shuming",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 21,
+          "from": "太傅許靖、安漢將軍糜笁、軍師將軍諸葛亮、",
+          "through": "太傅許靖、安漢將軍糜笁、軍師將軍諸葛亮、",
+          "citation": "《三國志·蜀書二·先主傳》",
+          "note": "章武元年勸進上言署名列首三人：太傅許靖、安漢將軍糜笁、軍師將軍諸葛亮；證麋竺時任安漢將軍、列勸進群臣。署名列止於頓號，餘列見排除（同許靖漢中王表文署名列 xj-sg-hanzhongwang-biao 例）。"
         }
       ],
       "exclusions": [
@@ -275375,6 +275415,259 @@
           "citation": "《三國志·蜀書八·簡雍傳》",
           "reason": "或曰注：簡雍本姓耿、隨音變之，簡雍家世，與麋竺無關。",
           "quote": "或曰：雍本姓耿"
+        },
+        {
+          "id": "mz-excl-007",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 3,
+          "from": "袁紹攻公孫瓚，先主與田楷東屯齊。",
+          "through": "謙表先主為豫州刺史，屯小沛。",
+          "citation": "《三國志·蜀書二·先主傳》",
+          "reason": "先主救徐州、陶謙表先主為豫州刺史事，先主、陶謙事，與麋竺無關。",
+          "quote": "袁紹攻公孫瓚，先主與田楷東屯齊。"
+        },
+        {
+          "id": "mz-excl-008",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 3,
+          "from": "下邳陳登謂先主曰",
+          "through": "先主遂領徐州。",
+          "citation": "《三國志·蜀書二·先主傳》",
+          "reason": "陳登、孔融勸先主領徐州事，無麋竺名。",
+          "quote": "下邳陳登謂先主曰"
+        },
+        {
+          "id": "mz-excl-009",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 3,
+          "from": "獻帝春秋曰",
+          "through": "誠副所望也。」",
+          "citation": "《三國志·蜀書二·先主傳》",
+          "reason": "獻帝春秋曰注：陳登等遣使詣袁紹奉先主為宗主、紹荅書，無麋竺；所注正文（先主遂領徐州）未摘錄。",
+          "quote": "獻帝春秋曰"
+        },
+        {
+          "id": "mz-excl-010",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 3,
+          "from": "袁術來攻先主",
+          "through": "先主轉軍海西。",
+          "citation": "《三國志·蜀書二·先主傳》",
+          "reason": "正文恢復：先主拒袁術、呂布襲下邳、虜先主妻子事，無麋竺。",
+          "quote": "袁術來攻先主"
+        },
+        {
+          "id": "mz-excl-011",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 3,
+          "from": "英雄記曰",
+          "through": "先主遣關羽守下邳。",
+          "citation": "《三國志·蜀書二·先主傳》",
+          "reason": "英雄記曰注：張飛守下邳、呂布取下邳、楊奉韓暹事，無麋竺。",
+          "quote": "英雄記曰"
+        },
+        {
+          "id": "mz-excl-012",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 8,
+          "from": "曹公旣破紹，自南擊先主。",
+          "through": "曹公旣破紹，自南擊先主。",
+          "citation": "《三國志·蜀書二·先主傳》",
+          "reason": "曹公旣破紹、自南擊先主句，曹公、先主事，無麋竺。",
+          "quote": "曹公旣破紹，自南擊先主。"
+        },
+        {
+          "id": "mz-excl-013",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 8,
+          "from": "荊州豪傑歸先主者日益多，表疑其心，陰禦之。",
+          "through": "荊州豪傑歸先主者日益多，表疑其心，陰禦之。",
+          "citation": "《三國志·蜀書二·先主傳》",
+          "reason": "荊州豪傑歸先主、表疑其心句，無麋竺。",
+          "quote": "荊州豪傑歸先主者日益多，表疑其心，陰禦之。"
+        },
+        {
+          "id": "mz-excl-014",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 8,
+          "from": "九州春秋曰",
+          "through": "是以悲耳。」",
+          "citation": "《三國志·蜀書二·先主傳》",
+          "reason": "九州春秋曰注：先主髀肉之嘆，無麋竺；所注正文未摘錄。",
+          "quote": "九州春秋曰"
+        },
+        {
+          "id": "mz-excl-015",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 8,
+          "from": "世語曰",
+          "through": "何去之速乎！」",
+          "citation": "《三國志·蜀書二·先主傳》",
+          "reason": "世語曰注：的盧墮檀溪事，無麋竺。",
+          "quote": "世語曰"
+        },
+        {
+          "id": "mz-excl-016",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 8,
+          "from": "孫盛曰",
+          "through": "此皆世俗妄說，非事實也。",
+          "citation": "《三國志·蜀書二·先主傳》",
+          "reason": "孫盛曰注：駁世語的盧事為妄說，無麋竺。",
+          "quote": "孫盛曰"
+        },
+        {
+          "id": "mz-excl-017",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 8,
+          "from": "使拒夏侯惇、于禁等於博望。",
+          "through": "為伏兵所破。",
+          "citation": "《三國志·蜀書二·先主傳》",
+          "reason": "正文恢復：拒夏侯惇、于禁於博望事，無麋竺。",
+          "quote": "使拒夏侯惇、于禁等於博望。"
+        },
+        {
+          "id": "mz-excl-018",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 14,
+          "from": "十九年夏，雒城破，",
+          "through": "十九年夏，雒城破，",
+          "citation": "《三國志·蜀書二·先主傳》",
+          "reason": "十九年夏雒城破句，劉璋事；止於逗號，句之收束在後正文恢復句「進圍成都數十日，璋出降。」內，同劉璋 liuzhang-sgz-xianzhu-luocheng-214 例。",
+          "quote": "十九年夏，雒城破，"
+        },
+        {
+          "id": "mz-excl-019",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 14,
+          "from": "益部耆舊雜記曰",
+          "through": "先主歎惜焉。",
+          "citation": "《三國志·蜀書二·先主傳》",
+          "reason": "益部耆舊雜記曰注：張任守雒城、禽任事，無麋竺；所注正文（雒城破）未摘錄。",
+          "quote": "益部耆舊雜記曰"
+        },
+        {
+          "id": "mz-excl-020",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 14,
+          "from": "進圍成都數十日，璋出降。",
+          "through": "進圍成都數十日，璋出降。",
+          "citation": "《三國志·蜀書二·先主傳》",
+          "reason": "正文恢復：進圍成都數十日，璋出降句，劉璋事，無麋竺。",
+          "quote": "進圍成都數十日，璋出降。"
+        },
+        {
+          "id": "mz-excl-021",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 14,
+          "from": "傅子曰",
+          "through": "何為不濟？」",
+          "citation": "《三國志·蜀書二·先主傳》",
+          "reason": "傅子曰注：趙戩、傅幹論劉備襲蜀，無麋竺；以？」收束。",
+          "quote": "傅子曰"
+        },
+        {
+          "id": "mz-excl-022",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 14,
+          "from": "典略曰",
+          "through": "年六十餘卒。",
+          "citation": "《三國志·蜀書二·先主傳》",
+          "reason": "典略曰注：趙戩小傳，無麋竺。",
+          "quote": "典略曰"
+        },
+        {
+          "id": "mz-excl-023",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 14,
+          "from": "蜀中殷盛豐樂，先主置酒大饗士卒",
+          "through": "還其穀帛。",
+          "citation": "《三國志·蜀書二·先主傳》",
+          "reason": "正文恢復：蜀中置酒大饗、分賜將士事，無麋竺。",
+          "quote": "蜀中殷盛豐樂，先主置酒大饗士卒"
+        },
+        {
+          "id": "mz-excl-024",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 14,
+          "from": "及董和、黃權、李嚴等",
+          "through": "有志之士無不競勸。",
+          "citation": "《三國志·蜀書二·先主傳》",
+          "reason": "璋舊臣董和、黃權、李嚴等處顯任、競勸句，無麋竺名。",
+          "quote": "及董和、黃權、李嚴等"
+        },
+        {
+          "id": "mz-excl-025",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 21,
+          "from": "太常賴恭、光祿勳黃柱、少府王謀等上言：",
+          "through": "即皇帝位於成都武擔之南。",
+          "citation": "《三國志·蜀書二·先主傳》",
+          "reason": "勸進上言正文（曹丕篡弒、符瑞勸進）及先主即帝位於武擔之南，先主稱帝事；署名列餘三人（賴恭、黃柱、王謀）皆他人，與麋竺無關。",
+          "quote": "太常賴恭、光祿勳黃柱、少府王謀等上言："
+        },
+        {
+          "id": "mz-excl-026",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 21,
+          "from": "蜀本紀曰",
+          "through": "號曰武擔也。",
+          "citation": "《三國志·蜀書二·先主傳》",
+          "reason": "蜀本紀曰注：武都丈夫化女、武擔地名考，無麋竺。",
+          "quote": "蜀本紀曰"
+        },
+        {
+          "id": "mz-excl-027",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 21,
+          "from": "臣松之案",
+          "through": "永綏四海！」",
+          "citation": "《三國志·蜀書二·先主傳》",
+          "reason": "臣松之案注：武擔山名考及建安二十六年即阼詔文，無麋竺；以！」收束。",
+          "quote": "臣松之案"
+        },
+        {
+          "id": "mz-excl-028",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 21,
+          "from": "魏書曰",
+          "through": "絕使命。",
+          "citation": "《三國志·蜀書二·先主傳》",
+          "reason": "魏書曰注：韓冉奉書弔、文帝斬冉事，無麋竺。",
+          "quote": "魏書曰"
+        },
+        {
+          "id": "mz-excl-029",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 21,
+          "from": "典略曰",
+          "through": "遂稱制。",
+          "citation": "《三國志·蜀書二·先主傳》",
+          "reason": "典略曰注：韓冉齎書弔事，無麋竺。",
+          "quote": "典略曰"
         }
       ],
       "unresolved": [],
