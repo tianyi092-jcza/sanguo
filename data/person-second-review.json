@@ -288818,6 +288818,24 @@
           "through": "羣卒，子巨頗傳其術。",
           "citation": "《三國志·蜀書十二·杜周杜許孟來尹李譙郤傳·周羣傳》",
           "note": "周羣卒後其子巨傳其占候之術；單句即整段，全錄。"
+        },
+        {
+          "id": "zqun-hh-004",
+          "work": "houhanshu",
+          "source": "a03-102-ahcb",
+          "paragraph": 24,
+          "from": "十二年十月辛卯，有星孛于鶉尾。",
+          "through": "曹公將伐荊州，琮懼，舉軍詣公降。",
+          "citation": "《後漢書·卷一百二·志第十二·天文下》"
+        },
+        {
+          "id": "zqun-hh-005",
+          "work": "houhanshu",
+          "source": "a03-102-ahcb",
+          "paragraph": 25,
+          "from": "十七年十二月，有星孛于五諸侯。",
+          "through": "二十年秋，曹公攻漢中，魯降。",
+          "citation": "《後漢書·卷一百二·志第十二·天文下》"
         }
       ],
       "exclusions": [
