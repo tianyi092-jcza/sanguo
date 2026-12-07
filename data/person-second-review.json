@@ -281900,7 +281900,7 @@
           "source": "a04-040",
           "paragraph": 8,
           "from": "彭羕字永年",
-          "through": "容貌甚偉。",
+          "through": "若明府能招致此人，必有忠讜落落之譽，豐功厚利，建跡立勳，然後紀功於王府，飛聲於來世，不亦美哉！」",
           "citation": "《三國志·蜀書十 劉彭廖李劉魏楊傳第十 彭羕傳》所載"
         },
         {
@@ -281965,6 +281965,33 @@
           "from": "羕一朝狂悖，自求葅醢",
           "through": "羕竟誅死，時年三十七。",
           "citation": "《三國志·蜀書十 劉彭廖李劉魏楊傳第十 彭羕傳》所載"
+        },
+        {
+          "id": "py-sg-laoge",
+          "work": "sanguozhi",
+          "source": "a04-040",
+          "paragraph": 10,
+          "from": "羕聞當遠出，私情不恱，往詣馬超。",
+          "through": "羕曰：「老革荒悖，可復道邪！」",
+          "citation": "《三國志·蜀書十 劉彭廖李劉魏楊傳第十 彭羕傳》所載"
+        },
+        {
+          "id": "py-pei-fangyan-guopu",
+          "work": "peizhu",
+          "source": "a04-040",
+          "paragraph": 10,
+          "from": "揚雄方言曰：滅、鰓、乾、都、耆、革，老也。",
+          "through": "郭璞注曰：皆老者皮色枯瘁之形也。",
+          "citation": "《三國志·蜀書十 劉彭廖李劉魏楊傳第十 彭羕傳》裴松之注引揚雄《方言》及郭璞注所載"
+        },
+        {
+          "id": "py-pei-songzhi-laoge",
+          "work": "peizhu",
+          "source": "a04-040",
+          "paragraph": 10,
+          "from": "臣松之以為皮去毛曰革。",
+          "through": "羕罵備為老革，猶言老兵也。",
+          "citation": "《三國志·蜀書十 劉彭廖李劉魏楊傳第十 彭羕傳》裴松之注所載"
         }
       ],
       "exclusions": [
@@ -281973,9 +282000,11 @@
           "work": "sanguozhi",
           "source": "a04-040",
           "paragraph": 7,
-          "term": "彭羕傳",
           "quote": "彭羕傳",
-          "reason": "僅為本傳篇題，無史實內容可錄。"
+          "reason": "僅為本傳篇題，無史實內容可錄。（舊 QO 排除轉 span 格式：term 已刪，quote＝from＝through。）",
+          "from": "彭羕傳",
+          "through": "彭羕傳",
+          "citation": "《三國志·蜀書十 劉彭廖李劉魏楊傳第十 彭羕傳》"
         }
       ],
       "unresolved": []
