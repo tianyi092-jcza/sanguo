@@ -290630,6 +290630,61 @@
           "quote": "」彪乃討論眾書，綴其所聞，",
           "citation": "《晉書》卷八十二·司馬彪傳",
           "reason": "司馬彪討論眾書、綴續漢書八十篇及上疏定議、拜散騎侍郎、惠帝末年卒，皆司馬彪著述晚年、無譙周事蹟；首字」爲彪曰引文之閉引號（開引號在前半排除 qz-excl-081 內），跨 span 長引文切分，單 span 免驗引號配對。"
+        },
+        {
+          "id": "qz-excl-083",
+          "work": "jinshu",
+          "source": "a05-088-ahcb",
+          "paragraph": 2,
+          "quote": "李密字令伯，犍爲武陽人也，一名虔。",
+          "reason": "李密早年家世五句（字、父母早亡改醮、祖母撫養奉事），與譙周無關；師事譙周句已另立摘錄 qz-jin-limi-qiaozhou-shishi。",
+          "from": "李密字令伯，犍爲武陽人也，一名虔。",
+          "through": "劉氏有疾，則涕泣側息，未嘗解衣，飲膳湯藥必先嘗後進。",
+          "citation": "《晉書》卷八十八·李密傳"
+        },
+        {
+          "id": "qz-excl-084",
+          "work": "jinshu",
+          "source": "a05-090-ahcb",
+          "paragraph": 13,
+          "quote": "杜軫字超宗，蜀郡成都人也。",
+          "reason": "杜軫家世二句（字、父雄綿竹令），與譙周無關；師事譙周句已另立摘錄 qz-jin-duzhen-qiaozhou-shishi。",
+          "from": "杜軫字超宗，蜀郡成都人也。",
+          "through": "父雄，綿竹令。",
+          "citation": "《晉書》卷九十·杜軫傳"
+        },
+        {
+          "id": "qz-excl-085",
+          "work": "jinshu",
+          "source": "a05-090-ahcb",
+          "paragraph": 13,
+          "quote": "州辟不就，爲郡功曹史。",
+          "reason": "杜軫仕宦諸句（郡功曹、鄧艾至成都勸太守避讓、牽弘問答固辭），與譙周無關；師事譙周句已另立摘錄 qz-jin-duzhen-qiaozhou-shishi。",
+          "from": "州辟不就，爲郡功曹史。",
+          "through": "弘器之，命復爲功曹，軫固辭。",
+          "citation": "《晉書》卷九十·杜軫傳"
+        },
+        {
+          "id": "qz-excl-086",
+          "work": "jinshu",
+          "source": "a05-091-ahcb",
+          "paragraph": 4,
+          "quote": "文立字廣休，巴郡臨江人也。",
+          "reason": "文立籍貫一句，與譙周無關；師事譙周句已另立摘錄 qz-jin-wenli-qiaozhou-shishi。",
+          "from": "文立字廣休，巴郡臨江人也。",
+          "through": "文立字廣休，巴郡臨江人也。",
+          "citation": "《晉書》卷九十一·文立傳"
+        },
+        {
+          "id": "qz-excl-087",
+          "work": "jinshu",
+          "source": "a05-091-ahcb",
+          "paragraph": 4,
+          "quote": "仕至尚書。",
+          "reason": "文立仕宦諸句（尚書、秀才郎中、濟陰太守、太子中庶子、上表敘用諸葛亮等子孫、詔拜散騎常侍），與譙周無關；師事譙周句已另立摘錄 qz-jin-wenli-qiaozhou-shishi。",
+          "from": "仕至尚書。",
+          "through": "其以立爲散騎常侍。」",
+          "citation": "《晉書》卷九十一·文立傳"
         }
       ],
       "unresolved": []
