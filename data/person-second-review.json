@@ -282117,8 +282117,44 @@
           "work": "sanguozhi",
           "source": "a04-040",
           "paragraph": 13,
-          "from": "字公淵，武陵臨沅人。",
+          "from": "廖立廖音理救反。",
           "through": "徙長水校尉。",
+          "citation": "《三國志·蜀書十 劉彭廖李劉魏楊傳第十 廖立傳》所載"
+        },
+        {
+          "id": "ll-sg-liji-yan",
+          "from": "立本意，自謂才名宜為諸葛亮之貳，而更游散在李嚴等下，常懷怏怏。",
+          "through": "邵、琬具白其言於諸葛亮。",
+          "work": "sanguozhi",
+          "source": "a04-040",
+          "paragraph": 14,
+          "citation": "《三國志·蜀書十 劉彭廖李劉魏楊傳第十 廖立傳》所載"
+        },
+        {
+          "id": "ll-sg-liang-biao",
+          "from": "亮表立曰：",
+          "through": "況立託在大位，中人以下識真偽邪？」",
+          "work": "sanguozhi",
+          "source": "a04-040",
+          "paragraph": 14,
+          "citation": "《三國志·蜀書十 劉彭廖李劉魏楊傳第十 廖立傳》所載"
+        },
+        {
+          "id": "ll-sg-liangji-biao",
+          "from": "亮集有亮表曰：",
+          "through": "自是之後，怏怏懷恨。」",
+          "work": "sanguozhi",
+          "source": "a04-040",
+          "paragraph": 14,
+          "citation": "《三國志·蜀書十 劉彭廖李劉魏楊傳第十 廖立傳》所載"
+        },
+        {
+          "id": "ll-sg-zhao-qian",
+          "from": "詔曰：",
+          "through": "廖立狂惑，朕不忍刑，亟徙不毛之地。」",
+          "work": "sanguozhi",
+          "source": "a04-040",
+          "paragraph": 14,
           "citation": "《三國志·蜀書十 劉彭廖李劉魏楊傳第十 廖立傳》所載"
         },
         {
@@ -282127,17 +282163,17 @@
           "source": "a04-040",
           "paragraph": 14,
           "from": "於是廢立為民，徙汶山郡。",
-          "through": "立遂終於徙所。",
+          "through": "妻子還蜀。",
           "citation": "《三國志·蜀書十 劉彭廖李劉魏楊傳第十 廖立傳》所載"
         },
         {
           "id": "ll-sg-xi-comment",
-          "work": "sanguozhi",
+          "work": "peizhu",
           "source": "a04-040",
           "paragraph": 18,
-          "from": "諸葛亮之使廖立垂泣",
-          "through": "豈徒無怨言而已哉！",
-          "citation": "《三國志·蜀書十 劉彭廖李劉魏楊傳第十》習鑿齒曰所載"
+          "from": "習鑿齒曰：昔管仲奪伯氏駢邑三百，沒齒而無怨言，聖人以為難。",
+          "through": "諸葛亮於是可謂能用刑矣，自秦、漢已來未之有也。",
+          "citation": "《三國志·蜀書十 劉彭廖李劉魏楊傳第十 李嚴傳》裴松之注引習鑿齒曰所載"
         },
         {
           "id": "ll-sg-pingyue",
@@ -282182,9 +282218,44 @@
           "work": "sanguozhi",
           "source": "a04-040",
           "paragraph": 12,
-          "term": "廖立傳",
           "quote": "廖立傳",
-          "reason": "僅為本傳篇題，無史實內容可錄。"
+          "reason": "僅為本傳篇題，無史實內容可錄。（舊 QO 排除轉 span 格式：term 已刪，quote＝from＝through。）",
+          "from": "廖立傳",
+          "through": "廖立傳",
+          "citation": "《三國志·蜀書十 劉彭廖李劉魏楊傳第十 廖立傳》"
+        },
+        {
+          "id": "ll-excl-002",
+          "work": "sanguozhi",
+          "source": "a04-040",
+          "paragraph": 18,
+          "quote": "九年春，亮軍祁山，平催督運事。",
+          "from": "九年春，亮軍祁山，平催督運事。",
+          "through": "平常兾亮當自補復，策後人不能，故以激憤也。",
+          "citation": "《三國志·蜀書十 劉彭廖李劉魏楊傳第十 李嚴傳》",
+          "reason": "李嚴（李平）督運失職、陽驚飾非、亮表平廢徙梓潼及聞亮卒發病死事，與廖立無關；同段習鑿齒曰已另立摘錄。"
+        },
+        {
+          "id": "ll-excl-003",
+          "work": "sanguozhi",
+          "source": "a04-040",
+          "paragraph": 18,
+          "quote": "豐官至朱提太守。",
+          "from": "豐官至朱提太守。",
+          "through": "豐官至朱提太守。",
+          "citation": "《三國志·蜀書十 劉彭廖李劉魏楊傳第十 李嚴傳》",
+          "reason": "李豐官至朱提太守事，與廖立無關。"
+        },
+        {
+          "id": "ll-excl-004",
+          "work": "peizhu",
+          "source": "a04-040",
+          "paragraph": 18,
+          "quote": "蘇林漢書音義曰：朱音銖；提音如北方人名匕曰提也。",
+          "from": "蘇林漢書音義曰：朱音銖；提音如北方人名匕曰提也。",
+          "through": "蘇林漢書音義曰：朱音銖；提音如北方人名匕曰提也。",
+          "citation": "《三國志·蜀書十 劉彭廖李劉魏楊傳第十 李嚴傳》裴松之注引蘇林漢書音義",
+          "reason": "朱提二字讀音注，與廖立無關。"
         }
       ],
       "unresolved": []
