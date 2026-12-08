@@ -300233,7 +300233,7 @@
           "work": "sanguozhi",
           "source": "a04-028",
           "paragraph": 47,
-          "from": "姜維率會左右戰",
+          "from": "時方給與姜維鎧杖",
           "through": "衆旣格斬維，爭赴殺會。",
           "citation": "《三國志·魏書二十八·鍾會傳》"
         },
@@ -301580,6 +301580,83 @@
           "from": "十二月詔曰：「會所向摧弊，前無彊敵，緘制衆城，罔羅迸逸。",
           "through": "封子二人亭侯，邑各千戶。」",
           "citation": "《三國志·魏書二十八·鍾會傳》"
+        },
+        {
+          "id": "jw-excl-sg-hui-yizhi-mibai",
+          "work": "sanguozhi",
+          "source": "a04-028",
+          "paragraph": 47,
+          "quote": "會內有異志，因鄧艾承制專事，密白艾有反狀，",
+          "reason": "會內有異志、密白艾有反狀，正文引出世語曰注之引言，段內無姜維提及，排除；末句止於逗號，句之收束在世語曰注塊內，擴至句號必吞注塊，同 a04-039:4 例。",
+          "from": "會內有異志，因鄧艾承制專事，密白艾有反狀，",
+          "through": "會內有異志，因鄧艾承制專事，密白艾有反狀，",
+          "citation": "《三國志·魏書二十八·鍾會傳》"
+        },
+        {
+          "id": "jw-excl-sg-shiyu-hui-moufan",
+          "work": "sanguozhi",
+          "source": "a04-028",
+          "paragraph": 47,
+          "quote": "世語曰：會善效人書，",
+          "reason": "世語曰注前半：會善效人書易艾章表、毀文王報書、詔檻車徵艾、會謀反欲使姜維等將蜀兵出斜谷、文王書、會發喪矯詔閉群官、丘建傳語、十八日兵變，主體為鍾會謀反始末；姜維僅於「欲使姜維等皆將蜀兵出斜谷」一句為會之部署對象、無本人言行，沿 batch5 :43/:46 已決例排除。",
+          "from": "世語曰：會善效人書，",
+          "through": "而爭先赴城。",
+          "citation": "《三國志·魏書二十八·鍾會傳》"
+        },
+        {
+          "id": "jw-excl-sg-hui-sishi",
+          "work": "sanguozhi",
+          "source": "a04-028",
+          "paragraph": 47,
+          "quote": "會時年四十，將士死者數百人。",
+          "reason": "會時年四十、將士死者數百人，敘鍾會死年與死者數，段內無姜維提及，排除。",
+          "from": "會時年四十，將士死者數百人。",
+          "through": "會時年四十，將士死者數百人。",
+          "citation": "《三國志·魏書二十八·鍾會傳》"
+        },
+        {
+          "id": "jw-excl-sg-jinzhugongzan-hulie",
+          "work": "sanguozhi",
+          "source": "a04-028",
+          "paragraph": 47,
+          "quote": "晉諸公贊曰：胡烈兒名淵",
+          "reason": "晉諸公贊曰注：胡烈兒淵名世元、遵以下家世官歷、淵殺會救父名震遠近、後歸降伏法，段內無姜維提及，排除；split_blocks 未識「晉諸公贊曰」標記，塊界以索引實查手分（注起於 887）。",
+          "from": "晉諸公贊曰：胡烈兒名淵",
+          "through": "會成都戰克，淵乃歸降伏法。",
+          "citation": "《三國志·魏書二十八·鍾會傳》"
+        },
+        {
+          "id": "jw-excl-houzhuan-zhu-caoshuang-ba-jiang",
+          "work": "sanguozhi",
+          "source": "a04-033",
+          "paragraph": 28,
+          "quote": "十二年春正月，魏誅大將軍曹爽等，右將軍夏侯霸來降。",
+          "reason": "十二年春正月，魏誅大將軍曹爽等、右將軍夏侯霸來降，正文敘魏朝誅爽與夏侯霸來降事，段內無姜維提及，排除。",
+          "from": "十二年春正月，魏誅大將軍曹爽等，右將軍夏侯霸來降。",
+          "through": "十二年春正月，魏誅大將軍曹爽等，右將軍夏侯霸來降。",
+          "citation": "《三國志·蜀書三·後主傳》"
+        },
+        {
+          "id": "jw-excl-houzhuan-xia-siyue-dashi",
+          "work": "sanguozhi",
+          "source": "a04-033",
+          "paragraph": 28,
+          "quote": "夏四月，大赦。",
+          "reason": "夏四月，大赦，正文敘大赦事，段內無姜維提及，排除。",
+          "from": "夏四月，大赦。",
+          "through": "夏四月，大赦。",
+          "citation": "《三國志·蜀書三·後主傳》"
+        },
+        {
+          "id": "jw-excl-houzhuan-juan-lishao-jiang",
+          "work": "sanguozhi",
+          "source": "a04-033",
+          "paragraph": 28,
+          "quote": "將軍句安、李韶降魏。",
+          "reason": "將軍句安、李韶降魏，正文敘句安李韶降魏事，段內無姜維提及，排除。",
+          "from": "將軍句安、李韶降魏。",
+          "through": "將軍句安、李韶降魏。",
+          "citation": "《三國志·蜀書三·後主傳》"
         }
       ],
       "conclusions": [
