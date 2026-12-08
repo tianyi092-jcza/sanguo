@@ -297867,7 +297867,7 @@
           "paragraph": 29,
           "from": "嶷初見費禕為大將軍，恣性汎愛",
           "through": "後禕果為魏降人郭脩所害。",
-          "citation": "《三國志·蜀書十三·黃李呂馬王張傳》"
+          "citation": "《三國志·蜀書十三·黃李呂馬王張傳第十三 張嶷傳》"
         },
         {
           "id": "fy-sg-jiangwan-yuzhi-liangzhou",
@@ -297929,12 +297929,12 @@
           "source": "a04-045",
           "paragraph": 2,
           "from": "先是，吳王孫權請和",
-          "through": "先主累遣宋瑋、費禕等與相報荅",
+          "through": "先主累遣宋瑋、費禕等與相報荅。",
           "citation": "《三國志·蜀書十五·鄧張宗楊傳·鄧芝傳》"
         },
         {
           "id": "fy-sg-xuecong-jiangbiao-chaonan",
-          "work": "sanguozhi",
+          "work": "peizhu",
           "source": "a04-053",
           "paragraph": 17,
           "from": "江表傳曰：費禕聘于吳",
@@ -298265,9 +298265,11 @@
           "work": "sanguozhi",
           "source": "a04-045",
           "paragraph": 8,
-          "term": "費禕",
-          "quote": "見敬亞於鄧芝、費禕",
-          "reason": "段落主角為宗預，費禕僅在孫權敬待次序與鄧芝驕傲的比較中出現，無費禕本人言行事蹟，排除。"
+          "quote": "宗預字德豔",
+          "reason": "段落主角為宗預，費禕僅在孫權敬待次序與鄧芝驕傲的比較中出現，無費禕本人言行事蹟，排除。",
+          "from": "宗預字德豔",
+          "through": "預荅曰：「卿七十不還兵，我六十何為不受邪？」",
+          "citation": "《三國志·蜀書十五·鄧張宗楊傳第十五 宗預傳》"
         },
         {
           "id": "fy-excl-wenli-zisun",
@@ -299087,6 +299089,182 @@
           "from": "是時，鄧芝在東，馬忠在南，平在北境，咸著名迹。",
           "through": "是時，鄧芝在東，馬忠在南，平在北境，咸著名迹。",
           "citation": "《三國志·蜀書十三·黃李呂馬王張傳第十三 王平傳》"
+        },
+        {
+          "id": "fy-excl-dengzhi-xianzhu-beng",
+          "work": "sanguozhi",
+          "source": "a04-045",
+          "paragraph": 2,
+          "quote": "先主薨於永安",
+          "reason": "先主薨於永安句，鄧芝傳敘事起首，未涉費禕，排除。",
+          "from": "先主薨於永安",
+          "through": "先主薨於永安。",
+          "citation": "《三國志·蜀書十五·鄧張宗楊傳第十五 鄧芝傳》"
+        },
+        {
+          "id": "fy-excl-dengzhi-shiwu-quan",
+          "work": "sanguozhi",
+          "source": "a04-045",
+          "paragraph": 2,
+          "quote": "丞相諸葛亮深慮權聞先主殂隕",
+          "reason": "鄧芝見亮受命使吳、與孫權論難、權與亮書事，費禕未在其中，排除。（權與亮書曰引文開於此塊，閉於後文正文塊，跨塊引文，見 AGENTS.md 例外。）",
+          "from": "丞相諸葛亮深慮權聞先主殂隕",
+          "through": "權與亮書曰：「丁厷掞張，掞音夷念反，或作豔。",
+          "citation": "《三國志·蜀書十五·鄧張宗楊傳第十五 鄧芝傳》"
+        },
+        {
+          "id": "fy-excl-dengzhi-songzhi-dinghong",
+          "work": "peizhu",
+          "source": "a04-045",
+          "paragraph": 2,
+          "quote": "臣松之案漢書禮樂志曰",
+          "reason": "臣松之案引漢書禮樂志、左思蜀都賦釋權書語，未涉費禕，排除。",
+          "from": "臣松之案漢書禮樂志曰",
+          "through": "孫權蓋謂丁厷之言多浮豔也。",
+          "citation": "《三國志·蜀書十五·鄧張宗楊傳第十五 鄧芝傳》"
+        },
+        {
+          "id": "fy-excl-dengzhi-yinhua-huan",
+          "work": "sanguozhi",
+          "source": "a04-045",
+          "paragraph": 2,
+          "quote": "陰化不盡",
+          "reason": "權與亮書後半、亮北住漢中以芝為中監軍、亮卒後芝遷官、涪陵征討事，未涉費禕，排除。（權與亮書曰引文閉於此塊，開於前文正文塊，跨塊引文，見 AGENTS.md 例外。）",
+          "from": "陰化不盡",
+          "through": "百姓安堵。",
+          "citation": "《三國志·蜀書十五·鄧張宗楊傳第十五 鄧芝傳》"
+        },
+        {
+          "id": "fy-excl-dengzhi-huayang-yuan",
+          "work": "peizhu",
+          "source": "a04-045",
+          "paragraph": 2,
+          "quote": "華陽國志曰：芝征涪陵",
+          "reason": "華陽國志曰載芝征涪陵射猿事（含一曰異文），未涉費禕，排除。",
+          "from": "華陽國志曰：芝征涪陵",
+          "through": "芝乃歎息，投弩水中，自知當死。",
+          "citation": "《三國志·蜀書十五·鄧張宗楊傳第十五 鄧芝傳》"
+        },
+        {
+          "id": "fy-excl-dengzhi-shisinian-zu",
+          "work": "sanguozhi",
+          "source": "a04-045",
+          "paragraph": 2,
+          "quote": "十四年卒",
+          "reason": "芝十四年卒句，未涉費禕，排除。",
+          "from": "十四年卒",
+          "through": "十四年卒。",
+          "citation": "《三國志·蜀書十五·鄧張宗楊傳第十五 鄧芝傳》"
+        },
+        {
+          "id": "fy-excl-zongyu-songzhi-ping",
+          "work": "peizhu",
+          "source": "a04-045",
+          "paragraph": 8,
+          "quote": "臣松之以為芝以年啁預",
+          "reason": "臣松之評鄧芝啁宗預事，未涉費禕，排除。",
+          "from": "臣松之以為芝以年啁預",
+          "through": "載之記牒，近為煩文。",
+          "citation": "《三國志·蜀書十五·鄧張宗楊傳第十五 宗預傳》"
+        },
+        {
+          "id": "fy-excl-zongyu-zhixing-jiaoao",
+          "work": "sanguozhi",
+          "source": "a04-045",
+          "paragraph": 8,
+          "quote": "芝性驕慠",
+          "reason": "芝性驕傲、預東聘吳受孫權厚待事，費禕僅見於「自大將軍費禕等皆避下之」比較句，無費禕言行事蹟，排除。（塊末「遺預大珠一斛，」止於逗號，句之收束不在本塊，擴至句號必吞吳歷曰注塊，同 a04-039:4 例。）",
+          "from": "芝性驕慠",
+          "through": "遺預大珠一斛，",
+          "citation": "《三國志·蜀書十五·鄧張宗楊傳第十五 宗預傳》"
+        },
+        {
+          "id": "fy-excl-zongyu-wuli-yulin",
+          "work": "peizhu",
+          "source": "a04-045",
+          "paragraph": 8,
+          "quote": "吳歷曰：預臨別",
+          "reason": "吳歷曰載預臨別語孫權、勸重吳蜀相賴事，未涉費禕，排除。",
+          "from": "吳歷曰：預臨別",
+          "through": "又自說「年老多病，恐不復得奉聖顏」。",
+          "citation": "《三國志·蜀書十五·鄧張宗楊傳第十五 宗預傳》"
+        },
+        {
+          "id": "fy-excl-zongyu-sunsheng-ping",
+          "work": "peizhu",
+          "source": "a04-045",
+          "paragraph": 8,
+          "quote": "孫盛曰：夫帝王之保",
+          "reason": "孫盛評吳蜀相賴之論，未涉費禕，排除。",
+          "from": "孫盛曰：夫帝王之保",
+          "through": "豈不諂哉！",
+          "citation": "《三國志·蜀書十五·鄧張宗楊傳第十五 宗預傳》"
+        },
+        {
+          "id": "fy-excl-zongyu-huanjiang-zhenjun",
+          "work": "sanguozhi",
+          "source": "a04-045",
+          "paragraph": 8,
+          "quote": "乃還。遷後將軍",
+          "reason": "預還蜀遷後將軍、鎮軍大將軍、與廖化不詣諸葛瞻事，未涉費禕，排除。",
+          "from": "乃還。遷後將軍",
+          "through": "遂不往。",
+          "citation": "《三國志·蜀書十五·鄧張宗楊傳第十五 宗預傳》"
+        },
+        {
+          "id": "fy-excl-xuecong-zi",
+          "work": "sanguozhi",
+          "source": "a04-053",
+          "paragraph": 17,
+          "quote": "薛綜字敬文",
+          "reason": "薛綜字敬文、沛郡竹邑人句，薛綜出身，未涉費禕，排除。",
+          "from": "薛綜字敬文",
+          "through": "薛綜字敬文，沛郡竹邑人也。",
+          "citation": "《三國志·吳書八·張嚴程闞薛傳第八 薛綜傳》"
+        },
+        {
+          "id": "fy-excl-xuecong-wulu-xian",
+          "work": "peizhu",
+          "source": "a04-053",
+          "paragraph": 17,
+          "quote": "吳錄曰：其先齊孟嘗君封於薛",
+          "reason": "吳錄曰載薛氏先世封薛、徙竹邑事，未涉費禕，排除。",
+          "from": "吳錄曰：其先齊孟嘗君封於薛",
+          "through": "自國至綜，世典州郡，為著姓。",
+          "citation": "《三國志·吳書八·張嚴程闞薛傳第八 薛綜傳》"
+        },
+        {
+          "id": "fy-excl-xuecong-shao-mingjing",
+          "work": "sanguozhi",
+          "source": "a04-053",
+          "paragraph": 17,
+          "quote": "綜少明經",
+          "reason": "綜少明經、避地交州、仕吳、勸酒嘲張奉事，未涉費禕，排除。",
+          "from": "綜少明經",
+          "through": "綜下行酒，因勸酒曰：「蜀者何也？有犬為獨，無犬為蜀，橫目苟身，虫入其腹。」",
+          "citation": "《三國志·吳書八·張嚴程闞薛傳第八 薛綜傳》"
+        },
+        {
+          "id": "fy-excl-xuecong-songzhi-goushen",
+          "work": "peizhu",
+          "source": "a04-053",
+          "paragraph": 17,
+          "quote": "臣松之見諸書本",
+          "reason": "臣松之辨「苟身」「句身」字形，未涉費禕，排除。",
+          "from": "臣松之見諸書本",
+          "through": "則宜曰「句身」。",
+          "citation": "《三國志·吳書八·張嚴程闞薛傳第八 薛綜傳》"
+        },
+        {
+          "id": "fy-excl-xuecong-feng-ying",
+          "work": "sanguozhi",
+          "source": "a04-053",
+          "paragraph": 17,
+          "quote": "奉曰：「不當復列君吳邪？」",
+          "reason": "張奉與綜互嘲吳蜀字、衆坐喜笑事，未涉費禕，排除。",
+          "from": "奉曰：「不當復列君吳邪？」",
+          "through": "其樞機敏捷，皆此類也。",
+          "citation": "《三國志·吳書八·張嚴程闞薛傳第八 薛綜傳》"
         }
       ],
       "conclusions": [
