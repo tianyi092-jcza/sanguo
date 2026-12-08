@@ -39038,8 +39038,8 @@
           "source": "a03-072",
           "paragraph": 14,
           "from": "時長沙太守孫堅亦率豫州諸郡兵討卓",
-          "through": "與戰，破堅",
-          "citation": "《後漢書·董卓傳》所載"
+          "through": "與戰，破堅，生禽潁川太守李旻，亨之。",
+          "citation": "《後漢書·卷七十二·董卓列傳》"
         },
         {
           "id": "sj-hhs-dongzhuo-yangren-a",
@@ -39047,8 +39047,8 @@
           "source": "a03-072",
           "paragraph": 15,
           "from": "明年，孫堅收合散卒，進屯梁縣之陽人",
-          "through": "堅追擊之，軫、布敗走",
-          "citation": "《後漢書·董卓傳》所載"
+          "through": "堅追擊之，軫、布敗走。",
+          "citation": "《後漢書·卷七十二·董卓列傳》"
         },
         {
           "id": "sj-hhs-dongzhuo-yangren-b",
@@ -39056,8 +39056,8 @@
           "source": "a03-072",
           "paragraph": 15,
           "from": "堅進洛陽宣陽城門",
-          "through": "堅乃埽除宗廟",
-          "citation": "《後漢書·董卓傳》所載"
+          "through": "堅乃埽除宗廟，平塞諸陵，分兵出函谷關，至新安、黽池閒，以𢧵卓後。",
+          "citation": "《後漢書·卷七十二·董卓列傳》"
         },
         {
           "id": "sj-hhs-dongzhuo-xiaozhi",
@@ -39065,8 +39065,8 @@
           "source": "a03-072",
           "paragraph": 15,
           "from": "卓謂長史劉艾曰",
-          "through": "諸將軍宜慎之",
-          "citation": "《後漢書·董卓傳》所載"
+          "through": "諸將軍宜慎之。」",
+          "citation": "《後漢書·卷七十二·董卓列傳》"
         },
         {
           "id": "sj-hhs-dongzhuo-quanzhuo",
@@ -39074,8 +39074,8 @@
           "source": "a03-072",
           "paragraph": 18,
           "from": "時孫堅為溫參軍",
-          "through": "溫不能從",
-          "citation": "《後漢書·董卓傳》所載"
+          "through": "溫不能從，而卓猶懷忌恨，故及於難。",
+          "citation": "《後漢書·卷七十二·董卓列傳》"
         },
         {
           "id": "sj-hhs-gongsunzan-zhouxin",
@@ -39083,8 +39083,8 @@
           "source": "a03-073",
           "paragraph": 13,
           "from": "術遣越隨其將孫堅",
-          "through": "越為流矢所中死",
-          "citation": "《後漢書·公孫瓚傳》所載"
+          "through": "越為流矢所中死。",
+          "citation": "《後漢書·卷七十三·公孫瓚列傳》"
         },
         {
           "id": "sj-hhs-gongsunzan-shizui",
@@ -39092,8 +39092,8 @@
           "source": "a03-073",
           "paragraph": 13,
           "from": "又長沙太守孫堅",
-          "through": "使董卓乆不服誅",
-          "citation": "《後漢書·公孫瓚傳》所載"
+          "through": "使董卓乆不服誅。",
+          "citation": "《後漢書·卷七十三·公孫瓚列傳》"
         },
         {
           "id": "sj-hhs-yuanshu-zhangzi",
@@ -39350,6 +39350,15 @@
           "from": "孫堅奮迅猛志",
           "through": "功蓋海內也",
           "citation": "《晉書·樂志》所載"
+        },
+        {
+          "id": "sj-hhs-dongzhuo-dagu",
+          "work": "houhanshu",
+          "source": "a03-072",
+          "paragraph": 15,
+          "from": "卓遣將李傕詣堅求和，堅拒絕不受，進軍大谷，距洛九十里。",
+          "through": "卓自出與堅戰於諸陵墓閒，卓敗走，却屯黽池，聚兵於陝。",
+          "citation": "《後漢書·卷七十二·董卓列傳》"
         }
       ],
       "exclusions": [
@@ -40586,6 +40595,150 @@
           "quote": "卓所親愛，並不處顯職，但將校而已。",
           "citation": "《後漢書·卷七十二·董卓列傳》",
           "reason": "層塊法核銷：正文末塊，卓所親愛不處顯職、初平元年馥等興義兵同盟討卓、伍瓊周珌陰為內主事，全塊未提孫堅，排除。"
+        },
+        {
+          "kind": "exclusion",
+          "id": "sunjian-excl-116",
+          "work": "houhanshu",
+          "source": "a03-072",
+          "paragraph": 14,
+          "quote": "卓所得義兵士卒，皆以布纏裹，倒立於地，熱膏灌殺之。",
+          "from": "卓所得義兵士卒，皆以布纏裹，倒立於地，熱膏灌殺之。",
+          "through": "卓所得義兵士卒，皆以布纏裹，倒立於地，熱膏灌殺之。",
+          "citation": "《後漢書·卷七十二·董卓列傳》",
+          "reason": "層塊法核銷：正文末句，卓虐殺義兵士卒事，與孫堅無關，整塊排除。"
+        },
+        {
+          "kind": "exclusion",
+          "id": "sunjian-excl-117",
+          "work": "houhanshu",
+          "source": "a03-072",
+          "paragraph": 15,
+          "quote": "時河內太守王匡屯兵河陽津，",
+          "from": "時河內太守王匡屯兵河陽津，",
+          "through": "時河內太守王匡屯兵河陽津，",
+          "citation": "《後漢書·卷七十二·董卓列傳》",
+          "reason": "層塊法核銷：正文首句，王匡屯兵河陽津事，未提孫堅，排除。（句末逗號為英雄記曰注塊插入前的分隔，同 yuanshu-excl-xunyu-fengying-du-xu 例。）"
+        },
+        {
+          "kind": "exclusion",
+          "id": "sunjian-excl-118",
+          "work": "houhanshu",
+          "source": "a03-072",
+          "paragraph": 15,
+          "quote": "英雄記曰：「匡字公節，泰山人。",
+          "from": "英雄記曰：「匡字公節，泰山人。",
+          "through": "輕財好施，以任俠聞。」",
+          "citation": "《後漢書·卷七十二·董卓列傳》",
+          "reason": "層塊法核銷：英雄記曰注塊，王匡字公節、輕財好施事，與孫堅無關，整塊排除。"
+        },
+        {
+          "kind": "exclusion",
+          "id": "sunjian-excl-119",
+          "work": "houhanshu",
+          "source": "a03-072",
+          "paragraph": 15,
+          "quote": "將以圖卓。",
+          "from": "將以圖卓。",
+          "through": "卓遣疑兵挑戰，而潛使銳卒從小平津過津北，破之，死者略盡。",
+          "citation": "《後漢書·卷七十二·董卓列傳》",
+          "reason": "層塊法核銷：正文續塊，王匡圖卓、卓遣疑兵潛渡破匡事，未提孫堅，排除。"
+        },
+        {
+          "kind": "exclusion",
+          "id": "sunjian-excl-120",
+          "work": "houhanshu",
+          "source": "a03-072",
+          "paragraph": 15,
+          "quote": "乃使東中郎將董越屯黽池，中郎將段煨屯華陰，",
+          "from": "乃使東中郎將董越屯黽池，中郎將段煨屯華陰，",
+          "through": "乃使東中郎將董越屯黽池，中郎將段煨屯華陰，",
+          "citation": "《後漢書·卷七十二·董卓列傳》",
+          "reason": "層塊法核銷：正文續句，董越屯黽池、段煨屯華陰事，未提孫堅，排除。（句末逗號為典略曰注塊插入前的分隔，同 yuanshu-excl-xunyu-fengying-du-xu 例。）"
+        },
+        {
+          "kind": "exclusion",
+          "id": "sunjian-excl-121",
+          "work": "houhanshu",
+          "source": "a03-072",
+          "paragraph": 15,
+          "quote": "典略曰：「煨在華陰，特修農事。",
+          "from": "典略曰：「煨在華陰，特修農事。",
+          "through": "天子東遷，煨迎，貢饋周急。」",
+          "citation": "《後漢書·卷七十二·董卓列傳》",
+          "reason": "層塊法核銷：典略曰注塊，段煨在華陰修農事、迎天子貢饋事，與孫堅無關，整塊排除。"
+        },
+        {
+          "kind": "exclusion",
+          "id": "sunjian-excl-122",
+          "work": "houhanshu",
+          "source": "a03-072",
+          "paragraph": 15,
+          "quote": "魏志曰：「武威人也。」",
+          "from": "魏志曰：「武威人也。」",
+          "through": "煨音壹回反。",
+          "citation": "《後漢書·卷七十二·董卓列傳》",
+          "reason": "層塊法核銷：魏志曰注塊，段煨武威人事，附煨音注，與孫堅無關，整塊排除。"
+        },
+        {
+          "kind": "exclusion",
+          "id": "sunjian-excl-123",
+          "work": "houhanshu",
+          "source": "a03-072",
+          "paragraph": 15,
+          "quote": "中郎將牛輔屯安邑，其餘中郎將、校尉布在諸縣，以禦山東。",
+          "from": "中郎將牛輔屯安邑，其餘中郎將、校尉布在諸縣，以禦山東。",
+          "through": "中郎將牛輔屯安邑，其餘中郎將、校尉布在諸縣，以禦山東。",
+          "citation": "《後漢書·卷七十二·董卓列傳》",
+          "reason": "層塊法核銷：正文末句，牛輔屯安邑、諸將校尉布諸縣禦山東事，未提孫堅，排除。"
+        },
+        {
+          "kind": "exclusion",
+          "id": "sunjian-excl-124",
+          "work": "houhanshu",
+          "source": "a03-072",
+          "paragraph": 18,
+          "quote": "時太史望氣，言當有大臣戮死者。",
+          "from": "時太史望氣，言當有大臣戮死者。",
+          "through": "前溫出屯美陽令，卓與邊章等戰無功，溫召又不時應命，旣到而辭對不遜。",
+          "citation": "《後漢書·卷七十二·董卓列傳》",
+          "reason": "層塊法核銷：正文首塊，太史望氣、卓誣殺張溫、溫出屯美陽、卓與邊章戰無功、溫召不時應命事，全塊未提孫堅，排除。"
+        },
+        {
+          "kind": "exclusion",
+          "id": "sunjian-excl-125",
+          "work": "houhanshu",
+          "source": "a03-073",
+          "paragraph": 13,
+          "quote": "瓚旣諫劉虞遣兵就袁術，而懼術知怨之，乃使從弟越將千餘騎詣術自結。",
+          "from": "瓚旣諫劉虞遣兵就袁術，而懼術知怨之，乃使從弟越將千餘騎詣術自結。",
+          "through": "瓚旣諫劉虞遣兵就袁術，而懼術知怨之，乃使從弟越將千餘騎詣術自結。",
+          "citation": "《後漢書·卷七十三·公孫瓚列傳》",
+          "reason": "層塊法核銷：正文首句，瓚諫劉虞遣兵就袁術、懼術知怨、使從弟越詣術自結事，未提孫堅，排除。"
+        },
+        {
+          "kind": "exclusion",
+          "id": "sunjian-excl-126",
+          "work": "houhanshu",
+          "source": "a03-073",
+          "paragraph": 13,
+          "quote": "瓚因此怒紹，遂出軍屯槃河，將以報紹。",
+          "from": "瓚因此怒紹，遂出軍屯槃河，將以報紹。",
+          "through": "有苟進之志，無虛退之心，紹罪九也。",
+          "citation": "《後漢書·卷七十三·公孫瓚列傳》",
+          "reason": "層塊法核銷：公孫瓚上疏前半（出軍屯槃河、疏首至紹罪九也），瓚數紹九罪事，未提孫堅，整塊排除。（上疏開引號在本排除內，閉引號在尾排除內，跨句長引文例外，同 a03-070:17 孔融上疏例。）"
+        },
+        {
+          "kind": "exclusion",
+          "id": "sunjian-excl-127",
+          "work": "houhanshu",
+          "source": "a03-073",
+          "paragraph": 13,
+          "quote": "紹罪十也。",
+          "from": "紹罪十也。",
+          "through": "遂舉兵攻紹，於是兾州諸城悉畔從瓚。",
+          "citation": "《後漢書·卷七十三·公孫瓚列傳》",
+          "reason": "層塊法核銷：公孫瓚上疏尾（紹罪十也至舉兵攻紹、兾州諸城畔從瓚），瓚引桓文事、舉兵攻紹事，未提孫堅，整塊排除。（上疏閉引號在本排除內，開引號在前排除內，跨句長引文例外，同 a03-070:17 孔融上疏例。）"
         }
       ],
       "unresolved": [],
