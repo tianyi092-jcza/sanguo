@@ -306897,10 +306897,11 @@
           "work": "jinshu",
           "source": "a05-096-ahcb",
           "paragraph": 0,
-          "term": "孟光",
-          "quote": "少君之從約禮，孟光之符隱志",
+          "quote": "夫三才分位，室家之道克隆；二族交歡，貞烈之風斯著。",
           "citation": "《晉書·卷九十六·列女傳》",
-          "reason": "此處孟光與少君並舉，指梁鴻之妻孟光之故事，為同名異人典故，非蜀漢孟光本人史實，不錄。"
+          "reason": "此處孟光與少君並舉，指梁鴻之妻孟光之故事，為同名異人典故，非蜀漢孟光本人史實，不錄。",
+          "from": "夫三才分位，室家之道克隆；二族交歡，貞烈之風斯著。",
+          "through": "在諸僞國，暫阻王猷，天下之善，足以懲勸，亦同搜次，附於篇末。"
         },
         {
           "id": "mg-sg-bio-title",
@@ -307088,6 +307089,127 @@
           "from": "而敏荊楚名族，東宮舊臣，特加優待，是故廢而復起。",
           "through": "維善之，以為參軍。",
           "citation": "《三國志·蜀書十二·杜周杜許孟來尹李譙郤傳第十二 來敏傳》"
+        },
+        {
+          "id": "mg-excl-hygz-quanjin",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 21,
+          "from": "先主紹漢絶統即帝號先主不許亮進",
+          "through": "勤苦者亦欲望尺寸之功如\n純言耳",
+          "quote": "先主紹漢絶統即帝號先主不許亮進",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "勸進即帝號事（亮進曰、耿純進曰），零孟光提及，整塊排除；建立禮儀句已另立摘錄。"
+        },
+        {
+          "id": "mg-excl-hygz-feishi-shangshu",
+          "work": "huayang",
+          "source": "a06-006",
+          "paragraph": 21,
+          "from": "費詩上䟽曰殿下以曺操父子逼主簒",
+          "through": "左遷詩部永昌從事",
+          "quote": "費詩上䟽曰殿下以曺操父子逼主簒",
+          "citation": "《華陽國志》卷六·四部叢刊本",
+          "reason": "費詩上疏諫即帝號、左遷永昌從事事，零孟光提及，整塊排除。"
+        },
+        {
+          "id": "mg-excl-hygz-jiewu",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 19,
+          "from": "接物皆此類也君子以爲有周公之德",
+          "through": "接物皆此類也君子以爲有周公之德",
+          "quote": "接物皆此類也君子以爲有周公之德",
+          "citation": "《華陽國志》卷七·四部叢刊本",
+          "reason": "承上段句尾（董允下士接物事之續），與孟光無關，排除。"
+        },
+        {
+          "id": "mg-excl-hygz-wutaihou-beng",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 19,
+          "from": "八年秋皇\n太后吳氏薨謚曰穆",
+          "through": "八年秋皇\n太后吳氏薨謚曰穆",
+          "quote": "八年秋皇\n太后吳氏薨謚曰穆",
+          "citation": "《華陽國志》卷七·四部叢刊本",
+          "reason": "八年秋皇太后吳氏薨、諡曰穆，零孟光提及，整塊排除。"
+        },
+        {
+          "id": "mg-excl-hygz-feiyi-xingjun",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 19,
+          "from": "冬十有一月大將軍褘行軍",
+          "through": "九年夏六月褘還成都&KR0680;",
+          "quote": "冬十有一月大將軍褘行軍",
+          "citation": "《華陽國志》卷七·四部叢刊本",
+          "reason": "大將軍禕行軍漢中、九年夏六月還成都事，零孟光提及，整塊排除。"
+        },
+        {
+          "id": "mg-excl-hygz-liang-lun-she",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 19,
+          "from": "初丞相時有言公惜赦",
+          "through": "屢興赦不妄下也自亮殁",
+          "quote": "初丞相時有言公惜赦",
+          "citation": "《華陽國志》卷七·四部叢刊本",
+          "reason": "諸葛亮論赦事（治世以大德不以小惠、先帝不語赦、亮時赦不妄下），零孟光提及，整塊排除；末句段界截句，續下段。"
+        },
+        {
+          "id": "mg-excl-hygz-houzhi",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 20,
+          "from": "後兹制遂虧",
+          "through": "後兹制遂虧",
+          "quote": "後兹制遂虧",
+          "citation": "《華陽國志》卷七·四部叢刊本",
+          "reason": "承上段句尾（亮論赦事之續），與孟光無關，排除。"
+        },
+        {
+          "id": "mg-excl-hygz-qingshi-qian",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 20,
+          "from": "蜀初闕三司之位以待天下賢人其",
+          "through": "衛尉陳震忠\n惇篤粹",
+          "quote": "蜀初闕三司之位以待天下賢人其",
+          "citation": "《華陽國志》卷七·四部叢刊本",
+          "reason": "蜀初闕三司、卿士列名首段（太常杜瓊、衛尉陳震），零孟光提及，整塊排除。"
+        },
+        {
+          "id": "mg-excl-hygz-qingshi-hou",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 20,
+          "from": "大長秋南陽許慈普記(闕)性光禄",
+          "through": "業\n以故丞相長史向朗爲左將軍朗",
+          "quote": "大長秋南陽許慈普記(闕)性光禄",
+          "citation": "《華陽國志》卷七·四部叢刊本",
+          "reason": "卿士朝臣列名後段（許慈、來敏、鐔承、裴雋、胡博、姚伷、陳祗、向朗為左將軍），零孟光提及，整塊排除。"
+        },
+        {
+          "id": "mg-excl-hygz-xianglang-qu",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 20,
+          "from": "自去長史優\n㳺無事乃鳩合經籍開",
+          "through": "是以上自勢事下及童冠莫不宗敬焉",
+          "quote": "自去長史優\n㳺無事乃鳩合經籍開",
+          "citation": "《華陽國志》卷七·四部叢刊本",
+          "reason": "向朗去長史後鳩合經籍、開門誘士、講論古義事，零孟光提及，整塊排除。"
+        },
+        {
+          "id": "mg-excl-hygz-wan-zu",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 20,
+          "from": "冬十有一\n月大司馬琬卒諡",
+          "through": "侯中書令董允亦䘚超遷蜀",
+          "quote": "冬十有一\n月大司馬琬卒諡",
+          "citation": "《華陽國志》卷七·四部叢刊本",
+          "reason": "大司馬琬卒、董允卒、超遷蜀郡太守事，零孟光提及，整塊排除；末句段界截句，續下段。"
         }
       ],
       "unresolved": []
