@@ -298210,6 +298210,15 @@
           "from": "臣松之以為古之舍生取義者，必有理存焉，或感恩懷德，投命無悔，或利害有機，奮發以應會，詔所稱聶政、介子是也。",
           "through": "可謂「折柳樊圃」，其狂也且，此之謂也。",
           "citation": "《三國志·魏書四·三少帝紀》"
+        },
+        {
+          "id": "fy-sg-qinian-huanchengdu",
+          "work": "sanguozhi",
+          "source": "a04-033",
+          "paragraph": 23,
+          "from": "秋九月，禕還成都。",
+          "through": "秋九月，禕還成都。",
+          "citation": "《三國志·蜀書三·後主傳》"
         }
       ],
       "exclusions": [
@@ -298402,6 +298411,61 @@
           "from": "世語曰：偉字世英，馮翊人。",
           "through": "爽不恱，乃引軍還。",
           "citation": "《三國志·魏書九·諸夏侯曹傳第九 曹爽傳》"
+        },
+        {
+          "id": "fy-excl-jiangwan-huan-fu",
+          "work": "sanguozhi",
+          "source": "a04-033",
+          "paragraph": 22,
+          "quote": "六年冬十月，大司馬蔣琬自漢中還，住涪。",
+          "reason": "大司馬蔣琬自漢中還住涪事，蔣琬本傳事，與費禕無關，不錄為摘錄。",
+          "from": "六年冬十月，大司馬蔣琬自漢中還，住涪。",
+          "through": "六年冬十月，大司馬蔣琬自漢中還，住涪。",
+          "citation": "《三國志·蜀書三·後主傳》"
+        },
+        {
+          "id": "fy-excl-anpingwang-li-zu",
+          "work": "sanguozhi",
+          "source": "a04-033",
+          "paragraph": 23,
+          "quote": "夏四月，安平王理卒。",
+          "reason": "安平王劉理卒事，與費禕無關，不錄為摘錄。",
+          "from": "夏四月，安平王理卒。",
+          "through": "夏四月，安平王理卒。",
+          "citation": "《三國志·蜀書三·後主傳》"
+        },
+        {
+          "id": "fy-excl-huangtaihou-hong",
+          "work": "sanguozhi",
+          "source": "a04-033",
+          "paragraph": 24,
+          "quote": "八年秋八月，皇太后薨。",
+          "reason": "皇太后薨事，與費禕無關，不錄為摘錄。",
+          "from": "八年秋八月，皇太后薨。",
+          "through": "八年秋八月，皇太后薨。",
+          "citation": "《三國志·蜀書三·後主傳》"
+        },
+        {
+          "id": "fy-excl-dasha-jiangwan-zu",
+          "work": "sanguozhi",
+          "source": "a04-033",
+          "paragraph": 25,
+          "quote": "秋，大赦。",
+          "reason": "秋大赦與大司馬蔣琬卒事，皆與費禕無關，不錄為摘錄。",
+          "from": "秋，大赦。",
+          "through": "冬十一月，大司馬蔣琬卒。",
+          "citation": "《三國志·蜀書三·後主傳》"
+        },
+        {
+          "id": "fy-excl-weilue-wan-zu",
+          "work": "peizhu",
+          "source": "a04-033",
+          "paragraph": 25,
+          "quote": "魏略曰：琬卒，禪乃自攝國事。",
+          "reason": "魏略曰注塊述蔣琬卒後後主自攝國事，所注正文蔣琬卒句未摘錄，且注塊主體與費禕無關，依注前不注後之例排除，不錄為摘錄。",
+          "from": "魏略曰：琬卒，禪乃自攝國事。",
+          "through": "魏略曰：琬卒，禪乃自攝國事。",
+          "citation": "《三國志·蜀書三·後主傳》"
         }
       ],
       "conclusions": [
