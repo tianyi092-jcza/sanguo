@@ -301109,6 +301109,87 @@
           "from": "漢晉春秋曰：費禕謂維曰：「吾等不如丞相亦已遠矣；丞相猶不能定中夏，況吾等乎！且不如保國治民，敬守社稷，如其功業，以俟能者，無以為希兾徼倖而決成敗於一舉。若不如志，悔之無及。」",
           "through": "漢晉春秋曰：費禕謂維曰：「吾等不如丞相亦已遠矣；丞相猶不能定中夏，況吾等乎！且不如保國治民，敬守社稷，如其功業，以俟能者，無以為希兾徼倖而決成敗於一舉。若不如志，悔之無及。」",
           "citation": "《三國志·蜀書十四·蔣琬費禕姜維傳第十四 姜維傳》裴注引《漢晉春秋》"
+        },
+        {
+          "id": "jw-sg-huayang-huanghao-zishan",
+          "work": "peizhu",
+          "source": "a04-044",
+          "paragraph": 20,
+          "from": "華陽國志曰；維惡黃皓恣擅，啟後主欲殺之。",
+          "through": "維說皓求沓中種麥，以避內逼爾。",
+          "citation": "《三國志·蜀書十四·蔣琬費禕姜維傳第十四 姜維傳》裴注引《華陽國志》"
+        },
+        {
+          "id": "jw-sg-jingyao6-biao-houzhu-fangbei",
+          "work": "sanguozhi",
+          "source": "a04-044",
+          "paragraph": 20,
+          "from": "六年，維表後主：「聞鍾會治兵關中，欲規進取，宜並遣張翼、廖化督諸軍分護陽安關口、陰平橋頭以防未然。」",
+          "through": "皓徵信鬼巫，謂敵終不自致，啟後主寢其事，而羣臣不知。",
+          "citation": "《三國志·蜀書十四·蔣琬費禕姜維傳第十四 姜維傳》"
+        },
+        {
+          "id": "jw-sg-jingyao6-qian-yuan",
+          "work": "sanguozhi",
+          "source": "a04-044",
+          "paragraph": 20,
+          "from": "及鍾會將向駱谷，鄧艾將入沓中，然後乃遣右車騎廖化詣沓中為維援，左車騎張翼、輔國大將軍董厥等詣陽安關口以為諸圍外助。",
+          "through": "比至陰平，聞魏將諸葛緒向建威，故住待之。",
+          "citation": "《三國志·蜀書十四·蔣琬費禕姜維傳第十四 姜維傳》"
+        },
+        {
+          "id": "jw-sg-jingyao6-yinping-beicui",
+          "work": "sanguozhi",
+          "source": "a04-044",
+          "paragraph": 20,
+          "from": "月餘，維為鄧艾所摧，還住陰平。",
+          "through": "月餘，維為鄧艾所摧，還住陰平。",
+          "citation": "《三國志·蜀書十四·蔣琬費禕姜維傳第十四 姜維傳》"
+        },
+        {
+          "id": "jw-sg-jingyao6-hanle-xianluo",
+          "work": "sanguozhi",
+          "source": "a04-044",
+          "paragraph": 20,
+          "from": "鍾會攻圍漢、樂二城，遣別將進攻關口，蔣舒開城出降，傅僉格鬬而死。",
+          "through": "鍾會攻圍漢、樂二城，遣別將進攻關口，蔣舒開城出降，傅僉格鬬而死。",
+          "citation": "《三國志·蜀書十四·蔣琬費禕姜維傳第十四 姜維傳》"
+        },
+        {
+          "id": "jw-sg-hanjinchunqiu-jiangshu-fuqian",
+          "work": "peizhu",
+          "source": "a04-044",
+          "paragraph": 20,
+          "from": "漢晉春秋曰：蔣舒將出降，乃詭謂傅僉曰：「今賊至不擊而閉城自守，非良圖也。」",
+          "through": "烈乘虛襲城，僉格鬬而死，　魏人義之。",
+          "citation": "《三國志·蜀書十四·蔣琬費禕姜維傳第十四 姜維傳》裴注引《漢晉春秋》"
+        },
+        {
+          "id": "jw-sg-shuji-jiangshu-wuxing",
+          "work": "peizhu",
+          "source": "a04-044",
+          "paragraph": 20,
+          "from": "蜀記曰：蔣舒為武興督，在事無稱。",
+          "through": "舒恨，故開城出降。",
+          "citation": "《三國志·蜀書十四·蔣琬費禕姜維傳第十四 姜維傳》裴注引《蜀記》"
+        },
+        {
+          "id": "jw-sg-jingyao6-jiange-tui",
+          "work": "sanguozhi",
+          "source": "a04-044",
+          "paragraph": 20,
+          "from": "會攻樂城，不能克，聞關口已下，長驅而前。",
+          "through": "翼、厥甫至漢壽，維、化亦舍陰平而退，適與翼、厥合，皆退保劒閣以拒會。",
+          "citation": "《三國志·蜀書十四·蔣琬費禕姜維傳第十四 姜維傳》"
+        },
+        {
+          "id": "jw-sg-jingyao6-hui-shu-buda",
+          "work": "sanguozhi",
+          "source": "a04-044",
+          "paragraph": 20,
+          "from": "會與維書曰：「公侯以文武之德，懷邁世之略，功濟巴、漢，聲暢華夏，遠近莫不歸名。每惟疇昔，甞同大化，吳札、鄭喬，能喻斯好。」",
+          "through": "會不能克，糧運縣遠，將議還歸。",
+          "citation": "《三國志·蜀書十四·蔣琬費禕姜維傳第十四 姜維傳》"
         }
       ],
       "exclusions": [
