@@ -300467,7 +300467,7 @@
           "work": "huayang",
           "source": "a06-007",
           "paragraph": 16,
-          "from": "是歲西征入羗中",
+          "from": "輔漢將軍\n姜維領大司馬",
           "through": "魏眀帝崩",
           "citation": "《華陽國志》卷七·劉後主志"
         },
@@ -301352,6 +301352,33 @@
           "from": "九月，又使天水太守王頎攻維營，隴西太守牽弘邀其前，金城太守楊欣趣甘松。",
           "through": "九月，又使天水太守王頎攻維營，隴西太守牽弘邀其前，金城太守楊欣趣甘松。",
           "citation": "《晉書·卷二·文帝紀》"
+        },
+        {
+          "id": "jw-huayang-yanxi5-huantun-fuxian",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 16,
+          "from": "五年春正月姜維\n還屯涪縣",
+          "through": "五年春正月姜維\n還屯涪縣",
+          "citation": "《華陽國志》卷七·劉後主志"
+        },
+        {
+          "id": "jw-huayang-yanxi10-huwang-xi-fanxian",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 21,
+          "from": "十年涼州胡王白虎文治無戴等率衆降",
+          "through": "魏將軍維徙之繁縣",
+          "citation": "《華陽國志》卷七·劉後主志"
+        },
+        {
+          "id": "jw-huayang-yanxi10-pingkang-yi-liaoli",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 21,
+          "from": "汶山平康夷反",
+          "through": "維還假節",
+          "citation": "《華陽國志》卷七·劉後主志"
         }
       ],
       "exclusions": [
@@ -303705,6 +303732,204 @@
           "reason": "留府長史蔣琬、侍中董允保楊儀、疑延、延逆欲擊儀、儀遣平北將軍討滅延、延自以武幹常求將數萬別行、亮不許、及儀將退事，段內無姜維提及，整塊排除；末句段界截句，句之後半在下段 a06-007:12。",
           "from": "留府長史蔣琬侍中董允保楊儀疑延延逆欲擊\n",
           "through": "韓信故事亮不許以亮為怯及儀將退",
+          "citation": "《華陽國志》卷七·劉後主志"
+        },
+        {
+          "id": "jw-excl-huayang-yangyi-huan-renming",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 12,
+          "quote": "使費禕造延延曰公雖亡吾見在當率衆擊賊豈可",
+          "reason": "段首承上段 a06-007:11 末句。楊儀還成都、吳懿督漢中、亮密表以蔣琬代臣、蔣琬楊儀費禕任命事，段內無姜維提及，整塊排除。",
+          "from": "使費禕造延延曰公雖亡吾見在當率衆擊賊豈可",
+          "through": "以儀爲中\n軍師司馬費禕為後軍師",
+          "citation": "《華陽國志》卷七·劉後主志"
+        },
+        {
+          "id": "jw-excl-huayang-dengzhi-zhangyi-renming",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 12,
+          "quote": "鄧芝前軍師領兖州刺史張翼前領軍竝典軍\n政",
+          "reason": "鄧芝前軍師領兗州刺史、張翼前領軍任命事，與姜維無關，排除。",
+          "from": "鄧芝前軍師領兖州刺史張翼前領軍竝典軍\n政",
+          "through": "領兖州刺史張翼前領軍竝典軍\n政",
+          "citation": "《華陽國志》卷七·劉後主志"
+        },
+        {
+          "id": "jw-excl-huayang-liaoli-liping-ganfen",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 12,
+          "quote": "廖立在汶山聞亮䘚垂泣曰吾終扵左袵矣李\n平",
+          "reason": "廖立聞亮卒垂泣、李平發病死、立平被廢感憤事，與姜維無關，排除。",
+          "from": "廖立在汶山聞亮䘚垂泣曰吾終扵左袵矣李\n平",
+          "through": "亮當\n自補復䇿後人不能故感憤焉",
+          "citation": "《華陽國志》卷七·劉後主志"
+        },
+        {
+          "id": "jw-excl-huayang-jiangwan-feiyi-bai",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 12,
+          "quote": "十三年拜尚書令蔣\n琬爲大將軍領益州剌史以",
+          "reason": "十三年蔣琬拜大將軍、費禕拜尚書令事，與姜維無關，排除；末句段界截句，句之後半在下段。",
+          "from": "十三年拜尚書令蔣\n琬爲大將軍領益州剌史以",
+          "through": "領益州剌史以貲褘爲尚書令時新䘮",
+          "citation": "《華陽國志》卷七·劉後主志"
+        },
+        {
+          "id": "jw-excl-huayang-moshi-shuchengzhi",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 16,
+          "quote": "莫是以上下輯睦歸仰扵琬蜀猶稱治",
+          "reason": "段首承上段句。上下輯睦歸仰於琬、蜀猶稱治事，與姜維無關，排除。",
+          "from": "莫是以上下輯睦歸仰扵琬蜀猶稱治",
+          "through": "莫是以上下輯睦歸仰扵琬蜀猶稱治",
+          "citation": "《華陽國志》卷七·劉後主志"
+        },
+        {
+          "id": "jw-excl-huayang-qiwang-jiwei",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 16,
+          "quote": "齊王即\n位",
+          "reason": "齊王即位事，魏事，與姜維無關，排除。",
+          "from": "齊王即\n位",
+          "through": "齊王即\n位",
+          "citation": "《華陽國志》卷七·劉後主志"
+        },
+        {
+          "id": "jw-excl-huayang-yanxi3-zhengshi",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 16,
+          "quote": "延熈三年魏正始元年也",
+          "reason": "延熈三年、魏正始元年年號對照，無姜維提及，排除。",
+          "from": "延熈三年魏正始元年也",
+          "through": "延熈三年魏正始元年也",
+          "citation": "《華陽國志》卷七·劉後主志"
+        },
+        {
+          "id": "jw-excl-huayang-mazhong-ping-yuexi",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 16,
+          "quote": "安南將軍馬忠率越\n嶲太守張嶷平越嶲郡",
+          "reason": "馬忠率張嶷平越嶲郡事，與姜維無關，排除。",
+          "from": "安南將軍馬忠率越\n嶲太守張嶷平越嶲郡",
+          "through": "軍馬忠率越\n嶲太守張嶷平越嶲郡",
+          "citation": "《華陽國志》卷七·劉後主志"
+        },
+        {
+          "id": "jw-excl-huayang-feiyi-hanzhong-zilun",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 16,
+          "quote": "四年冬十月尚書令費禕至\n漢中與大司琬諮論",
+          "reason": "費禕至漢中與大司馬琬諮論事計事，與姜維無關，排除。",
+          "from": "四年冬十月尚書令費禕至\n漢中與大司琬諮論",
+          "through": "至\n漢中與大司琬諮論事計歲盡還",
+          "citation": "《華陽國志》卷七·劉後主志"
+        },
+        {
+          "id": "jw-excl-huayang-wan-shunmian-mazhong",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 16,
+          "quote": "大司馬琬以丞相亮數入秦川不克欲順\n沔東下",
+          "reason": "琬欲順沔東下征三郡、朝臣不可、馬忠還朝宣詔、琬連疾、遷忠鎮南大將軍事，與姜維無關，排除。",
+          "from": "大司馬琬以丞相亮數入秦川不克欲順\n沔東下",
+          "through": "動輟計遷\n忠鎮南大將軍封彭鄊侯",
+          "citation": "《華陽國志》卷七·劉後主志"
+        },
+        {
+          "id": "jw-excl-huayang-wan-shangshu-canshi",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 16,
+          "quote": "六年大司馬琬上䟽曰\n臣既闇弱加嬰疾疢奉辭",
+          "reason": "大司馬琬上疏自陳闇弱嬰疾、規方無成事，與姜維無關，排除；末句段界截句，句之後半在下段 a06-007:17。",
+          "from": "六年大司馬琬上䟽曰\n臣既闇弱加嬰疾疢奉辭",
+          "through": "州除之未易如東西犄角但當蠶食然",
+          "citation": "《華陽國志》卷七·劉後主志"
+        },
+        {
+          "id": "jw-excl-huayang-wan-yi-jiangwei-liangzhou",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 17,
+          "quote": "呉期二三連不克果輒與費禕馬忠議以爲凉州胡",
+          "reason": "段首承上段琬上疏。琬與費禕馬忠議以姜維為涼州刺史之議論，姜維本人無言行；任命實錄已摘於次塊。整塊排除。",
+          "from": "呉期二三連不克果輒與費禕馬忠議以爲凉州胡",
+          "through": "\n四通惟急是赴東北之便應之不艱",
+          "citation": "《華陽國志》卷七·劉後主志"
+        },
+        {
+          "id": "jw-excl-huayang-feiyi-dajiangjun-dengzhi",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 17,
+          "quote": "十有一月大赦遷尚書令費褘大\n將軍録尚書事",
+          "reason": "十一月大赦、費禕拜大將軍、鄧芝車騎將軍事，與姜維無關，排除。",
+          "from": "十有一月大赦遷尚書令費褘大\n將軍録尚書事",
+          "through": "尚書事就遷江州都督鄧芝車騎將軍",
+          "citation": "《華陽國志》卷七·劉後主志"
+        },
+        {
+          "id": "jw-excl-huayang-xingshi-feiyi-weiqi",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 17,
+          "quote": "七\n年閏月魏大將軍曹爽征西將軍夏侯玄征蜀",
+          "reason": "曹爽夏侯玄征蜀、王平劉敏拒興勢圍、假費禕節赴漢中、費禕與來敏圍棊事，與姜維無關，排除；末句段界截句，句之後半在下段 a06-007:18。",
+          "from": "七\n年閏月魏大將軍曹爽征西將軍夏侯玄征蜀",
+          "through": "奕色守自若敏曰聊試君耳君信可人",
+          "citation": "《華陽國志》卷七·劉後主志"
+        },
+        {
+          "id": "jw-excl-huayang-lvxi-shangshuling",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 21,
+          "quote": "郡太守南陽吕乂爲尚書令",
+          "reason": "段首承上段句。南陽呂乂為尚書令事，與姜維無關，排除。",
+          "from": "郡太守南陽吕乂爲尚書令",
+          "through": "郡太守南陽吕乂爲尚書令",
+          "citation": "《華陽國志》卷七·劉後主志"
+        },
+        {
+          "id": "jw-excl-huayang-wangping-zu-huji",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 21,
+          "quote": "十一年鎮北將軍\n王平卒以中監軍胡濟爲驃騎",
+          "reason": "王平卒、胡濟代平督漢中、王平生平、勾扶、張翼廖化、時人語、平本養外家何氏後復姓事，與姜維無關，排除。",
+          "from": "十一年鎮北將軍\n王平卒以中監軍胡濟爲驃騎",
+          "through": "後有張廖平本養外家何\n氏後復姓",
+          "citation": "《華陽國志》卷七·劉後主志"
+        },
+        {
+          "id": "jw-excl-huayang-feiyi-chutun-hanzhong",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 21,
+          "quote": "夏五月大将軍禕出屯漢中",
+          "reason": "夏五月大將軍費禕出屯漢中事，與姜維無關，排除。",
+          "from": "夏五月大将軍禕出屯漢中",
+          "through": "夏五月大将軍禕出屯漢中",
+          "citation": "《華陽國志》卷七·劉後主志"
+        },
+        {
+          "id": "jw-excl-huayang-shiernian",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 21,
+          "quote": "十二年",
+          "reason": "「十二年」僅時間頭，段界截句，句之後半在下段；段內無姜維提及，整塊排除。",
+          "from": "十二年",
+          "through": "十二年",
           "citation": "《華陽國志》卷七·劉後主志"
         }
       ],
