@@ -300374,12 +300374,12 @@
         },
         {
           "id": "jw-sg-jianxing-liu-guishu",
-          "work": "sanguozhi",
+          "work": "peizhu",
           "source": "a04-044",
           "paragraph": 14,
-          "from": "建興六年，丞相諸葛亮軍向祁山",
-          "through": "維等乃俱詣諸葛亮。",
-          "citation": "《三國志·蜀書十四·蔣琬費禕姜維傳第十四·姜維傳》"
+          "from": "傅子曰：維為人好立功名，陰養死士，不脩布衣之業。",
+          "through": "會馬謖敗於街亭，亮拔將西縣千餘家及維等還，故維遂與母相失。",
+          "citation": "《三國志·蜀書十四·蔣琬費禕姜維傳第十四 姜維傳》裴注引《傅子》"
         },
         {
           "id": "jw-sg-yanxi-shiba-didao-wangjing",
@@ -300854,7 +300854,7 @@
           "work": "sanguozhi",
           "source": "a04-044",
           "paragraph": 15,
-          "from": "每欲興軍大舉，費禕常裁制不從",
+          "from": "維自以練西方風俗，兼負其才武，欲誘諸羌、胡以為羽翼，謂自隴以西可斷而有也。",
           "through": "與其兵不過萬人。",
           "citation": "《三國志·蜀書十四·蔣琬費禕姜維傳第十四 姜維傳》"
         },
@@ -301010,6 +301010,105 @@
           "from": "旣到狄道，簡悉率城中吏民出迎軍。",
           "through": "旣到狄道，簡悉率城中吏民出迎軍。",
           "citation": "《三國志·蜀書十三·黃李呂馬王張傳第十三 張嶷傳》"
+        },
+        {
+          "id": "jw-sg-jiangwei-ziboyue",
+          "work": "sanguozhi",
+          "source": "a04-044",
+          "paragraph": 14,
+          "from": "姜維字伯約，天水兾人也。",
+          "through": "好鄭氏學。",
+          "citation": "《三國志·蜀書十四·蔣琬費禕姜維傳第十四 姜維傳》"
+        },
+        {
+          "id": "jw-sg-weilue-jiangwei-guiliang",
+          "work": "peizhu",
+          "source": "a04-044",
+          "paragraph": 14,
+          "from": "魏略曰：天水太守馬遵將維及諸官屬隨雍州刺史郭淮偶自西至洛門案行，會聞亮已到祁山，淮顧遵曰：「是欲不善！」",
+          "through": "又曰：「須先教中虎步兵五六千人。姜伯約甚敏於軍事，旣有膽義，深解兵意。此人心存漢室，而才兼於人，畢教軍事，當遣詣宮，覲見主上。」",
+          "citation": "《三國志·蜀書十四·蔣琬費禕姜維傳第十四 姜維傳》裴注引《魏略》"
+        },
+        {
+          "id": "jw-sg-sunshengzaji-jiangwei-yuanzhi",
+          "work": "peizhu",
+          "source": "a04-044",
+          "paragraph": 14,
+          "from": "孫盛雜記曰：初，姜維詣亮，與母相失，復得母書，令求當歸。",
+          "through": "後遷中監軍征西將軍。",
+          "citation": "《三國志·蜀書十四·蔣琬費禕姜維傳第十四 姜維傳》裴注引《孫盛雜記》"
+        },
+        {
+          "id": "jw-sg-liangzu-huanchengdu-pingxiang",
+          "work": "sanguozhi",
+          "source": "a04-044",
+          "paragraph": 15,
+          "from": "十二年，亮卒，維還成都，為右監軍輔漢將軍，統諸軍，進封平襄侯。",
+          "through": "十二年，亮卒，維還成都，為右監軍輔漢將軍，統諸軍，進封平襄侯。",
+          "citation": "《三國志·蜀書十四·蔣琬費禕姜維傳第十四 姜維傳》"
+        },
+        {
+          "id": "jw-sg-yanxi1-sui-jiangwan-hanzhong",
+          "work": "sanguozhi",
+          "source": "a04-044",
+          "paragraph": 15,
+          "from": "延熈元年，隨大將軍蔣琬住漢中。",
+          "through": "琬旣遷大司馬，以維為司馬，數率偏軍西入。",
+          "citation": "《三國志·蜀書十四·蔣琬費禕姜維傳第十四 姜維傳》"
+        },
+        {
+          "id": "jw-sg-yanxi6-zhenxi-liangzhou",
+          "work": "sanguozhi",
+          "source": "a04-044",
+          "paragraph": 15,
+          "from": "六年，遷鎮西大將軍，領涼州刺史。",
+          "through": "六年，遷鎮西大將軍，領涼州刺史。",
+          "citation": "《三國志·蜀書十四·蔣琬費禕姜維傳第十四 姜維傳》"
+        },
+        {
+          "id": "jw-sg-yanxi10-weijiangjun-lushangshu",
+          "work": "sanguozhi",
+          "source": "a04-044",
+          "paragraph": 15,
+          "from": "十年，遷衞將軍，與大將軍費禕共錄尚書事。",
+          "through": "十年，遷衞將軍，與大將軍費禕共錄尚書事。",
+          "citation": "《三國志·蜀書十四·蔣琬費禕姜維傳第十四 姜維傳》"
+        },
+        {
+          "id": "jw-sg-yanxi10-wenshan-pingkang",
+          "work": "sanguozhi",
+          "source": "a04-044",
+          "paragraph": 15,
+          "from": "是歲，汶山平康夷反，維率衆討定之。",
+          "through": "是歲，汶山平康夷反，維率衆討定之。",
+          "citation": "《三國志·蜀書十四·蔣琬費禕姜維傳第十四 姜維傳》"
+        },
+        {
+          "id": "jw-sg-yanxi-taoxi-zhiwudai",
+          "work": "sanguozhi",
+          "source": "a04-044",
+          "paragraph": 15,
+          "from": "又出隴西、南安、金城界，與魏大將軍郭淮、夏侯霸等戰於洮西。",
+          "through": "胡王治無戴等舉部落降，維將還安處之。",
+          "citation": "《三國志·蜀書十四·蔣琬費禕姜維傳第十四 姜維傳》"
+        },
+        {
+          "id": "jw-sg-yanxi12-jiajie-xiping",
+          "work": "sanguozhi",
+          "source": "a04-044",
+          "paragraph": 15,
+          "from": "十二年，假維節，復出西平，不克而還。",
+          "through": "十二年，假維節，復出西平，不克而還。",
+          "citation": "《三國志·蜀書十四·蔣琬費禕姜維傳第十四 姜維傳》"
+        },
+        {
+          "id": "jw-sg-hanjinchunqiu-feiyi-quanwei",
+          "work": "peizhu",
+          "source": "a04-044",
+          "paragraph": 15,
+          "from": "漢晉春秋曰：費禕謂維曰：「吾等不如丞相亦已遠矣；丞相猶不能定中夏，況吾等乎！且不如保國治民，敬守社稷，如其功業，以俟能者，無以為希兾徼倖而決成敗於一舉。若不如志，悔之無及。」",
+          "through": "漢晉春秋曰：費禕謂維曰：「吾等不如丞相亦已遠矣；丞相猶不能定中夏，況吾等乎！且不如保國治民，敬守社稷，如其功業，以俟能者，無以為希兾徼倖而決成敗於一舉。若不如志，悔之無及。」",
+          "citation": "《三國志·蜀書十四·蔣琬費禕姜維傳第十四 姜維傳》裴注引《漢晉春秋》"
         }
       ],
       "exclusions": [
@@ -301100,9 +301199,11 @@
           "work": "sanguozhi",
           "source": "a04-044",
           "paragraph": 13,
-          "term": "姜維",
           "quote": "姜維傳",
-          "reason": "僅為姜維傳傳目，無事蹟內容，排除。"
+          "reason": "僅為姜維傳傳目，無事蹟內容，排除。",
+          "from": "姜維傳",
+          "through": "姜維傳",
+          "citation": "《三國志·蜀書十四·蔣琬費禕姜維傳第十四 姜維傳》"
         },
         {
           "id": "jw-excl-pingyue-zhangyi-kangrui",
