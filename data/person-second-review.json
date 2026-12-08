@@ -300827,7 +300827,7 @@
           "work": "huayang",
           "source": "a06-007",
           "paragraph": 33,
-          "from": "鍾㑹之智略稱爲子房",
+          "from": "之然以鍾㑹之智略稱爲子房",
           "through": "美意播越矣",
           "citation": "《華陽國志》卷七·劉後主志"
         },
@@ -300845,7 +300845,7 @@
           "work": "huayang",
           "source": "a06-010",
           "paragraph": 66,
-          "from": "以爲國小不宐黷\n武",
+          "from": "時維屢出隴西翼常&KR1161;爭以爲國小不宐黷\n武",
           "through": "每怏怏從行",
           "citation": "《華陽國志》卷十·先賢士女總讚"
         },
@@ -301460,6 +301460,24 @@
           "from": "鄧艾亦謂蜀人曰姜維雄兒也",
           "through": "鄧艾亦謂蜀人曰姜維雄兒也",
           "citation": "《華陽國志》卷七·劉後主志"
+        },
+        {
+          "id": "jw-huayang-jiangwei-cai-fei-liang",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 33,
+          "from": "姜維才非亮匹志繼洪軌民嫌其勞家國亦䘮矣",
+          "through": "姜維才非亮匹志繼洪軌民嫌其勞家國亦䘮矣",
+          "citation": "《華陽國志》卷七·劉後主志"
+        },
+        {
+          "id": "jw-huayang-zhangyi-didao-dapo-wangjing",
+          "work": "huayang",
+          "source": "a06-010",
+          "paragraph": 66,
+          "from": "延熈十八年\n與大将軍姜維西征大破魏雍州刺史王經於狄\n道",
+          "through": "維欲進翼諌不可必進\n無功",
+          "citation": "《華陽國志》卷十·先賢士女總讚"
         }
       ],
       "exclusions": [
@@ -304177,6 +304195,182 @@
           "citation": "《華陽國志》卷七·劉後主志",
           "quote": "艾至成都後主轝\n櫬面縳銜璧迎之",
           "reason": "艾至成都、後主轝櫬迎降、承制拜驃騎將軍、執黃皓、諸圍守奉敕乃下，無姜維事蹟，排除。"
+        },
+        {
+          "id": "jw-excl-huayang-houzhu-fenghou",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 32,
+          "from": "後主相導威儀封關内侯扵是尚書令樊建殿中督",
+          "through": "凡得蜀五十年正稱尊\n號四十二年",
+          "citation": "《華陽國志》卷七·劉後主志",
+          "quote": "後主相導威儀封關内侯扵是尚書令樊建殿中督",
+          "reason": "後主相導威儀封關內侯、樊建張通張紹封侯、劉氏得蜀五十年正稱尊號四十二年事，與姜維無關，排除。"
+        },
+        {
+          "id": "jw-excl-huayang-wangchong-lun-houzhu",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 32,
+          "from": "蜀郡太守王崇論後主曰昔世祖内資神武之大才",
+          "through": "無\n爪牙之將焉可苞括天下也又曰",
+          "citation": "《華陽國志》卷七·劉後主志",
+          "quote": "蜀郡太守王崇論後主曰昔世祖内資神武之大才",
+          "reason": "蜀郡太守王崇論後主曰，世祖內資神武、外登天衢、後主不常之君、無骨附之謀爪牙之將事，與姜維無關，排除。末「又曰」為下引鄧艾語之發語詞，隨前塊排除，同鄧艾 dengai-excl-159 之界。"
+        },
+        {
+          "id": "jw-excl-huayang-zhuanyue-zhugeliang",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 33,
+          "from": "譔曰諸葛亮雖資英覇之能而主非中興之器欲以",
+          "through": "革攝乎大國之間以弱爲强猶可自保",
+          "citation": "《華陽國志》卷七·劉後主志",
+          "quote": "譔曰諸葛亮雖資英覇之能而主非中興之器欲以",
+          "reason": "卷末總評論諸葛亮資英覇之能、主非中興之器、亮政脩民理、琬禕遵修弗革事，與姜維無關，排除；末句姜維句另立摘錄。"
+        },
+        {
+          "id": "jw-excl-huayang-juanqi-tishu",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 33,
+          "from": "華陽國志卷苐七",
+          "through": "華陽國志卷苐七",
+          "citation": "《華陽國志》卷七·劉後主志",
+          "quote": "華陽國志卷苐七",
+          "reason": "卷末題署，非正文，排除。"
+        },
+        {
+          "id": "jw-excl-huayang-yangshi-jin-mengda",
+          "work": "huayang",
+          "source": "a06-010",
+          "paragraph": 65,
+          "from": "欲與書詩進曰孟逹小子昔事振威不忠後事先\n",
+          "through": "庸主昏丗帥意直言\n而望肆効者㢤",
+          "citation": "《華陽國志》卷十·先賢士女總讚",
+          "quote": "欲與書詩進曰孟逹小子昔事振威不忠後事先\n",
+          "reason": "楊詩論孟達反覆、詩終劉氏之世官位不盡其才、君子論昭烈武侯用人事，與姜維無關，排除。"
+        },
+        {
+          "id": "jw-excl-huayang-yangyi-zan",
+          "work": "huayang",
+          "source": "a06-010",
+          "paragraph": 65,
+          "from": "文然簡略不從詭隨",
+          "through": "文然簡略不從詭隨",
+          "citation": "《華陽國志》卷十·先賢士女總讚",
+          "quote": "文然簡略不從詭隨",
+          "reason": "楊義贊句，與姜維無關，排除。"
+        },
+        {
+          "id": "jw-excl-huayang-yangyi-qian",
+          "work": "huayang",
+          "source": "a06-010",
+          "paragraph": 65,
+          "from": "楊義字文然武陽人也輔漢\n將軍張裔薦爲丞相",
+          "through": "射聲校尉性簡略未曾以甘言\n加人",
+          "citation": "《華陽國志》卷十·先賢士女總讚",
+          "quote": "楊義字文然武陽人也輔漢\n將軍張裔薦爲丞相",
+          "reason": "楊義家世官歷、性簡略未曾以甘言加人事，與姜維無關，排除；酒後失姜維意句為舊摘。"
+        },
+        {
+          "id": "jw-excl-huayang-yangyi-ji-han-fuchen-zan",
+          "work": "huayang",
+          "source": "a06-010",
+          "paragraph": 65,
+          "from": "延熈十八年作季漢輔臣讚在蜀書",
+          "through": "延熈十八年作季漢輔臣讚在蜀書",
+          "citation": "《華陽國志》卷十·先賢士女總讚",
+          "quote": "延熈十八年作季漢輔臣讚在蜀書",
+          "reason": "延熈十八年作季漢輔臣讚在蜀書事，與姜維無關，排除。"
+        },
+        {
+          "id": "jw-excl-huayang-zhangyi-zan-cheqi",
+          "work": "huayang",
+          "source": "a06-010",
+          "paragraph": 65,
+          "from": "車騎怏怏與國安危",
+          "through": "車騎怏怏與國安危",
+          "citation": "《華陽國志》卷十·先賢士女總讚",
+          "quote": "車騎怏怏與國安危",
+          "reason": "張翼贊句，與姜維無關，排除。"
+        },
+        {
+          "id": "jw-excl-huayang-zhangyi-zibogong-qian",
+          "work": "huayang",
+          "source": "a06-010",
+          "paragraph": 65,
+          "from": "張翼字伯恭文紀孫也以文",
+          "through": "張翼字伯恭文紀孫也以文",
+          "citation": "《華陽國志》卷十·先賢士女總讚",
+          "quote": "張翼字伯恭文紀孫也以文",
+          "reason": "張翼字伯恭文紀孫也以文，段界截句，句之後半在下段 a06-010:66，與姜維無關，排除。"
+        },
+        {
+          "id": "jw-excl-huayang-zhangyi-wu-caigan",
+          "work": "huayang",
+          "source": "a06-010",
+          "paragraph": 66,
+          "from": "武才幹歷征西鎭南大将軍封亭侯",
+          "through": "武才幹歷征西鎭南大将軍封亭侯",
+          "citation": "《華陽國志》卷十·先賢士女總讚",
+          "quote": "武才幹歷征西鎭南大将軍封亭侯",
+          "reason": "張翼武才幹歷征西鎮南大將軍封亭侯事，與姜維無關，排除。"
+        },
+        {
+          "id": "jw-excl-huayang-zhangyi-jingyao-houshi",
+          "work": "huayang",
+          "source": "a06-010",
+          "paragraph": 66,
+          "from": "景耀元\n年遷左車騎將軍領兾州刺史蜀平後死",
+          "through": "遷左車騎將軍領兾州刺史蜀平後死",
+          "citation": "《華陽國志》卷十·先賢士女總讚",
+          "quote": "景耀元\n年遷左車騎將軍領兾州刺史蜀平後死",
+          "reason": "景耀元年遷左車騎將軍領兾州刺史、蜀平後死事，與姜維無關，排除。"
+        },
+        {
+          "id": "jw-excl-huayang-zhangyi-zan-yiyi",
+          "work": "huayang",
+          "source": "a06-010",
+          "paragraph": 66,
+          "from": "猗猗衆偉芳烈名垂方德繹勲犍之瓊瑰",
+          "through": "猗衆偉芳烈名垂方德繹勲犍之瓊瑰",
+          "citation": "《華陽國志》卷十·先賢士女總讚",
+          "quote": "猗猗衆偉芳烈名垂方德繹勲犍之瓊瑰",
+          "reason": "張翼贊句，與姜維無關，排除。"
+        },
+        {
+          "id": "jw-excl-huayang-shu-qianwei-renshi",
+          "work": "huayang",
+          "source": "a06-010",
+          "paragraph": 66,
+          "from": "述犍爲人士",
+          "through": "述犍爲人士",
+          "citation": "《華陽國志》卷十·先賢士女總讚",
+          "quote": "述犍爲人士",
+          "reason": "述犍為人士節標，非正文，排除。"
+        },
+        {
+          "id": "jw-excl-huayang-jinyang-zan",
+          "work": "huayang",
+          "source": "a06-010",
+          "paragraph": 66,
+          "from": "進楊穆穆先姑是憲",
+          "through": "進楊穆穆先姑是憲",
+          "citation": "《華陽國志》卷十·先賢士女總讚",
+          "quote": "進楊穆穆先姑是憲",
+          "reason": "進楊贊句，與姜維無關，排除。"
+        },
+        {
+          "id": "jw-excl-huayang-jinyang-qian",
+          "work": "huayang",
+          "source": "a06-010",
+          "paragraph": 66,
+          "from": "進武陽楊氏女大匠廣漢王\n堂長子博也博後母",
+          "through": "雍穆牂柯太守李禕家亦假係每不和",
+          "citation": "《華陽國志》卷十·先賢士女總讚",
+          "quote": "進武陽楊氏女大匠廣漢王\n堂長子博也博後母",
+          "reason": "進楊家世、李禕家事，段界截句，句之後半在下段，與姜維無關，排除。"
         }
       ],
       "conclusions": [
