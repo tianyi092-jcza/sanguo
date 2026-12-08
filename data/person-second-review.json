@@ -297983,7 +297983,7 @@
           "source": "a06-007",
           "paragraph": 2,
           "from": "而江夏費禕南郡董允",
-          "through": "郭攸之始爲侍郎",
+          "through": "賛揚日月",
           "citation": "《華陽國志·劉後主志》"
         },
         {
@@ -298246,6 +298246,15 @@
           "from": "華陽國志曰：時蜀人以諸葛亮",
           "through": "一號四英也。",
           "citation": "《三國志·蜀書九·董劉馬陳董呂傳第九 董允傳》"
+        },
+        {
+          "id": "fy-hy-hanchuan-zangdi",
+          "work": "huayang",
+          "source": "a06-002",
+          "paragraph": 15,
+          "from": "大將軍費禕葬此山",
+          "through": "大將軍費禕葬此山",
+          "citation": "《華陽國志·卷二·漢中志》"
         }
       ],
       "exclusions": [
@@ -298276,18 +298285,22 @@
           "work": "jinshu",
           "source": "a05-091-ahcb",
           "paragraph": 4,
-          "term": "費禕",
-          "quote": "請以諸葛亮、蔣琬、費禕等子孫流徙中畿，宜見敘用",
-          "reason": "段落主角為文立，費禕僅在請敘用諸葛亮、蔣琬、費禕等子孫的名單中出現，無費禕本人言行事蹟，排除。"
+          "quote": "文立字廣休，巴郡臨江人也。",
+          "reason": "段落主角為文立，費禕僅在請敘用諸葛亮、蔣琬、費禕等子孫的名單中出現，無費禕本人言行事蹟，全段排除。",
+          "from": "文立字廣休，巴郡臨江人也。",
+          "through": "其以立爲散騎常侍。」",
+          "citation": "《晉書·卷九十一·文立傳》"
         },
         {
           "id": "fy-excl-chushibiao-lieming",
           "work": "huayang",
           "source": "a06-007",
           "paragraph": 5,
-          "term": "費禕",
-          "quote": "侍中郭攸之費禕侍郎",
-          "reason": "段落為諸葛亮上疏（出師表）引文，費禕僅在侍中名單中列名，無本人言行事蹟，排除。"
+          "quote": "年也春丞相亮將北伐上䟽曰今天下三分益州疲\n弊此誠危急存亡之秋也",
+          "reason": "段落為諸葛亮上疏（出師表）引文，費禕僅在侍中名單中列名，無本人言行事蹟，全段排除。段末截句，續文在下段，屬段界截句。",
+          "from": "年也春丞相亮將北伐上䟽曰今天下三分益州疲\n弊此誠危急存亡之秋也",
+          "through": "侍中郭攸之費禕侍郎",
+          "citation": "《華陽國志·劉後主志》"
         },
         {
           "id": "fy-excl-houxian-zisun",
@@ -299606,6 +299619,105 @@
           "from": "及誅曹爽，帥眾衛二宮",
           "through": "以功增邑千戶。",
           "citation": "《晉書·卷二·文帝紀》"
+        },
+        {
+          "id": "fy-excl-hanchuan-jinyin",
+          "work": "huayang",
+          "source": "a06-002",
+          "paragraph": 15,
+          "quote": "漢川有金銀鑛民今",
+          "reason": "漢川金銀礦產、歲歲取洗、漆藥蜜所出，漢川物產地理敘述，與費禕無關，排除。",
+          "from": "漢川有金銀鑛民今",
+          "through": "漆藥蜜所出也",
+          "citation": "《華陽國志·卷二·漢中志》"
+        },
+        {
+          "id": "fy-excl-hanchuan-baishui-guanghan",
+          "work": "huayang",
+          "source": "a06-002",
+          "paragraph": 15,
+          "quote": "大姓葬此者",
+          "reason": "大姓葬此者多、白水縣有關尉、廣漢縣，漢川屬縣地理敘述，與費禕無關，排除。",
+          "from": "大姓葬此者",
+          "through": "廣漢縣",
+          "citation": "《華陽國志·卷二·漢中志》"
+        },
+        {
+          "id": "fy-excl-deyang-xian",
+          "work": "huayang",
+          "source": "a06-002",
+          "paragraph": 15,
+          "quote": "徳陽縣",
+          "reason": "德陽縣，漢川屬縣名，與費禕無關，排除。",
+          "from": "徳陽縣",
+          "through": "徳陽縣",
+          "citation": "《華陽國志·卷二·漢中志》"
+        },
+        {
+          "id": "fy-excl-jiange-wudu",
+          "work": "huayang",
+          "source": "a06-002",
+          "paragraph": 15,
+          "quote": "有劒閣道三十里至險有閣",
+          "reason": "劍閣道、桑下兵民、武都郡本廣漢西部都尉治，地理沿革敘述，與費禕無關，排除。",
+          "from": "有劒閣道三十里至險有閣",
+          "through": "武都郡本廣漢西部都尉治也",
+          "citation": "《華陽國志·卷二·漢中志》"
+        },
+        {
+          "id": "fy-excl-wudu-junzhi",
+          "work": "huayang",
+          "source": "a06-002",
+          "paragraph": 15,
+          "quote": "元鼎六年别為郡",
+          "reason": "武都郡元鼎六年別為郡、屬縣戶數、四至、土地物產、氐羌依險為叛，武都郡地理敘述，與費禕無關，排除。",
+          "from": "元鼎六年别為郡",
+          "through": "常依之為叛",
+          "citation": "《華陽國志·卷二·漢中志》"
+        },
+        {
+          "id": "fy-excl-hanshi-zhengtao",
+          "work": "huayang",
+          "source": "a06-002",
+          "paragraph": 15,
+          "quote": "漢世數征討之分徙其羗",
+          "reason": "漢世征討武都羌、徙羌事，句未完整（段界截句，續文在下段），與費禕無關，排除。",
+          "from": "漢世數征討之分徙其羗",
+          "through": "漢世數征討之分徙其羗",
+          "citation": "《華陽國志·卷二·漢中志》"
+        },
+        {
+          "id": "fy-excl-kaifu-zhishu",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 2,
+          "quote": "相亮開府領益州牧事無巨細咸决扵亮",
+          "reason": "諸葛亮開府領益州牧、治蜀施政敘述，與費禕無關，排除。",
+          "from": "相亮開府領益州牧事無巨細咸决扵亮",
+          "through": "以其用心平勸戒眀\n也",
+          "citation": "《華陽國志·劉後主志》"
+        },
+        {
+          "id": "fy-excl-kaifu-piyuan",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 2,
+          "quote": "辟尚書郎蔣琬及廣漢李邵巴西馬勳",
+          "reason": "亮辟蔣琬、李邵、馬勳為掾，宗預為主簿，秦宓為別駕，五梁為功曹，杜微為主簿，皆州俊彥，亮辟掾屬敘述，與費禕無關，排除。",
+          "from": "辟尚書郎蔣琬及廣漢李邵巴西馬勳",
+          "through": "皆州俊彦也",
+          "citation": "《華陽國志·劉後主志》"
+        },
+        {
+          "id": "fy-excl-zhangwen-laipin",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 2,
+          "quote": "呉遣中郎將張温來",
+          "reason": "吳遣中郎將張溫來聘、報鄧芝，百官餞別、亮累催秦宓，吳使來聘敘述，與費禕無關，排除。",
+          "from": "呉遣中郎將張温來",
+          "through": "亮累催之",
+          "citation": "《華陽國志·劉後主志》"
         }
       ],
       "conclusions": [
