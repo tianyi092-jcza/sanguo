@@ -301478,6 +301478,33 @@
           "from": "延熈十八年\n與大将軍姜維西征大破魏雍州刺史王經於狄\n道",
           "through": "維欲進翼諌不可必進\n無功",
           "citation": "《華陽國志》卷十·先賢士女總讚"
+        },
+        {
+          "id": "jw-js-tianwen-longxi-guohuai-ahcb",
+          "work": "jinshu",
+          "source": "a05-013-ahcb",
+          "paragraph": 7,
+          "from": "蜀將姜維攻隴西，車騎將軍郭淮討破之。",
+          "through": "蜀將姜維攻隴西，車騎將軍郭淮討破之。",
+          "citation": "《晉書·卷十三·志第三·天文下》"
+        },
+        {
+          "id": "jw-js-fu-jiangwei-kou-longyou-ahcb",
+          "work": "jinshu",
+          "source": "a05-037-ahcb",
+          "paragraph": 7,
+          "from": "及蜀將姜維寇隴右，雍州刺史王經戰敗，遣孚西鎮關中，統諸軍事。",
+          "through": "征西將軍陳泰與安西將軍鄧艾進擊維，維退。",
+          "citation": "《晉書·卷三十七·安平獻王孚傳》"
+        },
+        {
+          "id": "jw-js-wang-jiangwei-lvkou-guanzhong-ahcb",
+          "work": "jinshu",
+          "source": "a05-037-ahcb",
+          "paragraph": 12,
+          "from": "先是蜀將姜維屢寇關中，及望至，廣設方略，維不得爲寇，關中賴之。",
+          "through": "先是蜀將姜維屢寇關中，及望至，廣設方略，維不得爲寇，關中賴之。",
+          "citation": "《晉書·卷三十七·義陽成王望傳》"
         }
       ],
       "exclusions": [
@@ -304371,6 +304398,358 @@
           "citation": "《華陽國志》卷十·先賢士女總讚",
           "quote": "進武陽楊氏女大匠廣漢王\n堂長子博也博後母",
           "reason": "進楊家世、李禕家事，段界截句，句之後半在下段，與姜維無關，排除。"
+        },
+        {
+          "id": "jw-excl-huayang-chongwuling-taishou",
+          "work": "huayang",
+          "source": "a06-011",
+          "paragraph": 8,
+          "quote": "崇武陵太守",
+          "reason": "段首五字為上段末句殘尾（承上段同郡毛楚、楊崇列名之句），段界截句，與姜維無關，整塊排除。",
+          "from": "崇武陵太守",
+          "through": "崇武陵太守",
+          "citation": "《華陽國志》卷十一·後賢志"
+        },
+        {
+          "id": "jw-excl-huayang-liuyin-zhuan",
+          "work": "huayang",
+          "source": "a06-011",
+          "paragraph": 8,
+          "quote": "栁隱字休然蜀郡成都人也少與同郡杜充栁伸竝",
+          "reason": "柳隱本傳整塊：姜維僅在柳隱從征一句中作為背景出現，無姜維本人具體言行事蹟（沿舊排除 jw-excl-huayang-liuyin-congzheng 之判斷）；餘皆柳隱守黃金圍、內移河東、西河太守等事，與姜維無關，整塊排除。",
+          "from": "栁隱字休然蜀郡成都人也少與同郡杜充栁伸竝",
+          "through": "蜀卒扵家年八十長子克連道令次子初舉秀才",
+          "citation": "《華陽國志》卷十一·後賢志"
+        },
+        {
+          "id": "jw-excl-huayang-duzhen-ziran",
+          "work": "huayang",
+          "source": "a06-011",
+          "paragraph": 8,
+          "quote": "杜禛字文然",
+          "reason": "杜禛傳起首（字文然），其事續於下段，與姜維無關，整塊排除。",
+          "from": "杜禛字文然",
+          "through": "杜禛字文然",
+          "citation": "《華陽國志》卷十一·後賢志"
+        },
+        {
+          "id": "jw-excl-huayang-liushen-yahou",
+          "work": "huayang",
+          "source": "a06-011",
+          "paragraph": 8,
+          "quote": "栁伸字雅厚州牧諸葛亮辟爲從事",
+          "reason": "柳伸傳起首（字雅厚，州牧諸葛亮辟為從事），其事續於下段，與姜維無關，整塊排除。",
+          "from": "栁伸字雅厚州牧諸葛亮辟爲從事",
+          "through": "栁伸字雅厚州牧諸葛亮辟爲從事",
+          "citation": "《華陽國志》卷十一·後賢志"
+        },
+        {
+          "id": "jw-excl-tianwen-yuefan-yugui-jiaping2-ahcb",
+          "work": "jinshu",
+          "source": "a05-013-ahcb",
+          "paragraph": 7,
+          "quote": "嘉平二年十二月丙申，月犯輿鬼。",
+          "reason": "嘉平二年十二月月犯輿鬼；段內無姜維提及，整塊排除。",
+          "from": "嘉平二年十二月丙申，月犯輿鬼。",
+          "through": "嘉平二年十二月丙申，月犯輿鬼。",
+          "citation": "《晉書·卷十三·志第三·天文下》"
+        },
+        {
+          "id": "jw-excl-tianwen-yuefan-dongjing-sannian-ahcb",
+          "work": "jinshu",
+          "source": "a05-013-ahcb",
+          "paragraph": 7,
+          "quote": "三年四月戊寅，月犯東井。",
+          "reason": "三年四月月犯東井；段內無姜維提及，整塊排除。",
+          "from": "三年四月戊寅，月犯東井。",
+          "through": "三年四月戊寅，月犯東井。",
+          "citation": "《晉書·卷十三·志第三·天文下》"
+        },
+        {
+          "id": "jw-excl-tianwen-yuefan-kang-zhan-ahcb",
+          "work": "jinshu",
+          "source": "a05-013-ahcb",
+          "paragraph": 7,
+          "quote": "五月甲寅，月犯亢距星。",
+          "reason": "五月月犯亢距星、占曰將軍死、一曰兵起；段內無姜維提及，整塊排除。",
+          "from": "五月甲寅，月犯亢距星。",
+          "through": "占曰：「將軍死。」一曰：「爲兵。」",
+          "citation": "《晉書·卷十三·志第三·天文下》"
+        },
+        {
+          "id": "jw-excl-wangling-chuwangbiao-zhu-ahcb",
+          "work": "jinshu",
+          "source": "a05-013-ahcb",
+          "paragraph": 7,
+          "quote": "是月，王淩、楚王彪等誅。",
+          "reason": "是月王淩、楚王彪等誅；段內無姜維提及，整塊排除。",
+          "from": "是月，王淩、楚王彪等誅。",
+          "through": "是月，王淩、楚王彪等誅。",
+          "citation": "《晉書·卷十三·志第三·天文下》"
+        },
+        {
+          "id": "jw-excl-zhenhuanghou-beng-ahcb",
+          "work": "jinshu",
+          "source": "a05-013-ahcb",
+          "paragraph": 7,
+          "quote": "七月，皇后甄氏崩。",
+          "reason": "七月皇后甄氏崩；段內無姜維提及，整塊排除。",
+          "from": "七月，皇后甄氏崩。",
+          "through": "七月，皇后甄氏崩。",
+          "citation": "《晉書·卷十三·志第三·天文下》"
+        },
+        {
+          "id": "jw-excl-zhugedan-po-wu-ahcb",
+          "work": "jinshu",
+          "source": "a05-013-ahcb",
+          "paragraph": 7,
+          "quote": "四年三月，吳將爲寇，鎮東將軍諸葛誕破走之。",
+          "reason": "四年三月吳將入寇、鎮東將軍諸葛誕破走之；段內無姜維提及，整塊排除。",
+          "from": "四年三月，吳將爲寇，鎮東將軍諸葛誕破走之。",
+          "through": "四年三月，吳將爲寇，鎮東將軍諸葛誕破走之。",
+          "citation": "《晉書·卷十三·志第三·天文下》"
+        },
+        {
+          "id": "jw-excl-tianwen-yuefan-yinghuo-zhan-ahcb",
+          "work": "jinshu",
+          "source": "a05-013-ahcb",
+          "paragraph": 7,
+          "quote": "其年七月己巳，月犯輿鬼。",
+          "reason": "其年七月月犯輿鬼、九月又犯、十月熒惑犯亢南星、占曰臣有亂；段內無姜維提及，整塊排除。",
+          "from": "其年七月己巳，月犯輿鬼。",
+          "through": "占曰：「臣有亂。」",
+          "citation": "《晉書·卷十三·志第三·天文下》"
+        },
+        {
+          "id": "jw-excl-tianwen-yuefan-guijishi-ahcb",
+          "work": "jinshu",
+          "source": "a05-013-ahcb",
+          "paragraph": 7,
+          "quote": "四年十一月丁未，月又犯鬼積尸。",
+          "reason": "四年十一月月又犯鬼積尸；段內無姜維提及，整塊排除。",
+          "from": "四年十一月丁未，月又犯鬼積尸。",
+          "through": "四年十一月丁未，月又犯鬼積尸。",
+          "citation": "《晉書·卷十三·志第三·天文下》"
+        },
+        {
+          "id": "jw-excl-tianwen-taibai-fanjiao-zhan-ahcb",
+          "work": "jinshu",
+          "source": "a05-013-ahcb",
+          "paragraph": 7,
+          "quote": "五年六月戊午，太白犯角。",
+          "reason": "五年六月太白犯角、占曰群臣有謀不成；段內無姜維提及，整塊排除。",
+          "from": "五年六月戊午，太白犯角。",
+          "through": "占曰：「群臣有謀，不成。」",
+          "citation": "《晉書·卷十三·志第三·天文下》"
+        },
+        {
+          "id": "jw-excl-tianwen-yuefan-jixing-zhan-ahcb",
+          "work": "jinshu",
+          "source": "a05-013-ahcb",
+          "paragraph": 7,
+          "quote": "庚辰，月犯箕星。",
+          "reason": "庚辰月犯箕星、占曰將軍死；段內無姜維提及，整塊排除。",
+          "from": "庚辰，月犯箕星。",
+          "through": "庚辰，月犯箕星。占曰：「將軍死。」",
+          "citation": "《晉書·卷十三·志第三·天文下》"
+        },
+        {
+          "id": "jw-excl-tianwen-yuefan-jingyue-zhan-ahcb",
+          "work": "jinshu",
+          "source": "a05-013-ahcb",
+          "paragraph": 7,
+          "quote": "七月，月犯井鉞。",
+          "reason": "七月月犯井鉞、丙午月又犯鬼西北星、占曰國有憂；段內無姜維提及，整塊排除。",
+          "from": "七月，月犯井鉞。",
+          "through": "占曰：「國有憂。」",
+          "citation": "《晉書·卷十三·志第三·天文下》"
+        },
+        {
+          "id": "jw-excl-tianwen-yuefan-dongjingju-zhan-ahcb",
+          "work": "jinshu",
+          "source": "a05-013-ahcb",
+          "paragraph": 7,
+          "quote": "十一月癸酉，月犯東井距星。",
+          "reason": "十一月癸酉月犯東井距星、占曰將軍死；段內無姜維提及，整塊排除。",
+          "from": "十一月癸酉，月犯東井距星。",
+          "through": "占曰：「將軍死。」",
+          "citation": "《晉書·卷十三·志第三·天文下》"
+        },
+        {
+          "id": "jw-excl-wuqiujian-wenqin-fan-ahcb",
+          "work": "jinshu",
+          "source": "a05-013-ahcb",
+          "paragraph": 7,
+          "quote": "正元元年正月，鎮東將軍毋丘儉、揚州刺史文欽反，兵俱敗，誅死。",
+          "reason": "正元元年正月鎮東將軍毋丘儉、揚州刺史文欽反，兵俱敗，誅死；段內無姜維提及，整塊排除。",
+          "from": "正元元年正月，鎮東將軍毋丘儉、揚州刺史文欽反，兵俱敗，誅死。",
+          "through": "正元元年正月，鎮東將軍毋丘儉、揚州刺史文欽反，兵俱敗，誅死。",
+          "citation": "《晉書·卷十三·志第三·天文下》"
+        },
+        {
+          "id": "jw-excl-lifeng-mouluan-zhu-ahcb",
+          "work": "jinshu",
+          "source": "a05-013-ahcb",
+          "paragraph": 7,
+          "quote": "二月，李豐及弟翼、后父張緝等謀亂，事泄，悉誅，皇后張氏廢。",
+          "reason": "二月李豐及弟翼、后父張緝等謀亂，事泄，悉誅，皇后張氏廢；段內無姜維提及，整塊排除。",
+          "from": "二月，李豐及弟翼、后父張緝等謀亂，事泄，悉誅，皇后張氏廢。",
+          "through": "二月，李豐及弟翼、后父張緝等謀亂，事泄，悉誅，皇后張氏廢。",
+          "citation": "《晉書·卷十三·志第三·天文下》"
+        },
+        {
+          "id": "jw-excl-di-fei-qi-wang-ahcb",
+          "work": "jinshu",
+          "source": "a05-013-ahcb",
+          "paragraph": 7,
+          "quote": "九月，帝廢爲齊王。",
+          "reason": "九月帝廢黜、改封齊王；段內無姜維提及，整塊排除。",
+          "from": "九月，帝廢爲齊王。",
+          "through": "九月，帝廢爲齊王。",
+          "citation": "《晉書·卷十三·志第三·天文下》"
+        },
+        {
+          "id": "jw-excl-fu-qian-sikong-taiwei-ahcb",
+          "work": "jinshu",
+          "source": "a05-037-ahcb",
+          "paragraph": 7,
+          "quote": "遷司空。",
+          "reason": "司馬孚遷司空、代王淩任太尉；段內無姜維提及，整塊排除。",
+          "from": "遷司空。",
+          "through": "代王淩爲太尉。",
+          "citation": "《晉書·卷三十七·安平獻王孚傳》"
+        },
+        {
+          "id": "jw-excl-fu-huan-jingshi-taifu-ahcb",
+          "work": "jinshu",
+          "source": "a05-037-ahcb",
+          "paragraph": 7,
+          "quote": "孚還京師，轉太傅。",
+          "reason": "孚還京師，轉太傅；段內無姜維提及，整塊排除。",
+          "from": "孚還京師，轉太傅。",
+          "through": "孚還京師，轉太傅。",
+          "citation": "《晉書·卷三十七·安平獻王孚傳》"
+        },
+        {
+          "id": "jw-excl-wang-zichu-jilang-ahcb",
+          "work": "jinshu",
+          "source": "a05-037-ahcb",
+          "paragraph": 12,
+          "quote": "義陽成王望字子初，出繼伯父朗，寬厚有父風。",
+          "reason": "義陽成王望字子初，出繼伯父朗，寬厚有父風；段內無姜維提及，整塊排除。",
+          "from": "義陽成王望字子初，出繼伯父朗，寬厚有父風。",
+          "through": "義陽成王望字子初，出繼伯父朗，寬厚有父風。",
+          "citation": "《晉書·卷三十七·義陽成王望傳》"
+        },
+        {
+          "id": "jw-excl-wang-shangguan-liren-ahcb",
+          "work": "jinshu",
+          "source": "a05-037-ahcb",
+          "paragraph": 12,
+          "quote": "仕郡上計吏，舉孝廉，辟司徒掾，歷平陽太守、洛陽典農中郎將。",
+          "reason": "望仕郡上計吏，舉孝廉，辟司徒掾，歷平陽太守、洛陽典農中郎將；段內無姜維提及，整塊排除。",
+          "from": "仕郡上計吏，舉孝廉，辟司徒掾，歷平陽太守、洛陽典農中郎將。",
+          "through": "仕郡上計吏，舉孝廉，辟司徒掾，歷平陽太守、洛陽典農中郎將。",
+          "citation": "《晉書·卷三十七·義陽成王望傳》"
+        },
+        {
+          "id": "jw-excl-wang-tao-wangling-fenghou-ahcb",
+          "work": "jinshu",
+          "source": "a05-037-ahcb",
+          "paragraph": 12,
+          "quote": "從宣帝討王淩，以功封永安亭侯。",
+          "reason": "望從宣帝討王淩，以功封永安亭侯；段內無姜維提及，整塊排除。",
+          "from": "從宣帝討王淩，以功封永安亭侯。",
+          "through": "從宣帝討王淩，以功封永安亭侯。",
+          "citation": "《晉書·卷三十七·義陽成王望傳》"
+        },
+        {
+          "id": "jw-excl-wang-hujun-anle-xianghou-ahcb",
+          "work": "jinshu",
+          "source": "a05-037-ahcb",
+          "paragraph": 12,
+          "quote": "遷護軍將軍，改封安樂鄉侯，加散騎常侍。",
+          "reason": "望遷護軍將軍，改封安樂鄉侯，加散騎常侍；段內無姜維提及，整塊排除。",
+          "from": "遷護軍將軍，改封安樂鄉侯，加散騎常侍。",
+          "through": "遷護軍將軍，改封安樂鄉侯，加散騎常侍。",
+          "citation": "《晉書·卷三十七·義陽成王望傳》"
+        },
+        {
+          "id": "jw-excl-wang-qindai-zhuifengche-ahcb",
+          "work": "jinshu",
+          "source": "a05-037-ahcb",
+          "paragraph": 12,
+          "quote": "時魏高貴鄉公好才愛士，望與裴秀、王沈、鍾會並見親待，數侍宴筵。",
+          "reason": "魏高貴鄉公好才愛士，望與裴秀、王沈、鍾會並見親待，數侍宴筵，公性急召便至，以望外官特給追鋒車一乘、武賁五人；段內無姜維提及，整塊排除。",
+          "from": "時魏高貴鄉公好才愛士，望與裴秀、王沈、鍾會並見親待，數侍宴筵。",
+          "through": "以望外官，特給追鋒車一乘，武賁五人。",
+          "citation": "《晉書·卷三十七·義陽成王望傳》"
+        },
+        {
+          "id": "jw-excl-wang-qiuchu-zhengxi-yongliang-ahcb",
+          "work": "jinshu",
+          "source": "a05-037-ahcb",
+          "paragraph": 12,
+          "quote": "時景文相繼輔政，未嘗朝覲，權歸晉室。",
+          "reason": "景文相繼輔政、權歸晉室，望雖見寵待、每不自安，由是求出，任征西將軍、持節、都督雍涼二州諸軍事；段內無姜維提及，整塊排除。",
+          "from": "時景文相繼輔政，未嘗朝覲，權歸晉室。",
+          "through": "望雖見寵待，每不自安，由是求出，爲征西將軍、持節、都督雍涼二州諸軍事。",
+          "citation": "《晉書·卷三十七·義陽成王望傳》"
+        },
+        {
+          "id": "jw-excl-wang-zairen-weihua-ahcb",
+          "work": "jinshu",
+          "source": "a05-037-ahcb",
+          "paragraph": 12,
+          "quote": "在任八年，威化明肅。",
+          "reason": "望在任八年，威化明肅；段內無姜維提及，整塊排除。",
+          "from": "在任八年，威化明肅。",
+          "through": "在任八年，威化明肅。",
+          "citation": "《晉書·卷三十七·義陽成王望傳》"
+        },
+        {
+          "id": "jw-excl-wang-jinfeng-shunyanghou-ahcb",
+          "work": "jinshu",
+          "source": "a05-037-ahcb",
+          "paragraph": 12,
+          "quote": "進封順陽侯。",
+          "reason": "望進封順陽侯；段內無姜維提及，整塊排除。",
+          "from": "進封順陽侯。",
+          "through": "進封順陽侯。",
+          "citation": "《晉書·卷三十七·義陽成王望傳》"
+        },
+        {
+          "id": "jw-excl-wang-weijiangjun-zhonglingjun-ahcb",
+          "work": "jinshu",
+          "source": "a05-037-ahcb",
+          "paragraph": 12,
+          "quote": "徵拜衛將軍，領中領軍，典禁兵。",
+          "reason": "望徵拜衛將軍，領中領軍，典禁兵；段內無姜維提及，整塊排除。",
+          "from": "徵拜衛將軍，領中領軍，典禁兵。",
+          "through": "徵拜衛將軍，領中領軍，典禁兵。",
+          "citation": "《晉書·卷三十七·義陽成王望傳》"
+        },
+        {
+          "id": "jw-excl-wang-biaoqi-kaifu-ahcb",
+          "work": "jinshu",
+          "source": "a05-037-ahcb",
+          "paragraph": 12,
+          "quote": "尋加驃騎將軍、開府。",
+          "reason": "望尋加驃騎將軍、開府；段內無姜維提及，整塊排除。",
+          "from": "尋加驃騎將軍、開府。",
+          "through": "尋加驃騎將軍、開府。",
+          "citation": "《晉書·卷三十七·義陽成王望傳》"
+        },
+        {
+          "id": "jw-excl-wang-dai-hezeng-situ-ahcb",
+          "work": "jinshu",
+          "source": "a05-037-ahcb",
+          "paragraph": 12,
+          "quote": "頃之，代何曾爲司徒。",
+          "reason": "望頃之代何曾任司徒；段內無姜維提及，整塊排除。",
+          "from": "頃之，代何曾爲司徒。",
+          "through": "頃之，代何曾爲司徒。",
+          "citation": "《晉書·卷三十七·義陽成王望傳》"
         }
       ],
       "conclusions": [
