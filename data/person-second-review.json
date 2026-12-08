@@ -298018,7 +298018,7 @@
           "work": "huayang",
           "source": "a06-007",
           "paragraph": 16,
-          "from": "尚書令費禕至",
+          "from": "四年冬十月尚書令費禕",
           "through": "歲盡還",
           "citation": "《華陽國志·劉後主志》"
         },
@@ -298255,6 +298255,24 @@
           "from": "大將軍費禕葬此山",
           "through": "大將軍費禕葬此山",
           "citation": "《華陽國志·卷二·漢中志》"
+        },
+        {
+          "id": "fy-hy-feiyi-houjunshi",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 12,
+          "from": "費禕為後軍師征西",
+          "through": "軍竝典軍\n政",
+          "citation": "《華陽國志·劉後主志》"
+        },
+        {
+          "id": "fy-hy-feiyi-shangshuling",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 12,
+          "from": "十三年拜尚書令蔣",
+          "through": "以貲褘爲尚書令",
+          "citation": "《華陽國志·劉後主志》"
         }
       ],
       "exclusions": [
@@ -299717,6 +299735,215 @@
           "reason": "吳遣中郎將張溫來聘、報鄧芝，百官餞別、亮累催秦宓，吳使來聘敘述，與費禕無關，排除。",
           "from": "呉遣中郎將張温來",
           "through": "亮累催之",
+          "citation": "《華陽國志·劉後主志》"
+        },
+        {
+          "id": "fy-excl-liang-yunliang-zhenlv",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 10,
+          "quote": "王等糧亦盡盛夏雨",
+          "reason": "亮軍糧亦盡、盛夏雨水、恐運漕不給，書白亮宜振旅，諸葛亮北伐運糧敘述，與費禕無關，排除。",
+          "from": "王等糧亦盡盛夏雨",
+          "through": "白亮宐\n振旅",
+          "citation": "《華陽國志·劉後主志》"
+        },
+        {
+          "id": "fy-excl-liang-yin-tui-qingfeng",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 10,
+          "quote": "夏六月亮承平指引",
+          "reason": "夏六月亮承平指引退，張郃至青封交戰為亮所殺，諸葛亮北伐敘述，與費禕無關，排除。",
+          "from": "夏六月亮承平指引",
+          "through": "戰爲亮\n所殺",
+          "citation": "《華陽國志·劉後主志》"
+        },
+        {
+          "id": "fy-excl-liang-fei-ping-qian",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 10,
+          "quote": "秋八月亮還漢中平",
+          "reason": "秋八月亮還漢中，李平懼亮以運不辨見責，亮怒表廢平為民徙梓潼，李平廢黜前半，與費禕無關，排除。",
+          "from": "秋八月亮還漢中平",
+          "through": "平爲民徙梓潼",
+          "citation": "《華陽國志·劉後主志》"
+        },
+        {
+          "id": "fy-excl-liang-xiushi-liuyan",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 10,
+          "quote": "十年春丞相亮休士",
+          "reason": "十年春亮休士勸農，車騎將軍劉琰與軍師魏延不和還成都，亮休整與劉琰魏延不和敘述，與費禕無關，排除。",
+          "from": "十年春丞相亮休士",
+          "through": "延不和還成都",
+          "citation": "《華陽國志·劉後主志》"
+        },
+        {
+          "id": "fy-excl-qiu-han-lianbing",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 10,
+          "quote": "秋旱亮練兵講武",
+          "reason": "秋旱，亮練兵講武，與費禕無關，排除。",
+          "from": "秋旱亮練兵講武",
+          "through": "秋旱亮練兵講武",
+          "citation": "《華陽國志·劉後主志》"
+        },
+        {
+          "id": "fy-excl-shiyi-yunliang-xiegu",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 10,
+          "quote": "十一年魏青龍",
+          "reason": "十一年魏青龍元年，亮治斜谷閣運糧谷口，諸葛亮北伐運糧敘述，與費禕無關，排除。",
+          "from": "十一年魏青龍",
+          "through": "谷閣運糧谷口",
+          "citation": "《華陽國志·劉後主志》"
+        },
+        {
+          "id": "fy-excl-shier-liuma-wugong",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 10,
+          "quote": "十二年春丞\n相亮以",
+          "reason": "十二年春亮以流馬運從斜谷道出武功，據五丈原與司馬宣王對於渭南，亮每患糧不繼使志不伸，乃分兵屯，諸葛亮北伐敘述，與費禕無關，排除。段末截句，續文在下段 a06-007:11「田爲久住之基」。",
+          "from": "十二年春丞\n相亮以",
+          "through": "不伸乃分兵屯",
+          "citation": "《華陽國志·劉後主志》"
+        },
+        {
+          "id": "fy-excl-tuntian-weibin",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 11,
+          "quote": "田爲久住之基耕者",
+          "reason": "承上段 a06-007:10 末句「乃分兵屯」段界截句之續句，分兵屯田為久住之基，耕者雜於渭濱居民之間，百姓安堵軍無私焉，諸葛亮屯田敘述，與費禕無關，排除。",
+          "from": "田爲久住之基耕者",
+          "through": "堵\n軍無私焉",
+          "citation": "《華陽國志·劉後主志》"
+        },
+        {
+          "id": "fy-excl-liang-zu-junzhong",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 11,
+          "quote": "秋八月亮疾病䘚于",
+          "reason": "秋八月亮疾病卒于軍，時年五十四，還葬漢中定軍山，諡曰忠武侯；魏延與長史楊儀素不和，延常舉刃擬儀涕淚交流，亮卒與延儀不和敘述，與費禕無關，排除。",
+          "from": "秋八月亮疾病䘚于",
+          "through": "儀涕淚交流惟",
+          "citation": "《華陽國志·劉後主志》"
+        },
+        {
+          "id": "fy-excl-yi-yan-xiangfan",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 11,
+          "quote": "儀欲案亮成䂓將䘮",
+          "reason": "楊儀欲案亮成規將喪引退，魏延怒舉軍先歸南鄭各相表反，儀遣平北將軍馬岱討滅延，延儀相爭敘述，與費禕無關，排除。段末截句，續文在下段 a06-007:12「使費禕造延」。",
+          "from": "儀欲案亮成䂓將䘮",
+          "through": "為怯及儀將退",
+          "citation": "《華陽國志·劉後主志》"
+        },
+        {
+          "id": "fy-excl-yi-huan-chengdu-liangbiao",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 12,
+          "quote": "儀率諸軍還成都大",
+          "reason": "儀率諸軍還成都，大赦，以吳懿為車騎將軍假節督漢中事；亮密表後主以儀性狷狹、若臣不幸可以蔣琬代臣，於是以琬為尚書令總統國事，以儀為中軍師司馬，楊儀還軍、吳懿假節、亮密表薦琬敘述，與費禕無關，排除。",
+          "from": "儀率諸軍還成都大",
+          "through": "中\n軍師司馬",
+          "citation": "《華陽國志·劉後主志》"
+        },
+        {
+          "id": "fy-excl-liaoli-liping-si",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 12,
+          "quote": "廖立在汶山聞亮䘚",
+          "reason": "廖立在汶山聞亮卒垂泣曰吾終於左袵矣，李平亦發病死；初立、平為亮所廢，安奄沒齒，常冀亮當自補復策，後人不能，故感憤焉，廖立李平事，與費禕無關，排除。",
+          "from": "廖立在汶山聞亮䘚",
+          "through": "不能故感憤焉",
+          "citation": "《華陽國志·劉後主志》"
+        },
+        {
+          "id": "fy-excl-shixin-sang",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 12,
+          "quote": "時新䘮",
+          "reason": "末句「時新䘮」為段界截句，續句在下段 a06-007:13 首句「元帥逺近危悚」。整塊排除。",
+          "from": "時新䘮",
+          "through": "時新䘮",
+          "citation": "《華陽國志·劉後主志》"
+        },
+        {
+          "id": "fy-excl-shangxia-jimu",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 16,
+          "quote": "莫是以上下輯睦歸",
+          "reason": "莫是以上下輯睦歸仰於琬，蜀猶稱治，蔣琬治蜀敘述，與費禕無關，排除。",
+          "from": "莫是以上下輯睦歸",
+          "through": "扵琬蜀猶稱治",
+          "citation": "《華陽國志·劉後主志》"
+        },
+        {
+          "id": "fy-excl-jiangwei-dasiling",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 16,
+          "quote": "輔漢將軍\n姜維領",
+          "reason": "輔漢將軍姜維領大司馬，是歲西征入羌中，魏明帝崩齊王即位，姜維西征與魏帝崩立敘述，與費禕無關，排除。",
+          "from": "輔漢將軍\n姜維領",
+          "through": "崩齊王即\n位",
+          "citation": "《華陽國志·劉後主志》"
+        },
+        {
+          "id": "fy-excl-yanxi-sannian",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 16,
+          "quote": "延熈三年魏正始元年也",
+          "reason": "延熈三年，魏正始元年，紀年句，與費禕無關，排除。",
+          "from": "延熈三年魏正始元年也",
+          "through": "延熈三年魏正始元年也",
+          "citation": "《華陽國志·劉後主志》"
+        },
+        {
+          "id": "fy-excl-mazhong-ping-yuexi",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 16,
+          "quote": "安南將軍馬忠率越",
+          "reason": "安南將軍馬忠率越嶲太守張嶷平越嶲郡，馬忠平越嶲敘述，與費禕無關，排除。",
+          "from": "安南將軍馬忠率越",
+          "through": "張嶷平越嶲郡",
+          "citation": "《華陽國志·劉後主志》"
+        },
+        {
+          "id": "fy-excl-jiangwei-huan-fu-wan",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 16,
+          "quote": "五年春正月姜維\n",
+          "reason": "五年春正月姜維還屯涪縣，大司馬琬以丞相亮數入秦川不克、欲順沔東下征三郡，朝臣咸為不可；安南將軍馬忠自建寧還朝，因至漢中宣詔旨於琬，琬亦連疾動輟計，遷忠鎮南大將軍封彭鄉侯，姜維蔣琬馬忠事，與費禕無關，排除。",
+          "from": "五年春正月姜維\n",
+          "through": "將軍封彭鄊侯",
+          "citation": "《華陽國志·劉後主志》"
+        },
+        {
+          "id": "fy-excl-wan-shangshu-liunian",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 16,
+          "quote": "六年大司馬琬上䟽",
+          "reason": "六年大司馬琬上疏曰：臣既闇弱加嬰疾疢，奉辭六年規方無成，夙夜憂慘；今魏跨帶九州，除之未易，如東西犄角，但當蠶食，蔣琬上疏敘述，與費禕無關，排除。段末止於「然」，句未完整（段界截句）。",
+          "from": "六年大司馬琬上䟽",
+          "through": "角但當蠶食然",
           "citation": "《華陽國志·劉後主志》"
         }
       ],
