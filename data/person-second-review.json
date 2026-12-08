@@ -300965,6 +300965,24 @@
           "from": "漢晉春秋曰：初，夏侯霸降蜀，姜維問之曰：「司馬懿旣得彼政，當復有征伐之志不？」",
           "through": "後十五年而會果滅蜀。",
           "citation": "《三國志·魏書二十八·鍾會傳》裴注引《漢晉春秋》"
+        },
+        {
+          "id": "jw-sg-yanxi-shiqi-huanchengdu",
+          "work": "sanguozhi",
+          "source": "a04-033",
+          "paragraph": 33,
+          "from": "十七年春正月，",
+          "through": "姜維還成都。",
+          "citation": "《三國志·蜀書三·後主傳》"
+        },
+        {
+          "id": "jw-sg-yanxi-shiba-huanchengdu",
+          "work": "sanguozhi",
+          "source": "a04-033",
+          "paragraph": 34,
+          "from": "十八年春，",
+          "through": "姜維還成都。",
+          "citation": "《三國志·蜀書三·後主傳》"
         }
       ],
       "exclusions": [
@@ -301656,6 +301674,28 @@
           "reason": "將軍句安、李韶降魏，正文敘句安李韶降魏事，段內無姜維提及，排除。",
           "from": "將軍句安、李韶降魏。",
           "through": "將軍句安、李韶降魏。",
+          "citation": "《三國志·蜀書三·後主傳》"
+        },
+        {
+          "id": "jw-excl-houzhuan-feiyi-cisha",
+          "work": "sanguozhi",
+          "source": "a04-033",
+          "paragraph": 32,
+          "quote": "十六年春正月，大將軍費禕為魏降人郭循所殺于漢壽。",
+          "reason": "大將軍費禕為魏降人郭循所殺于漢壽，段內無姜維提及，與姜維無關，排除。",
+          "from": "十六年春正月，大將軍費禕為魏降人郭循所殺于漢壽。",
+          "through": "十六年春正月，大將軍費禕為魏降人郭循所殺于漢壽。",
+          "citation": "《三國志·蜀書三·後主傳》"
+        },
+        {
+          "id": "jw-excl-houzhuan-dashi",
+          "work": "sanguozhi",
+          "source": "a04-033",
+          "paragraph": 33,
+          "quote": "大赦。",
+          "reason": "大赦，與姜維無關，排除。",
+          "from": "大赦。",
+          "through": "大赦。",
           "citation": "《三國志·蜀書三·後主傳》"
         }
       ],
