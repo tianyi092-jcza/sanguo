@@ -300801,7 +300801,7 @@
           "source": "a06-007",
           "paragraph": 25,
           "from": "大將軍維議以爲漢中錯守諸\n圍",
-          "through": "此殄敵之術也",
+          "through": "扵是督漢\n中胡濟却守漢壽監軍王含守樂城護軍蔣舒守漢",
           "citation": "《華陽國志》卷七·劉後主志"
         },
         {
@@ -300810,7 +300810,7 @@
           "source": "a06-007",
           "paragraph": 30,
           "from": "姜維未知後主降",
-          "through": "詣鍾㑹降于涪",
+          "through": "軍士莫不奮擊以刃斫石",
           "citation": "《華陽國志》卷七·劉後主志"
         },
         {
@@ -301378,6 +301378,87 @@
           "paragraph": 21,
           "from": "汶山平康夷反",
           "through": "維還假節",
+          "citation": "《華陽國志》卷七·劉後主志"
+        },
+        {
+          "id": "jw-huayang-yanxi18-didao-tui-zhongti",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 24,
+          "from": "蛇畫足維必進魏征西將軍陳泰捄狄道維退駐鍾\n題",
+          "through": "蛇畫足維必進魏征西將軍陳泰捄狄道維退駐鍾\n題",
+          "citation": "《華陽國志》卷七·劉後主志"
+        },
+        {
+          "id": "jw-huayang-yanxi19-jin-dajiangjun",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 24,
+          "from": "春進衛將軍姜維爲\n大將軍",
+          "through": "春進衛將軍姜維爲\n大將軍",
+          "citation": "《華陽國志》卷七·劉後主志"
+        },
+        {
+          "id": "jw-huayang-luogu-mangshui-xiangchi",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 24,
+          "from": "後將軍姜維復\n從駱谷出長城軍芒水與魏大將司馬望鄧艾相持",
+          "through": "後將軍姜維復\n從駱谷出長城軍芒水與魏大將司馬望鄧艾相持",
+          "citation": "《華陽國志》卷七·劉後主志"
+        },
+        {
+          "id": "jw-huayang-jingyao1-fu-bai-dajiangjun",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 24,
+          "from": "景耀元年姜維以誕破退還成都復拜大將軍",
+          "through": "景耀元年姜維以誕破退還成都復拜大將軍",
+          "citation": "《華陽國志》卷七·劉後主志"
+        },
+        {
+          "id": "jw-huayang-jiangwei-quanren-buru",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 25,
+          "from": "姜維雖班在祗右權任不如",
+          "through": "時兵車久駕百姓疲弊",
+          "citation": "《華陽國志》卷七·劉後主志"
+        },
+        {
+          "id": "jw-huayang-tazhong-ju-bu-huan",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 28,
+          "from": "鄧艾所破還駐沓中皓協比閻宇欲廢維樹宇故維\n懼不敢還",
+          "through": "鄧艾所破還駐沓中皓協比閻宇欲廢維樹宇故維\n懼不敢還",
+          "citation": "《華陽國志》卷七·劉後主志"
+        },
+        {
+          "id": "jw-huayang-yinping-beicui",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 28,
+          "from": "維爲鄧艾所摧還隂平",
+          "through": "維爲鄧艾所摧還隂平",
+          "citation": "《華陽國志》卷七·劉後主志"
+        },
+        {
+          "id": "jw-huayang-zhonghui-huanjie-pingwei",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 30,
+          "from": "明年\n春正㑹構艾檻車見徵",
+          "through": "謂長史杜預曰姜伯約比中州名士夏侯太\n初諸葛公休不如也",
+          "citation": "《華陽國志》卷七·劉後主志"
+        },
+        {
+          "id": "jw-huayang-dengai-xionger-ping",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 30,
+          "from": "鄧艾亦謂蜀人曰姜維雄兒也",
+          "through": "鄧艾亦謂蜀人曰姜維雄兒也",
           "citation": "《華陽國志》卷七·劉後主志"
         }
       ],
@@ -303931,6 +304012,171 @@
           "from": "十二年",
           "through": "十二年",
           "citation": "《華陽國志》卷七·劉後主志"
+        },
+        {
+          "id": "jw-excl-huayang-yanxi19-ganlu-yuannian",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 24,
+          "from": "十九年魏甘露元年也",
+          "through": "十九年魏甘露元年也",
+          "citation": "《華陽國志》卷七·劉後主志",
+          "quote": "十九年魏甘露元年也",
+          "reason": "僅紀年「十九年魏甘露元年也」，無姜維事蹟，排除。"
+        },
+        {
+          "id": "jw-excl-huayang-lizi-zan-xinping",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 24,
+          "from": "立子瓚爲\n新平王大赦",
+          "through": "立子瓚爲\n新平王大赦",
+          "citation": "《華陽國志》卷七·劉後主志",
+          "quote": "立子瓚爲\n新平王大赦",
+          "reason": "後主立子瓚為新平王、大赦，無姜維事蹟，排除。"
+        },
+        {
+          "id": "jw-excl-huayang-zhuge-dan-huainan",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 24,
+          "from": "二十年春大赦魏征東大將軍諸葛\n誕以淮南叛連呉魏分關中兵東下",
+          "through": "二十年春大赦魏征東大將軍諸葛\n誕以淮南叛連呉魏分關中兵東下",
+          "citation": "《華陽國志》卷七·劉後主志",
+          "quote": "二十年春大赦魏征東大將軍諸葛\n誕以淮南叛連呉魏分關中兵東下",
+          "reason": "諸葛誕以淮南叛、連吳，魏分關中兵東下，皆魏事，無姜維事蹟，排除。"
+        },
+        {
+          "id": "jw-excl-huayang-jingxing-dashu-gaiyuan",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 24,
+          "from": "史\n官言景星見大赦改元",
+          "through": "史\n官言景星見大赦改元",
+          "citation": "《華陽國志》卷七·劉後主志",
+          "quote": "史\n官言景星見大赦改元",
+          "reason": "史官言景星見、大赦改元，無姜維事蹟，排除。"
+        },
+        {
+          "id": "jw-excl-huayang-huanghao-chenzhi",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 24,
+          "from": "宦人黄皓與尚書令陳祗",
+          "through": "宦人黄皓與尚書令陳祗",
+          "citation": "《華陽國志》卷七·劉後主志",
+          "quote": "宦人黄皓與尚書令陳祗",
+          "reason": "宦人黃皓與尚書令陳祗事，下段續寫，本塊無姜維事蹟，排除。"
+        },
+        {
+          "id": "jw-excl-huayang-hao-zhi-shizheng",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 25,
+          "from": "相表裏始豫政皓自黄門丞至今年爲奉車都尉中\n常侍",
+          "through": "相表裏始豫政皓自黄門丞至今年爲奉車都尉中\n常侍",
+          "citation": "《華陽國志》卷七·劉後主志",
+          "quote": "相表裏始豫政皓自黄門丞至今年爲奉車都尉中\n常侍",
+          "reason": "承上段黃皓與陳祗始豫政事，皓自黃門丞至奉車都尉，無姜維事蹟，排除。"
+        },
+        {
+          "id": "jw-excl-huayang-qiaozhou-chouguolun",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 25,
+          "from": "太中大夫譙周者著\n仇國論言可爲文王難爲漢祖人莫察焉",
+          "through": "太中大夫譙周者著\n仇國論言可爲文王難爲漢祖人莫察焉",
+          "citation": "《華陽國志》卷七·劉後主志",
+          "quote": "太中大夫譙周者著\n仇國論言可爲文王難爲漢祖人莫察焉",
+          "reason": "譙周著仇國論事，無姜維事蹟，排除。"
+        },
+        {
+          "id": "jw-excl-huayang-zongyu-zhennan-luoxian",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 25,
+          "from": "征北大\n將軍宗預自永安徵拜鎮南將軍領兖州刺史以襄陽\n羅憲爲鎮軍督永安事",
+          "through": "征北大\n將軍宗預自永安徵拜鎮南將軍領兖州刺史以襄陽\n羅憲爲鎮軍督永安事",
+          "citation": "《華陽國志》卷七·劉後主志",
+          "quote": "征北大\n將軍宗預自永安徵拜鎮南將軍領兖州刺史以襄陽\n羅憲爲鎮軍督永安事",
+          "reason": "宗預徵拜鎮南將軍、羅憲督永安事，無姜維事蹟，排除。"
+        },
+        {
+          "id": "jw-excl-huayang-wu-fei-zhu-liang",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 25,
+          "from": "呉大臣廢其主亮立孫沐\n來告難如同盟也",
+          "through": "呉大臣廢其主亮立孫沐\n來告難如同盟也",
+          "citation": "《華陽國志》卷七·劉後主志",
+          "quote": "呉大臣廢其主亮立孫沐\n來告難如同盟也",
+          "reason": "吳大臣廢其主亮、立孫沐，來告難事，無姜維事蹟，排除。"
+        },
+        {
+          "id": "jw-excl-huayang-wudao-fashu",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 28,
+          "from": "六年春魏相國晉文王命征南將軍鄧\n艾鎮西將軍鍾㑹雍州剌史諸葛緒益州刺史師纂\n五道伐蜀",
+          "through": "六年春魏相國晉文王命征南將軍鄧\n艾鎮西將軍鍾㑹雍州剌史諸葛緒益州刺史師纂\n五道伐蜀",
+          "citation": "《華陽國志》卷七·劉後主志",
+          "quote": "六年春魏相國晉文王命征南將軍鄧\n艾鎮西將軍鍾㑹雍州剌史諸葛緒益州刺史師纂\n五道伐蜀",
+          "reason": "魏五道伐蜀部署，鄧艾、鍾㑹、諸葛緒、師纂事，姜維未見於此塊，排除。"
+        },
+        {
+          "id": "jw-excl-huayang-yinping-wen-xu",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 28,
+          "from": "夏艾將入\n沓中",
+          "through": "比至隂平聞諸\n葛維向建威故待月餘",
+          "citation": "《華陽國志》卷七·劉後主志",
+          "quote": "夏艾將入\n沓中",
+          "reason": "夏艾將入沓中、㑹將向駱谷、蜀方遣張翼董厥為外助、廖化為維援、繼大赦改元炎興、比至隂平聞諸葛維向建威：「諸葛維」為「諸葛緒」之誤，見《三國志·姜維傳》「聞魏將諸葛緒向建威」；廖化為維援事已見本傳摘錄；維為鄧艾所摧另立摘錄。本塊排除。"
+        },
+        {
+          "id": "jw-excl-huayang-hui-weilecheng",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 28,
+          "from": "鍾\n㑹圍樂城遣别將攻關分將蔣舒開門降督傅僉奮\n戰而死",
+          "through": "鍾\n㑹圍樂城遣别將攻關分將蔣舒開門降督傅僉奮\n戰而死",
+          "citation": "《華陽國志》卷七·劉後主志",
+          "quote": "鍾\n㑹圍樂城遣别將攻關分將蔣舒開門降督傅僉奮\n戰而死",
+          "reason": "鍾㑹圍樂城、蔣舒開門降、傅僉奮戰而死，無姜維事蹟，排除。"
+        },
+        {
+          "id": "jw-excl-huayang-hui-changqu-qian",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 28,
+          "from": "冬㑹以樂城不下徑長驅而前翼厥之至",
+          "through": "冬㑹以樂城不下徑長驅而前翼厥之至",
+          "citation": "《華陽國志》卷七·劉後主志",
+          "quote": "冬㑹以樂城不下徑長驅而前翼厥之至",
+          "reason": "鍾㑹長驅而前、翼厥之至漢壽事，句未完、下段續寫，無姜維事蹟，排除。"
+        },
+        {
+          "id": "jw-excl-huayang-zhangshao-jiangbei",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 30,
+          "from": "遣侍中張紹駙馬都尉鄧良賫璽綬奉牋詣艾降北\n地王諶恚憤殺妻子而後自殺",
+          "through": "遣侍中張紹駙馬都尉鄧良賫璽綬奉牋詣艾降北\n地王諶恚憤殺妻子而後自殺",
+          "citation": "《華陽國志》卷七·劉後主志",
+          "quote": "遣侍中張紹駙馬都尉鄧良賫璽綬奉牋詣艾降北\n地王諶恚憤殺妻子而後自殺",
+          "reason": "張紹、鄧良奉璽綬詣艾降，北地王諶自殺，無姜維事蹟，排除。"
+        },
+        {
+          "id": "jw-excl-huayang-houzhu-ying-ai",
+          "work": "huayang",
+          "source": "a06-007",
+          "paragraph": 30,
+          "from": "艾至成都後主轝\n櫬面縳銜璧迎之",
+          "through": "諸圍守皆奉後主敕令乃下",
+          "citation": "《華陽國志》卷七·劉後主志",
+          "quote": "艾至成都後主轝\n櫬面縳銜璧迎之",
+          "reason": "艾至成都、後主轝櫬迎降、承制拜驃騎將軍、執黃皓、諸圍守奉敕乃下，無姜維事蹟，排除。"
         }
       ],
       "conclusions": [
