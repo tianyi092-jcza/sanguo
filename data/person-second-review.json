@@ -295493,12 +295493,21 @@
           "citation": "《三國志·蜀書三·後主傳》"
         },
         {
+          "id": "jw-pei-weilue-wan-zu-zishe",
+          "work": "peizhu",
+          "source": "a04-033",
+          "paragraph": 25,
+          "from": "魏略曰：琬卒，禪乃自攝國事。",
+          "through": "魏略曰：琬卒，禪乃自攝國事。",
+          "citation": "《三國志·蜀書三·後主傳第三》裴松之注引《魏略》"
+        },
+        {
           "id": "jw-sg-zhaoyun-jian-shi",
           "work": "sanguozhi",
           "source": "a04-036",
           "paragraph": 24,
           "from": "後主時，諸葛亮功德蓋世，蔣琬、費禕荷國之重，亦見謚；",
-          "through": "後主時，諸葛亮功德蓋世，蔣琬、費禕荷國之重，亦見謚；",
+          "through": "時論以為榮。",
           "citation": "《三國志·蜀書六·關張馬黃趙傳第六 趙雲傳》"
         },
         {
@@ -296049,6 +296058,50 @@
           "from": "延熈元年春正月，立皇后張氏。",
           "through": "立子璿為太子，子瑤為安定王。",
           "citation": "《三國志·蜀書三·後主傳》"
+        },
+        {
+          "id": "jw-excl-houzhu-yanxi6-dashi-feiyi-dajiangjun",
+          "work": "sanguozhi",
+          "source": "a04-033",
+          "paragraph": 22,
+          "quote": "十一月，大赦。",
+          "reason": "十一月大赦、費禕拜大將軍事，與蔣琬無關，排除。",
+          "from": "十一月，大赦。",
+          "through": "以尚書令費禕為大將軍。",
+          "citation": "《三國志·蜀書三·後主傳》"
+        },
+        {
+          "id": "jw-excl-houzhu-yanxi9-feiyi-huan-dashi",
+          "work": "sanguozhi",
+          "source": "a04-033",
+          "paragraph": 25,
+          "quote": "九年夏六月，費禕還成都。",
+          "reason": "費禕還成都與秋大赦事，與蔣琬無關，排除。",
+          "from": "九年夏六月，費禕還成都。",
+          "through": "秋，大赦。",
+          "citation": "《三國志·蜀書三·後主傳》"
+        },
+        {
+          "id": "jw-excl-zhaoyun-fazheng-jian-shi",
+          "work": "sanguozhi",
+          "source": "a04-036",
+          "paragraph": 24,
+          "quote": "初，先主時，惟法正見謚；",
+          "reason": "法正見謚事，句之收束在後摘錄 span（後主時……時論以為榮。）內，與蔣琬無關，排除。",
+          "from": "初，先主時，惟法正見謚；",
+          "through": "初，先主時，惟法正見謚；",
+          "citation": "《三國志·蜀書六·關張馬黃趙傳第六 趙雲傳》"
+        },
+        {
+          "id": "jw-excl-zhaoyun-biezhuan-yishi",
+          "work": "sanguozhi",
+          "source": "a04-036",
+          "paragraph": 24,
+          "quote": "雲別傳載後主詔曰：「雲昔從先帝，功績旣著。",
+          "reason": "雲別傳載後主詔議趙雲追謚及雲子統、廣事，與蔣琬無關，排除。",
+          "from": "雲別傳載後主詔曰：「雲昔從先帝，功績旣著。",
+          "through": "次子廣，牙門將，隨姜維沓中，臨陣戰死。",
+          "citation": "《三國志·蜀書六·關張馬黃趙傳第六 趙雲傳》"
         }
       ],
       "conclusions": [
