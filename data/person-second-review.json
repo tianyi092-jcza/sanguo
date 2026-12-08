@@ -297758,8 +297758,8 @@
           "source": "a04-036",
           "paragraph": 24,
           "from": "蔣琬、費禕荷國之重",
-          "through": "亦見謚；",
-          "citation": "《三國志·蜀書六·關張馬黃趙傳》"
+          "through": "時論以為榮。",
+          "citation": "《三國志·蜀書六·關張馬黃趙傳第六 趙雲傳》"
         },
         {
           "id": "fy-sg-liang-qing-wei-canjun",
@@ -297768,7 +297768,7 @@
           "paragraph": 15,
           "from": "亮尋請禕為參軍",
           "through": "統宿衞親兵。",
-          "citation": "《三國志·蜀書九·董劉馬陳董呂傳》"
+          "citation": "《三國志·蜀書九·董劉馬陳董呂傳第九 董允傳》"
         },
         {
           "id": "fy-sg-dongyun-youyan-bajia",
@@ -297777,7 +297777,7 @@
           "paragraph": 16,
           "from": "允甞與尚書令費禕",
           "through": "禕等罷駕不行。",
-          "citation": "《三國志·蜀書九·董劉馬陳董呂傳》"
+          "citation": "《三國志·蜀書九·董劉馬陳董呂傳第九 董允傳》"
         },
         {
           "id": "fy-sg-yi-zhi-chenzhi-ji-neishi",
@@ -297786,7 +297786,7 @@
           "paragraph": 18,
           "from": "費禕甚異之",
           "through": "故超繼允內侍。",
-          "citation": "《三國志·蜀書九·董劉馬陳董呂傳》"
+          "citation": "《三國志·蜀書九·董劉馬陳董呂傳第九 陳祗傳》"
         },
         {
           "id": "fy-sg-liyan-feiyi-lianming",
@@ -298219,6 +298219,33 @@
           "from": "秋九月，禕還成都。",
           "through": "秋九月，禕還成都。",
           "citation": "《三國志·蜀書三·後主傳》"
+        },
+        {
+          "id": "fy-sg-xiangyangji-donghui-shiwu",
+          "work": "peizhu",
+          "source": "a04-039",
+          "paragraph": 16,
+          "from": "襄陽記曰：董恢字休緒，襄陽人。",
+          "through": "遷巴郡太守。",
+          "citation": "《三國志·蜀書九·董劉馬陳董呂傳第九 董允傳》"
+        },
+        {
+          "id": "fy-sg-songzhi-donghui",
+          "work": "peizhu",
+          "source": "a04-039",
+          "paragraph": 16,
+          "from": "臣松之案：漢晉春秋亦載此語，不云董恢所教，辭亦小異，此二書俱出習氏而不同若此。",
+          "through": "以此疑習氏之言為不審的也。",
+          "citation": "《三國志·蜀書九·董劉馬陳董呂傳第九 董允傳》"
+        },
+        {
+          "id": "fy-sg-huayang-sixiang",
+          "work": "peizhu",
+          "source": "a04-039",
+          "paragraph": 16,
+          "from": "華陽國志曰：時蜀人以諸葛亮",
+          "through": "一號四英也。",
+          "citation": "《三國志·蜀書九·董劉馬陳董呂傳第九 董允傳》"
         }
       ],
       "exclusions": [
@@ -298521,6 +298548,116 @@
           "from": "將軍向寵，性行淑均，曉暢軍事，試用於昔日，先帝稱之曰能，是以衆議舉寵為督。",
           "through": "侍中、尚書、長史、參軍，此悉貞良死節之臣，願陛下親之信之，則漢室之隆，可計日而待也。",
           "citation": "《三國志·蜀書五·諸葛亮傳》"
+        },
+        {
+          "id": "fy-excl-zhaoyun-zhuishi-qian",
+          "work": "sanguozhi",
+          "source": "a04-036",
+          "paragraph": 24,
+          "quote": "初，先主時，惟法正見謚",
+          "reason": "初先主時惟法正見謚、後主時諸葛亮功德蓋世句，法正、諸葛亮追謚事，與費禕無關，不錄為摘錄。末句止於逗號，句之收束在後摘錄 span 內，同 zhanghe-excl-218／gh-excl-045 逗號結尾例外。",
+          "from": "初，先主時，惟法正見謚",
+          "through": "諸葛亮功德蓋世，",
+          "citation": "《三國志·蜀書六·關張馬黃趙傳第六 趙雲傳》"
+        },
+        {
+          "id": "fy-excl-zhaoyun-biezhuan-zisi",
+          "work": "sanguozhi",
+          "source": "a04-036",
+          "paragraph": 24,
+          "quote": "雲別傳載後主詔曰",
+          "reason": "雲別傳載後主詔、姜維等議謚、雲子統嗣、次子廣戰死事，皆趙雲本傳事，與費禕無關，不錄為摘錄。",
+          "from": "雲別傳載後主詔曰",
+          "through": "臨陣戰死。",
+          "citation": "《三國志·蜀書六·關張馬黃趙傳第六 趙雲傳》"
+        },
+        {
+          "id": "fy-excl-dongyun-shili-chushibiao",
+          "work": "sanguozhi",
+          "source": "a04-039",
+          "paragraph": 15,
+          "quote": "董允字休昭",
+          "reason": "董允字休昭、舍人洗馬、黃門侍郎仕歷及亮上疏薦允任宮省事，皆董允本傳事；疏引出師表僅並列提及費禕，出師表本文已於諸葛亮傳（a04-035:7）摘錄，此處為董允傳重引，不重錄。",
+          "from": "董允字休昭",
+          "through": "若無興德之言，則戮允等以彰其慢。」",
+          "citation": "《三國志·蜀書九·董劉馬陳董呂傳第九 董允傳》"
+        },
+        {
+          "id": "fy-excl-youzhi-beiyuan",
+          "work": "sanguozhi",
+          "source": "a04-039",
+          "paragraph": 15,
+          "quote": "攸之性素和順",
+          "reason": "攸之性素和順、備員而已句，郭攸之本傳事，與費禕無關，不錄為摘錄。",
+          "from": "攸之性素和順",
+          "through": "備員而已。",
+          "citation": "《三國志·蜀書九·董劉馬陳董呂傳第九 董允傳》"
+        },
+        {
+          "id": "fy-excl-chuxianzhuan-yunhao",
+          "work": "peizhu",
+          "source": "a04-039",
+          "paragraph": 15,
+          "quote": "楚國先賢傳曰",
+          "reason": "楚國先賢傳曰裴注：攸之籍貫器業、允處事防制、後主采擇後宮、蔣琬上疏讓費禕及允、允正色匡主數責黃皓事，主體為董允，費禕僅見於「上疏以讓費禕及允」一語並列提及，無獨立言行；所注正文「攸之性素和順，備員而已」未摘錄，依注前不注后排除；隨注不延及與本人全然無關之注塊。",
+          "from": "楚國先賢傳曰",
+          "through": "終允之世，皓位不過黃門丞。",
+          "citation": "《三國志·蜀書九·董劉馬陳董呂傳第九 董允傳》"
+        },
+        {
+          "id": "fy-excl-dongyun-shouzheng-pingyu",
+          "work": "sanguozhi",
+          "source": "a04-039",
+          "paragraph": 16,
+          "quote": "其守正下士",
+          "reason": "其守正下士，凡此類也句，董允守正下士之評，與費禕無關，不錄為摘錄。",
+          "from": "其守正下士",
+          "through": "凡此類也。",
+          "citation": "《三國志·蜀書九·董劉馬陳董呂傳第九 董允傳》"
+        },
+        {
+          "id": "fy-excl-dongyun-yanxi-zu",
+          "work": "sanguozhi",
+          "source": "a04-039",
+          "paragraph": 16,
+          "quote": "延熈六年",
+          "reason": "延熈六年加輔國將軍、七年以侍中守尚書令、九年卒，董允本傳仕歷終結，主體為董允；「為大將軍費禕副貳」僅以費禕為上官參照，無費禕獨立言行，依並列提及排除。",
+          "from": "延熈六年",
+          "through": "九年，卒。",
+          "citation": "《三國志·蜀書九·董劉馬陳董呂傳第九 董允傳》"
+        },
+        {
+          "id": "fy-excl-chenzhi-chushen-qian",
+          "work": "sanguozhi",
+          "source": "a04-039",
+          "paragraph": 18,
+          "quote": "祗字奉宗",
+          "reason": "陳祗字奉宗、許靖兄之外孫、少孤長於靖家、弱冠知名、遷選曹郎、矜厲有威容、多技藝挾數術句，皆陳祗出身仕歷，與費禕無關，不錄為摘錄。末句止於逗號，句之收束在後摘錄 span 內（費禕甚異之，故超繼允內侍。），同 zhanghe-excl-218／gh-excl-045 逗號結尾例外。",
+          "from": "祗字奉宗",
+          "through": "挾數術，",
+          "citation": "《三國志·蜀書九·董劉馬陳董呂傳第九 陳祗傳》"
+        },
+        {
+          "id": "fy-excl-chenzhi-lvyi-zhuiyuan",
+          "work": "sanguozhi",
+          "source": "a04-039",
+          "paragraph": 18,
+          "quote": "呂乂卒",
+          "reason": "呂乂卒、祗守尚書令、景耀元年卒、後主下詔追謚忠侯、賜子粲爵拔次子裕、自祗有寵後主追怨允、允孫宏晉巴西太守事，皆陳祗本傳事，與費禕無關，不錄為摘錄。",
+          "from": "呂乂卒",
+          "through": "允孫宏，晉巴西太守。",
+          "citation": "《三國志·蜀書九·董劉馬陳董呂傳第九 陳祗傳》"
+        },
+        {
+          "id": "fy-excl-songzhi-zixi-fu",
+          "work": "peizhu",
+          "source": "a04-039",
+          "paragraph": 18,
+          "quote": "臣松之以為",
+          "reason": "臣松之以為裴注：傳皆以子繫父、惟董允獨否、當以允名位優重事跡踰父事，主體為董允傳體例，與費禕無關；所注正文「允孫宏，晉巴西太守」未摘錄，依注前不注后排除。",
+          "from": "臣松之以為",
+          "through": "以位不相過故也。",
+          "citation": "《三國志·蜀書九·董劉馬陳董呂傳第九 陳祗傳》"
         }
       ],
       "conclusions": [
