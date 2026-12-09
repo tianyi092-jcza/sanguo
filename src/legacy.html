@@ -40,6 +40,8 @@ main{flex:1;position:relative;overflow:hidden}
 #ovSvg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:10}
 #ovSvg circle,#ovSvg path,#ovSvg text{pointer-events:auto}
 #tiles{position:absolute;inset:0;overflow:hidden;background:#0b0f15}
+#reliefWrap{position:absolute;inset:0;z-index:5;background:#0b0f15}
+#reliefFrame{width:100%;height:100%;border:0;display:block}
 #mapSvg:active{cursor:grabbing}
 #mapTip{position:absolute;pointer-events:none;background:rgba(10,14,20,.92);border:1px solid var(--line);border-radius:6px;padding:6px 10px;font-size:12px;display:none;z-index:20;max-width:280px}
 #loading{position:fixed;inset:0;background:#0e1420;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;transition:opacity .6s}
@@ -163,12 +165,14 @@ tr:hover td{background:#ffffff08}
       <svg id="mapSvg"></svg>
       <svg id="ovSvg"></svg>
       <div id="tiles"></div>
+      <div id="reliefWrap" hidden><iframe id="reliefFrame" title="中国3D立体地形沙盘" allow="fullscreen"></iframe></div>
       <div id="mapTip"></div>
       <div class="mapCtl">
         <select id="baseSel" aria-label="地图底图">
           <option value="demo">底图：示意图</option>
           <option value="amap">底图：高德街道</option>
           <option value="asat">底图：高德卫星</option>
+          <option value="relief">底图：3D 沙盘</option>
           <option value="none">底图：无（纯点位）</option>
         </select>
         <select id="periodSel">
@@ -371,6 +375,61 @@ function drawFeatures(ov,P){
 
 /* ONLINE_MAPS */
 
+/* ---------- 模式三：3D 沙盤（iframe 嵌入 3D 立體地形沙盤） ---------- */
+let reliefClickById={};
+function buildReliefPoints(){
+  const period=$("#periodSel").value;
+  const pts=[];reliefClickById={};
+  const push=(id,name,lon,lat,color,lod,fn)=>{pts.push({id,name,lon,lat,color,lod});reliefClickById[id]=fn;};
+  DATA.cmd.forEach(c=>{
+    if(period!=="none"&&!c[period])return;
+    push("cmd:"+c.n,c.n,c.lon,c.lat,cmdColor(period==="none"?"":c[period],period),c.imp==2?1:2,()=>showPanel(c));
+  });
+  if($("#showCities").checked)DATA.cit.forEach(c=>{
+    push("cit:"+c.n,c.n.replace(/（.*?）/,""),c.lon,c.lat,"#ffd977",2,()=>showCity(c));
+  });
+  if($("#showPass").checked)DATA.passes.forEach(c=>{
+    push("pass:"+c.n,c.n,c.lon,c.lat,"#ff9d5c",2,()=>showCity(c));
+  });
+  if($("#showCounty").checked){
+    const cmdByName={};DATA.cmd.forEach(x=>cmdByName[x.n]=x);
+    DATA.cty.forEach(c=>{
+      if(!c.lon||!c.lat)return;
+      if(period!=="none"){const pc=cmdByName[c.c];if(pc&&(pc.c2||pc.c219||pc.c263)&&!pc[period])return;}
+      push("cty:"+c.c+":"+c.n,c.n,c.lon,c.lat,"#8fd0aa",3,()=>showCity({n:c.n+"（"+c.c+"属县）",mod:c.mod,note:"见《续汉书·郡国志五》"}));
+    });
+  }
+  buildLegend(period);
+  return pts;
+}
+function sendReliefPoints(){
+  const f=$("#reliefFrame");
+  if(f&&f.contentWindow)f.contentWindow.postMessage({type:"SET_POINTS",payload:{points:buildReliefPoints()}},"*");
+}
+function enterRelief(){
+  $("#mapSvg").style.display="none";
+  $("#ovSvg").style.display="none";
+  $("#tiles").style.display="none";
+  $("#reliefWrap").hidden=false;
+  const f=$("#reliefFrame");
+  if(!f.src)f.src="./relief.html";
+  sendReliefPoints();
+}
+function leaveRelief(){
+  const wrap=$("#reliefWrap");if(!wrap||wrap.hidden)return;
+  wrap.hidden=true;
+  $("#mapSvg").style.display="";
+  $("#ovSvg").style.display="";
+  $("#tiles").style.display="";
+}
+window.addEventListener("message",e=>{
+  const f=$("#reliefFrame");
+  if(!f||e.source!==f.contentWindow)return;
+  const d=e.data||{};
+  if(d.type==="RELIEF_READY")sendReliefPoints();
+  else if(d.type==="POINT_CLICK"&&d.payload){const fn=reliefClickById[d.payload.id];if(fn)fn();}
+});
+
 /* ---------- 模式一：示意底图（原 viewBox 方案） ---------- */
 function renderDemo(){
   const wrap=$("#mapWrap"),W=wrap.clientWidth,H=wrap.clientHeight;
@@ -413,6 +472,8 @@ function renderTiles(){
 function renderMap(){
   const base=$("#baseSel").value;
   $("#mapWrap").dataset.basemap=base;
+  if(base==="relief"){enterRelief();return;}
+  leaveRelief();
   if(!$("#mapWrap").clientWidth||!$("#mapWrap").clientHeight)return;
   if(base==="demo")renderDemo();
   else renderTiles();

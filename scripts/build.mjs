@@ -166,4 +166,8 @@ fs.writeFileSync('dist/index.html',html.replace('<!-- STYLE -->',`<link rel="sty
 fs.writeFileSync('dist/_headers','/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n/wikisource/*\n  Cache-Control: public, max-age=3600\n/tongjian/*\n  Cache-Control: public, max-age=3600\n/jinshu/*\n  Cache-Control: public, max-age=3600\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n');
 fs.writeFileSync('data/history.json',JSON.stringify(history,null,2));
 fs.writeFileSync('dist/404.html','<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>頁面不存在</title><body><h1>頁面不存在</h1><a href="/">返回三國志資料集</a></body></html>');
+// 3D 沙盤頁（自包含）與本地化 vendor 庫，隨 dist 一併發布。
+fs.mkdirSync('dist/vendor',{recursive:true});
+fs.copyFileSync('src/relief.html','dist/relief.html');
+for(const f of fs.readdirSync('assets/vendor'))fs.copyFileSync('assets/vendor/'+f,'dist/vendor/'+f);
 console.log(JSON.stringify({people:data.per.length,sourceReadings:audit.withReading,datedPeople:audit.withTimeline,appBytes:Buffer.byteLength(js),entry:'dist/index.html'},null,2));
