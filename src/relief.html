@@ -1736,8 +1736,8 @@
 
       const sgLayer = document.getElementById("labels-layer");
       const sgPinsGroup = new THREE.Group(); scene.add(sgPinsGroup);
-      const sgPinRingGeo = new THREE.CircleGeometry(0.042, 20); sgPinRingGeo.rotateX(-Math.PI / 2);
-      const sgPinDotGeo = new THREE.CircleGeometry(0.028, 20); sgPinDotGeo.rotateX(-Math.PI / 2);
+      const sgPinRingGeo = new THREE.CircleGeometry(0.09, 20); sgPinRingGeo.rotateX(-Math.PI / 2);
+      const sgPinDotGeo = new THREE.CircleGeometry(0.06, 20); sgPinDotGeo.rotateX(-Math.PI / 2);
       const sgPinRingMat = new THREE.MeshBasicMaterial({ color: 0xffffff, depthTest: true, polygonOffset: true, polygonOffsetFactor: -2 });
       const sgVec = new THREE.Vector3();
       let sgNodes = [];

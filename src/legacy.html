@@ -412,8 +412,8 @@ function sendReliefPoints(){
   const f=$("#reliefFrame");
   if(f&&f.contentWindow)f.contentWindow.postMessage({type:"SET_POINTS",payload:{points:buildReliefPoints()}},"*");
 }
-$("#mapWrap").classList.add("relief-on");
 function enterRelief(){
+  $("#mapWrap").classList.add("relief-on");
   $("#mapSvg").style.display="none";
   $("#ovSvg").style.display="none";
   $("#tiles").style.display="none";
@@ -422,8 +422,8 @@ function enterRelief(){
   if(!f.src)f.src="./relief.html";
   sendReliefPoints();
 }
-$("#mapWrap").classList.remove("relief-on");
 function leaveRelief(){
+  $("#mapWrap").classList.remove("relief-on");
   const wrap=$("#reliefWrap");if(!wrap||wrap.hidden)return;
   wrap.hidden=true;
   $("#mapSvg").style.display="";
@@ -830,14 +830,15 @@ renderMap();
   const p=$("#mapPanel"); if(!p) return;
   p.addEventListener("pointerdown",e=>{
     if(e.target.closest(".pClose")) return;
-    if(!e.target.closest("h3")) return;
-    e.preventDefault();
+    const h=e.target.closest("h3"); if(!h) return;
+    e.preventDefault(); e.stopPropagation();
+    h.setPointerCapture(e.pointerId);
     const r=p.getBoundingClientRect(), w=$("#mapWrap").getBoundingClientRect();
-    p.style.left=(r.left-w.left)+"px"; p.style.top=(r.top-w.top)+"px"; p.style.right="auto";
+    p.style.left=(r.left-w.left)+"px"; p.style.top=(r.top-w.top)+"px"; p.style.right="auto"; p.style.transform="none";
     const sx=e.clientX, sy=e.clientY, ox=r.left-w.left, oy=r.top-w.top;
     const mv=ev=>{ p.style.left=Math.min(Math.max(ox+ev.clientX-sx,0),Math.max(0,w.width-r.width))+"px"; p.style.top=Math.min(Math.max(oy+ev.clientY-sy,0),Math.max(0,w.height-40))+"px"; };
-    const up=()=>{ window.removeEventListener("pointermove",mv); window.removeEventListener("pointerup",up); };
-    window.addEventListener("pointermove",mv); window.addEventListener("pointerup",up);
+    const up=()=>{ h.removeEventListener("pointermove",mv); h.removeEventListener("pointerup",up); h.removeEventListener("pointercancel",up); };
+    h.addEventListener("pointermove",mv); h.addEventListener("pointerup",up); h.addEventListener("pointercancel",up);
   });
   new MutationObserver(()=>{
     if(p.querySelector(".pClose")) return;
