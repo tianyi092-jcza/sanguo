@@ -334,9 +334,9 @@
       <div>
         <div class="flex justify-between items-center text-xs mb-1">
           <span class="font-semibold text-stone-800">高程夸张倍率</span>
-          <span id="val-exag" class="font-mono font-bold text-[#3f6a25]">2.4×</span>
+          <span id="val-exag" class="font-mono font-bold text-[#3f6a25]">0.4×</span>
         </div>
-        <input id="slider-exag" type="range" min="0.4" max="4.5" step="0.1" value="2.4" class="w-full h-1.5 rounded-lg" />
+        <input id="slider-exag" type="range" min="0.4" max="4.5" step="0.1" value="0.4" class="w-full h-1.5 rounded-lg" />
       </div>
 
       <!-- Micro-Relief Normal Sharpness -->
@@ -586,7 +586,7 @@
       ];
 
       const state = {
-        exag: 2.4,
+        exag: 0.4,
         normalStrength: 1.6,
         filterMode: 0,
         meshTier: "high",
@@ -1570,12 +1570,12 @@
       });
 
       document.getElementById("btn-reset").addEventListener("click", () => {
-        state.exag = 2.4;
+        state.exag = 0.4;
         state.normalStrength = 1.6;
         state.sunAz = 315;
         state.sunAlt = 38;
-        document.getElementById("slider-exag").value = "2.4";
-        document.getElementById("val-exag").textContent = "2.4×";
+        document.getElementById("slider-exag").value = "0.4";
+        document.getElementById("val-exag").textContent = "0.4×";
         document.getElementById("slider-normal").value = "1.6";
         document.getElementById("val-normal").textContent = "1.6×";
         document.getElementById("slider-az").value = "315";
