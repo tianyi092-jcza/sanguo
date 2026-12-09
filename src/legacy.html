@@ -163,14 +163,12 @@ tr:hover td{background:#ffffff08}
       <svg id="mapSvg"></svg>
       <svg id="ovSvg"></svg>
       <div id="tiles"></div>
-      <div id="googleMapTiles" aria-label="Google 地形地图" hidden></div>
       <div id="mapTip"></div>
       <div class="mapCtl">
         <select id="baseSel" aria-label="地图底图">
           <option value="demo">底图：示意图</option>
           <option value="amap">底图：高德街道</option>
           <option value="asat">底图：高德卫星</option>
-          <option value="google" disabled>底图：Google 地形（未启用）</option>
           <option value="none">底图：无（纯点位）</option>
         </select>
         <select id="periodSel">
@@ -186,11 +184,6 @@ tr:hover td{background:#ffffff08}
       </div>
       <div id="mapPanel"></div>
       <div id="mapLegend"></div>
-      <div id="mapTileStatus" role="status" aria-live="polite" hidden>
-        <p id="mapTileMessage"></p>
-        <div class="map-actions"><button type="button" id="retryGoogle">重试</button><button type="button" id="useAmapSatellite">改用高德卫星</button></div>
-      </div>
-      <div id="mapAttribution" hidden><a href="https://maps.google.com/" target="_blank" rel="noopener noreferrer" class="google-maps-brand">Google Maps</a><span id="googleCopyright"></span></div>
     </div>
   </section>
   <section class="view" id="v-tl">
@@ -420,10 +413,8 @@ function renderTiles(){
 function renderMap(){
   const base=$("#baseSel").value;
   $("#mapWrap").dataset.basemap=base;
-  if(base!=="google")googleSatellite.leave();
   if(!$("#mapWrap").clientWidth||!$("#mapWrap").clientHeight)return;
   if(base==="demo")renderDemo();
-  else if(base==="google")renderGoogleSatellite();
   else renderTiles();
 }
 
@@ -436,7 +427,7 @@ $("#zin").onclick=()=>{if(isDemo())zoomDemo(0.72);else view.z=Math.min(19,view.z
 $("#zout").onclick=()=>{if(isDemo())zoomDemo(1.38);else view.z=Math.max(3,view.z-1);renderMap();};
 $("#zreset").onclick=()=>{coverVB();view={lon:108.5,lat:34.5,z:5};renderMap();};
 let drag=null;
-$("#mapWrap").addEventListener("mousedown",e=>{if(e.button!==0||e.target.closest("#mapPanel,.mapCtl,#mapTileStatus,#mapAttribution"))return;drag={x:e.clientX,y:e.clientY};});
+$("#mapWrap").addEventListener("mousedown",e=>{if(e.button!==0||e.target.closest("#mapPanel,.mapCtl"))return;drag={x:e.clientX,y:e.clientY};});
 window.addEventListener("mousemove",e=>{
   if(!drag)return;
   const dx=e.clientX-drag.x,dy=e.clientY-drag.y;drag={x:e.clientX,y:e.clientY};
@@ -449,7 +440,7 @@ window.addEventListener("mousemove",e=>{
   scheduleMapRender();
 });
 window.addEventListener("mouseup",()=>drag=null);
-$("#mapWrap").addEventListener("wheel",e=>{if(e.target.closest("#mapPanel,.mapCtl,#mapTileStatus,#mapAttribution"))return;e.preventDefault();if(isDemo())zoomDemo(e.deltaY>0?1.15:0.87);else view.z=Math.max(3,Math.min(19,view.z+(e.deltaY>0?-1:1)));scheduleMapRender();},{passive:false});
+$("#mapWrap").addEventListener("wheel",e=>{if(e.target.closest("#mapPanel,.mapCtl"))return;e.preventDefault();if(isDemo())zoomDemo(e.deltaY>0?1.15:0.87);else view.z=Math.max(3,Math.min(19,view.z+(e.deltaY>0?-1:1)));scheduleMapRender();},{passive:false});
 $("#periodSel").onchange=renderMap;$("#showCities").onchange=renderMap;$("#showPass").onchange=renderMap;$("#showCounty").onchange=renderMap;
 $("#baseSel").onchange=()=>{$("#mapPanel").style.display="none";renderMap();};
 $("#mapWrap").addEventListener("click",e=>{if(e.target.id==="mapWrap"||e.target.tagName==="svg"||e.target.id==="tiles")$("#mapPanel").style.display="none";});

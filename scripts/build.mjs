@@ -2,7 +2,6 @@ import fs from 'node:fs';
 import crypto from 'node:crypto';
 import vm from 'node:vm';
 import {makeHistory,traditional} from './history.mjs';
-import {loadMapConfig} from './map-config.mjs';
 import {applyWikisourceOverrides} from './wikisource-overrides.mjs';
 const read=p=>fs.readFileSync(p,'utf8');
 const {data,history,chars,audit}=makeHistory(JSON.parse(read('data/original.json')));
@@ -13,7 +12,6 @@ data.basemap=JSON.parse(traditional(read('data/basemap.json')));
 // 重新生成 overrides 时先 SKIP_OVERRIDES=1 npm run build 得到 pristine，再跑 build-wikisource-overrides.mjs
 const ovStats=process.env.SKIP_OVERRIDES ? {skipped:true} : applyWikisourceOverrides(history);
 if(!ovStats.skipped)console.log(JSON.stringify({wikisourceOverrides:ovStats}));
-const mapConfig=loadMapConfig();
 fs.mkdirSync('output',{recursive:true});fs.writeFileSync('output/data-audit.json',JSON.stringify(audit,null,2));
 if(audit.missingAnchors.length){console.error(JSON.stringify(audit.missingAnchors,null,2));throw new Error('Every dated segment must resolve to a source-text anchor.');}
 let html=read('src/legacy.html');
@@ -22,7 +20,7 @@ html=html.replace('<title>', '<link rel="icon" href="data:image/svg+xml,%3Csvg x
 html=html.replace(/  <section class="view" id="v-tl">[\s\S]*?(?=  <section class="view" id="v-tbl">)/,read('src/timeline.html')+'\n');
 let js=html.match(/<script>([\s\S]*?)<\/script>/)[1];
 js=js.replace('/* INLINE_DATA */','');
-js=js.replace('/* ONLINE_MAPS */',read('src/google-satellite.js'));
+js=js.replace('/* ONLINE_MAPS */',read('src/online-map.js'));
 js=js.replace(/function gotoPerson\(p\)\{[\s\S]*?(?=\/\* ================= 郡县表)/,'');
 js=js.replace(/\/\* ================= 时间轴 ================= \*\/[\s\S]*?(?=\/\* ================= 弹窗)/,read('src/calendar.js')+'\n'+read('src/timeline.js')+'\n');
 js=js.replace(/function openPerson\(p\)\{[\s\S]*?(?=function openEvent\()/,read('src/history-ui.js')+'\n');
@@ -33,7 +31,7 @@ js=js.replace('const v=$("#tblQ").value.trim();','const v=normalizeSearch($("#tb
 js=js.replace(/act:\(\)=>\{gotoYear\(ev.y\);setTimeout\(\(\)=>\{[\s\S]*?\},700\);\}/,'act:()=>{gotoYear(ev.y);openEvent(ev);}');
 js=js.replace(/\$\("#about"\)\.innerHTML=`[\s\S]*?`;/,'$("#about").innerHTML='+JSON.stringify(read('src/about.html'))+';');
 // Render the map using one animation frame per drag update, and resize after returning from a hidden view.
-js=js.replace('if(curView==="tl") renderTL();','if(curView==="tl") renderTL();\n  if(curView==="map") requestAnimationFrame(renderMap); else googleSatellite.leave();');
+js=js.replace('if(curView==="tl") renderTL();','if(curView==="tl") renderTL();\n  if(curView==="map") requestAnimationFrame(renderMap);');
 js=js.replace('const sc=W/vb.w;','const sc=Math.min(W/vb.w,H/vb.h), ox=(W-vb.w*sc)/2, oy=(H-vb.h*sc)/2;');
 js=js.replace('[(mx(lo)-vb.x)*sc,(my(la)-vb.y)*sc]','[ox+(mx(lo)-vb.x)*sc,oy+(my(la)-vb.y)*sc]');
 js=js.replace('svg.style.display="block";$("#tiles").innerHTML="";','svg.style.display="block";$("#tiles").innerHTML="";$("#tiles").style.display="none";');
@@ -142,10 +140,10 @@ const placeModern=fs.existsSync(placeModernPath)?JSON.parse(read(placeModernPath
 const officePlaces=JSON.parse(read('data/office-places.json'));
 const cmdZhou={}; for(const c of officePlaces.cmd) cmdZhou[traditional(c.n)]=traditional(c.z);
 const zhouOrder=officePlaces.zhou.map(z=>traditional(z));
-const head=`const DATA=${JSON.stringify(data)};\nconst HISTORY=${JSON.stringify(history)};\nconst PORTRAITS=${JSON.stringify(portraits)};\nconst PLACE_MODERN=${traditional(JSON.stringify(placeModern))};\nconst MAP_CONFIG=${JSON.stringify(mapConfig)};\nconst SEARCH_CHARS=${JSON.stringify(chars)};\nconst WS_BIOGRAPHIES=${JSON.stringify(wsManifest)};\nconst TJ_INDEX=${JSON.stringify(tjIndex)};\nconst JS_INDEX=${JSON.stringify(jsIndex)};\nconst CMD_ZHOU=${JSON.stringify(cmdZhou)};\nconst ZHOU_ORDER=${JSON.stringify(zhouOrder)};\nconst normalizeSearch=s=>Array.from(String(s||'')).map(c=>SEARCH_CHARS[c]||c).join('').toLowerCase();\n`;
+const head=`const DATA=${JSON.stringify(data)};\nconst HISTORY=${JSON.stringify(history)};\nconst PORTRAITS=${JSON.stringify(portraits)};\nconst PLACE_MODERN=${traditional(JSON.stringify(placeModern))};\nconst SEARCH_CHARS=${JSON.stringify(chars)};\nconst WS_BIOGRAPHIES=${JSON.stringify(wsManifest)};\nconst TJ_INDEX=${JSON.stringify(tjIndex)};\nconst JS_INDEX=${JSON.stringify(jsIndex)};\nconst CMD_ZHOU=${JSON.stringify(cmdZhou)};\nconst ZHOU_ORDER=${JSON.stringify(zhouOrder)};\nconst normalizeSearch=s=>Array.from(String(s||'')).map(c=>SEARCH_CHARS[c]||c).join('').toLowerCase();\n`;
 js=head+'const ERA_CALENDAR='+read('data/calendar-eras.json').trim()+';\n'+traditional(js);
 new vm.Script(js);
-let css=html.match(/<style>([\s\S]*?)<\/style>/)[1]+'\n'+read('src/timeline.css')+'\n'+read('src/google-satellite.css');
+let css=html.match(/<style>([\s\S]*?)<\/style>/)[1]+'\n'+read('src/timeline.css');
 html=html.replace(/<style>[\s\S]*?<\/style>/,'<!-- STYLE -->').replace(/<script>[\s\S]*?<\/script>/,'<!-- SCRIPT -->');
 html=traditional(html).replace('人物時間軸','人物列傳');
 // Keep the original entry point as a portable, offline-capable artifact.
