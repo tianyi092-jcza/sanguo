@@ -224,7 +224,8 @@
       font-size: 7.5px;
       line-height: 1;
     }
-    .city-dot-sm {
+    .city-dot-sm,.city-dot-xs{display:none !important}
+.city-dot-sm {
       width: 4px;
       height: 4px;
       border-radius: 9999px;
@@ -998,6 +999,7 @@
           const surfaceElev = sampleElevUV(m.u, m.v).elev;
 
           const el = document.createElement("div");
+          let pinG = null;
           el.className = "map-label";
           const tier = m.lod || m.tier || 1;
           if (tier === 2) el.classList.add("label-t2");
@@ -1015,9 +1017,9 @@
               el.innerHTML = `<span class="${dotCls}"></span><span>${m.name}</span>`;
             }
 
-            // Physical 3D ground dot welded onto terrain for Tier 1 major cities (avoids orphan dots on collision-hidden LOD 2/3 cities)
-            if (tier === 1) {
-              const pinG = new THREE.Group();
+            // Physical 3D ground dot welded onto terrain for Tier 1 major cities (pin 可見性於每幀末與標籤 display 同步，防孤點)
+            if (m.kind === "city") {
+              pinG = new THREE.Group();
               const ring = new THREE.Mesh(m.capital ? capRingGeo : ringGeo, whiteMat);
               const dot = new THREE.Mesh(m.capital ? capDotGeo : dotGeo, redMat);
               dot.position.y = 0.008;
@@ -1065,7 +1067,8 @@
             marker: m,
             wx,
             wz,
-            surfaceElev
+            surfaceElev,
+            pin: pinG
           });
         });
       }
@@ -1732,10 +1735,14 @@
       document.head.appendChild(sgStyle);
 
       const sgLayer = document.getElementById("labels-layer");
+      const sgPinsGroup = new THREE.Group(); scene.add(sgPinsGroup);
+      const sgPinRingGeo = new THREE.CircleGeometry(0.042, 20); sgPinRingGeo.rotateX(-Math.PI / 2);
+      const sgPinDotGeo = new THREE.CircleGeometry(0.028, 20); sgPinDotGeo.rotateX(-Math.PI / 2);
+      const sgPinRingMat = new THREE.MeshBasicMaterial({ color: 0xffffff, depthTest: true, polygonOffset: true, polygonOffsetFactor: -2 });
       const sgVec = new THREE.Vector3();
       let sgNodes = [];
       function sgClearPoints() {
-        for (const nd of sgNodes) nd.el.remove();
+        for (const nd of sgNodes) { nd.el.remove(); if (nd.pin) { sgPinsGroup.remove(nd.pin); nd.pin.children.forEach((c) => { if (c.material && c.material !== sgPinRingMat) c.material.dispose(); }); } }
         sgNodes = [];
       }
       function sgSetPoints(points) {
@@ -1750,13 +1757,16 @@
           const lod = p.lod || 2;
           const el = document.createElement("div");
           el.className = "map-label label-site site-l" + lod;
-          const dot = document.createElement("span");
-          dot.className = "site-dot";
-          dot.style.background = p.color || "#ffd977";
           const txt = document.createElement("span");
           txt.textContent = p.name || "";
-          el.appendChild(dot);
           el.appendChild(txt);
+          const pinG = new THREE.Group();
+          const ring = new THREE.Mesh(sgPinRingGeo, sgPinRingMat);
+          const pdot = new THREE.Mesh(sgPinDotGeo, new THREE.MeshBasicMaterial({ color: new THREE.Color(p.color || "#ffd977"), depthTest: true, polygonOffset: true, polygonOffsetFactor: -3 }));
+          pdot.position.y = 0.008;
+          pinG.add(ring); pinG.add(pdot);
+          pinG.position.set(wx, elevToWorldY(surfaceElev, state.exag) + 0.04, wz);
+          sgPinsGroup.add(pinG);
           el.title = (p.name || "") + " — 點擊查看";
           el.addEventListener("click", (ev) => {
             ev.stopPropagation();
@@ -1769,7 +1779,7 @@
             parent.postMessage({ type: "POINT_CLICK", payload: { id: p.id } }, "*");
           });
           sgLayer.appendChild(el);
-          sgNodes.push({ el, wx, wz, surfaceElev, lod, name: p.name || "" });
+          sgNodes.push({ el, wx, wz, surfaceElev, lod, name: p.name || "", pin: pinG });
         });
       }
       function sgUpdateLabels() {
@@ -1809,6 +1819,8 @@
       updateLabelsScreenPos = function () {
         sgOrigUpdateLabels();
         sgUpdateLabels();
+        for (const nd of labelNodes) { if (nd.pin) nd.pin.visible = nd.el.style.display !== "none"; }
+        for (const nd of sgNodes) { if (nd.pin) { nd.pin.visible = nd.el.style.display !== "none"; if (nd.pin.visible) nd.pin.position.y = elevToWorldY(nd.surfaceElev, state.exag) + 0.04; } }
       };
 
       // 4) 宿主消息接口（集成說明方式三 + SET_POINTS 擴展）

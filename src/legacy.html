@@ -51,15 +51,21 @@ main{flex:1;position:relative;overflow:hidden}
 #loading .ls{font-size:12px;color:#57606e;letter-spacing:.5em;text-indent:.5em;animation:loadpulse 1.6s ease-in-out infinite}
 @keyframes loadspin{to{transform:rotate(360deg)}}
 @keyframes loadpulse{0%,100%{opacity:.35}50%{opacity:1}}
-#mapPanel{position:absolute;top:12px;right:12px;width:300px;max-height:calc(100% - 90px);overflow:auto;background:rgba(24,30,40,.95);border:1px solid var(--line);border-radius:10px;padding:14px;display:none;z-index:15}
+#mapPanel{position:absolute;top:12px;right:12px;touch-action:none;width:300px;max-height:calc(100% - 90px);overflow:auto;background:rgba(24,30,40,.95);border:1px solid var(--line);border-radius:10px;padding:14px;display:none;z-index:15}
 #mapPanel h3{font-family:var(--serif);font-size:18px;margin-bottom:6px}
 #mapPanel .row{display:flex;gap:6px;margin:4px 0;font-size:13px}
 #mapPanel .k{color:var(--ink2);flex:none;width:6em}
 .chip{display:inline-block;padding:1px 8px;border-radius:10px;font-size:12px;color:#fff}
-.mapCtl{position:absolute;left:12px;top:12px;z-index:15;display:flex;flex-direction:column;gap:8px}
+.mapCtl{position:absolute;left:12px;top:12px;z-index:15;display:flex;flex-direction:column;gap:8px;transition:top .25s ease}
+#mapWrap.relief-on .mapCtl{top:140px}
+#mapWrap.relief-on #mapLegend{bottom:96px}
+#mapWrap.relief-on .mapCtl label{color:#111 !important;font-weight:600;text-shadow:-1px 0 0 #fff,1px 0 0 #fff,0 -1px 0 #fff,0 1px 0 #fff,0 0 5px #fff,0 0 5px #fff}
+#mapPanel .pClose{position:absolute;top:6px;right:8px;width:26px;height:26px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.08);color:#e8e2d0;font-size:15px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+#mapPanel .pClose:hover{background:rgba(255,255,255,.2)}
+#mapPanel h3{cursor:move;padding-right:30px}
 .mapCtl select,.mapCtl button{background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:7px 10px;font-size:13px;cursor:pointer}
 .mapCtl button:hover{background:#2b3547}
-#mapLegend{position:absolute;left:12px;bottom:12px;z-index:15;background:rgba(24,30,40,.92);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:12px;display:none}
+#mapLegend{position:absolute;left:12px;bottom:12px;transition:bottom .25s ease;z-index:15;background:rgba(24,30,40,.92);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:12px;display:none}
 #mapLegend .li{display:flex;align-items:center;gap:8px;margin:3px 0}
 .dot{width:10px;height:10px;border-radius:50%;flex:none}
 .hlt{animation:pulse 1.6s ease-in-out 3}
@@ -406,6 +412,7 @@ function sendReliefPoints(){
   const f=$("#reliefFrame");
   if(f&&f.contentWindow)f.contentWindow.postMessage({type:"SET_POINTS",payload:{points:buildReliefPoints()}},"*");
 }
+$("#mapWrap").classList.add("relief-on");
 function enterRelief(){
   $("#mapSvg").style.display="none";
   $("#ovSvg").style.display="none";
@@ -415,6 +422,7 @@ function enterRelief(){
   if(!f.src)f.src="./relief.html";
   sendReliefPoints();
 }
+$("#mapWrap").classList.remove("relief-on");
 function leaveRelief(){
   const wrap=$("#reliefWrap");if(!wrap||wrap.hidden)return;
   wrap.hidden=true;
@@ -816,6 +824,29 @@ setTimeout(()=>{const l=$("#loading");if(l){l.classList.add("hide");setTimeout((
 coverVB();
 renderMap();
 {const l=$("#loading");if(l){l.classList.add("hide");setTimeout(()=>l.remove(),700);}}
+
+/* 據點資訊面板：右上角關閉鈕（MutationObserver 注入，innerHTML 重寫不丟）＋標題拖拽 */
+(function(){
+  const p=$("#mapPanel"); if(!p) return;
+  p.addEventListener("pointerdown",e=>{
+    if(e.target.closest(".pClose")) return;
+    if(!e.target.closest("h3")) return;
+    e.preventDefault();
+    const r=p.getBoundingClientRect(), w=$("#mapWrap").getBoundingClientRect();
+    p.style.left=(r.left-w.left)+"px"; p.style.top=(r.top-w.top)+"px"; p.style.right="auto";
+    const sx=e.clientX, sy=e.clientY, ox=r.left-w.left, oy=r.top-w.top;
+    const mv=ev=>{ p.style.left=Math.min(Math.max(ox+ev.clientX-sx,0),Math.max(0,w.width-r.width))+"px"; p.style.top=Math.min(Math.max(oy+ev.clientY-sy,0),Math.max(0,w.height-40))+"px"; };
+    const up=()=>{ window.removeEventListener("pointermove",mv); window.removeEventListener("pointerup",up); };
+    window.addEventListener("pointermove",mv); window.addEventListener("pointerup",up);
+  });
+  new MutationObserver(()=>{
+    if(p.querySelector(".pClose")) return;
+    const b=document.createElement("button");
+    b.type="button"; b.className="pClose"; b.textContent="✕"; b.title="關閉"; b.setAttribute("aria-label","關閉面板");
+    b.addEventListener("click",ev=>{ ev.stopPropagation(); p.style.display="none"; });
+    p.appendChild(b);
+  }).observe(p,{childList:true});
+})();
 </script>
 </body>
 </html>
