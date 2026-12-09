@@ -42853,7 +42853,7 @@
         },
         {
           "id": "ce-sgz-simazhi-liuxun-peizhu",
-          "work": "sanguozhi",
+          "work": "peizhu",
           "source": "a04-012",
           "paragraph": 32,
           "from": "魏略曰：勳字子臺，琅邪人。",
@@ -42863,7 +42863,7 @@
         },
         {
           "id": "ce-sgz-huaxin-yingfeng-zhengwen",
-          "work": "sanguozhi",
+          "work": "peizhu",
           "source": "a04-013",
           "paragraph": 9,
           "from": "魏略曰：揚州刺史劉繇死，其衆願奉歆為主。",
@@ -42903,12 +42903,12 @@
         },
         {
           "id": "ce-sgz-xujing-peizhu",
-          "work": "sanguozhi",
+          "work": "peizhu",
           "source": "a04-038",
           "paragraph": 3,
           "from": "臣松之以為孔子稱「賢者避世，其次避地」，蓋貴其識見安危，去就得所也。",
           "through": "孰若安時處順，端拱吳、越，與張昭、張紘之儔同保元吉者哉？",
-          "citation": "《三國志·卷三十八 ‧ 蜀書八　許麋孫簡伊秦傳第八 許靖傳》",
+          "citation": "《三國志·卷三十八 ‧ 蜀書八　許麋孫簡伊秦傳第八 許靖傳》裴注",
           "note": "裴注（裴松之評）：評許靖羇客會稽，值「孫策之來」而浮萬里之海入交州，致尊弱塗炭；為孫策取會稽、平定江東之側證。屬渡江後自立平定江東階段；「孫策」確指孫策，非孫堅/孫權。"
         },
         {
@@ -43143,7 +43143,7 @@
         },
         {
           "id": "ce-sgz-panjun-sunce-peizhu",
-          "work": "sanguozhi",
+          "work": "peizhu",
           "source": "a04-061",
           "paragraph": 2,
           "from": "玄兄良，",
@@ -47353,7 +47353,7 @@
         "jinshu": "checked"
       },
       "conclusions": [
-        "層塊法回補完成（2026-12-09）：219 段全數盤點，平鋪 0 缺口；回補共新增摘錄 37 條、刪舊摘錄 1 條（ce-sgz-yuanshu-liuxun-peizhu，a04-006:30 用戶裁決 B 整塊排除）、新增排除 209 條、刪舊排除 4 條（sunce-excl-001 及本批重複 QO 029/081/157）；舊摘錄 28 條、舊排除 157 條逐條按層塊法覆核修訂（QO 轉 span、span 擴整句整塊、citation 單傳化）；累計摘錄 97 條、排除 366 條、QO 排除 0 條。字「伯符」見於摘錄（ce-hhs-xiandi-qua）。本傳 a04-046 維持整體排除，只留全文頁籤不摘錄，「孫策字伯符」見於他傳摘錄；a04-006:30 用戶裁決 B（吳書曰注塊整塊排除）。"
+        "層塊法回補完成（2026-12-09）：219 段全數盤點，平鋪 0 缺口；回補共新增摘錄 37 條、刪舊摘錄 1 條（ce-sgz-yuanshu-liuxun-peizhu，a04-006:30 用戶裁決 B 整塊排除）、新增排除 209 條、刪舊排除 4 條（sunce-excl-001 及本批重複 QO 029/081/157）；舊摘錄 29 條、舊排除 157 條逐條按層塊法覆核修訂（QO 轉 span、span 擴整句整塊、citation 單傳化、舊裴注摘錄 work 訂正為 peizhu）；累計摘錄 97 條、排除 366 條、QO 排除 0 條。字「伯符」見於摘錄（ce-hhs-xiandi-qua）。本傳 a04-046 維持整體排除，只留全文頁籤不摘錄，「孫策字伯符」見於他傳摘錄；a04-006:30 用戶裁決 B（吳書曰注塊整塊排除）。"
       ]
     },
     {
