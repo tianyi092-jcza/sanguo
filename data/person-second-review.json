@@ -316651,6 +316651,76 @@
           "note": "吳主傳正文：建安十三年春，權復征黃祖，呂蒙破其前鋒，凌統、董襲盡銳攻屠其城，黃祖挺身走、騎士馮則追梟其首，虜男女數萬口。僅取正文此段，段內黟歙音注、吳錄注及江表傳曹公書等裴注不併入，後段赤壁、合肥事亦不併入。"
         },
         {
+          "id": "quan-sg-wuzhu-quan-heqi-yi-she-xindu-qian",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 8,
+          "from": "是歲，使賀齊討黟、歙，黟音伊。",
+          "through": "分歙為始新、新定、",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：是歲權使賀齊討黟、歙，分歙為始新、新定（縣名表為吳錄注所截，止於頓號，收束在注後正文）。舊摘未及，今按層塊法補錄。"
+        },
+        {
+          "id": "quan-pei-wuzhu-wulu-xinding-suian",
+          "work": "peizhu",
+          "source": "a04-047",
+          "paragraph": 8,
+          "from": "吳錄曰：晉改新定為遂安。",
+          "through": "吳錄曰：晉改新定為遂安。",
+          "citation": "《三國志·吳書二·吳主傳》裴注引《吳錄》",
+          "note": "裴注整塊：晉改新定為遂安。正文隨注，舊摘未及，今按層塊法整塊補錄。"
+        },
+        {
+          "id": "quan-sg-wuzhu-liyang-xiuyang",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 8,
+          "from": "犂陽、休陽縣，",
+          "through": "犂陽、休陽縣，",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文縣名表續：犂陽、休陽縣（為吳錄注所截，止於逗號，收束在注後正文「以六縣為新都郡」）。舊摘未及，今按層塊法補錄。"
+        },
+        {
+          "id": "quan-pei-wuzhu-wulu-xiuyang-haining",
+          "work": "peizhu",
+          "source": "a04-047",
+          "paragraph": 8,
+          "from": "吳錄曰：晉改休陽為海寧。",
+          "through": "吳錄曰：晉改休陽為海寧。",
+          "citation": "《三國志·吳書二·吳主傳》裴注引《吳錄》",
+          "note": "裴注整塊：晉改休陽為海寧。正文隨注，舊摘未及，今按層塊法整塊補錄。"
+        },
+        {
+          "id": "quan-sg-wuzhu-xindu-liubiao-si-quan-ying",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 8,
+          "from": "以六縣為新都郡。",
+          "through": "是時曹公新得表衆，形勢甚盛，諸議者皆望風畏懼，多勸權迎之。",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：以六縣為新都郡；劉表死，魯肅奉命弔表二子觀變，琮舉衆降曹，備欲南濟江，肅傳權旨陳成敗，備住夏口使諸葛亮詣權，權遣周瑜、程普等行；曹公新得表衆形勢甚盛，議者多勸權迎之。舊摘未及，今按層塊法補錄。"
+        },
+        {
+          "id": "quan-pei-wuzhu-jiangbiao-caogong-shu-quan",
+          "work": "peizhu",
+          "source": "a04-047",
+          "paragraph": 8,
+          "from": "江表傳載曹公與權書曰：「近者奉辭伐罪，旄麾南指，劉琮束手。",
+          "through": "惟瑜、肅執拒之議，意與權同。",
+          "citation": "《三國志·吳書二·吳主傳》裴注引《江表傳》",
+          "note": "裴注整塊：江表傳載曹公與權書，稱治水軍八十萬衆方與將軍會獵於吳；權得書示羣臣，莫不嚮震失色，惟瑜、肅執拒之議，意與權同。正文隨注且整塊為孫權拒曹事，舊摘未及，今按層塊法整塊補錄。"
+        },
+        {
+          "id": "quan-sg-wuzhu-chibi-hefei-quan-tui",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 8,
+          "from": "瑜、普為左右督，各領萬人，與備俱進，遇於赤壁，大破曹公軍。",
+          "through": "未至，權退。",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：瑜、普為左右督各領萬人與備俱進，赤壁大破曹公軍，追至南郡，曹公北還留仁、晃於江陵、樂進守襄陽；甘寧夷陵被圍用呂蒙計救之；權自率衆圍合肥、使張昭攻當塗不利，攻城踰月不下，曹公遣張喜赴合肥未至，權退。舊摘未及，今按層塊法補錄。"
+        },
+        {
           "id": "quan-sg-wuzhu-qu-jingzhou-sanjun",
           "work": "sanguozhi",
           "source": "a04-047",
