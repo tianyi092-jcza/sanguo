@@ -315220,6 +315220,16 @@
           "note": "正文尾：曹公恐江濵郡縣為權所略，徵令內移，民驚自廬江、九江、蘄春、廣陵戶十餘萬東渡江，江西遂虛，合肥以南惟有皖城。舊摘未及，今按層塊法補錄。"
         },
         {
+          "id": "quan-sg-wuzhu-chiwu13-tianxiang-shanbeng-zhao-yuanfu",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 48,
+          "from": "十三年夏五月，日至，熒惑入南斗，秋七月，犯魁第二星而東。",
+          "through": "詔原逋責，給貸種食。",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：赤烏十三年夏五月日至、熒惑入南斗，秋七月犯魁第二星而東；八月丹楊、句容及故鄣、寧國諸山崩、鴻水溢；詔原逋責、給貸種食。"
+        },
+        {
           "id": "quan-sg-wuzhu-quan-feihe-liliang",
           "work": "sanguozhi",
           "source": "a04-047",
@@ -315227,7 +315237,37 @@
           "from": "廢太子和，處故鄣",
           "through": "魯王霸賜死。",
           "citation": "《三國志·吳書二·吳主傳》",
-          "note": "吳主傳正文：廢太子和、處故鄣，魯王霸賜死。僅取廢黜一段，段內文欽偽叛、十一月立子亮為太子、堂邑涂塘、王昶圍南郡等皆不併入。"
+          "note": "吳主傳正文：廢太子和、處故鄣，魯王霸賜死。"
+        },
+        {
+          "id": "quan-sg-wuzhu-chiwu13-wenqin-weipan-liliang-tangyi-wangchang",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 48,
+          "from": "冬十月，魏將文欽偽叛以誘朱異，權遣呂據就異以迎欽。",
+          "through": "十二月，魏大將軍王昶圍南郡，荊州刺史王基攻西陵，遣將軍戴烈、陸凱往拒之，皆引還。",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：冬十月魏將文欽偽叛以誘朱異，權遣呂據就異以迎欽，異等持重、欽不敢進；十一月立子亮為太子；遣軍十萬作堂邑涂塘以淹北道；十二月魏大將軍王昶圍南郡、荊州刺史王基攻西陵，遣將軍戴烈、陸凱往拒之，皆引還。"
+        },
+        {
+          "id": "quan-pei-wuzhu-yuchan-yangdufu-fenghuo",
+          "work": "peizhu",
+          "source": "a04-047",
+          "paragraph": 48,
+          "from": "庾闡揚都賦注曰：烽火以炬置孤山頭，皆緣江相望，或百里，或五十、三十里，寇至則舉以相告，一夕可行萬里。",
+          "through": "孫權時合暮舉火於西陵，鼓三竟，達吳郡南沙。",
+          "citation": "《三國志·吳書二·吳主傳》裴注引庾闡《揚都賦注》",
+          "note": "裴注整塊：庾闡揚都賦注載烽火以炬置孤山頭、緣江相望，寇至舉以相告、一夕可行萬里；孫權時合暮舉火於西陵，鼓三竟達吳郡南沙。"
+        },
+        {
+          "id": "quan-sg-wuzhu-chiwu13-shenren-shoushu",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 48,
+          "from": "是歲，神人授書，告以改年、立后。",
+          "through": "是歲，神人授書，告以改年、立后。",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：是歲神人授書，告以改年、立后。"
         },
         {
           "id": "quan-sg-taishici-quan-weinanfang",
@@ -316961,6 +317001,66 @@
           "note": "吳主傳正文：嘉禾四年夏，權遣呂岱討桓等；秋七月有雹，魏使以馬求易珠璣、翡翠、瑇瑁，權以皆孤所不用而可得馬，許其交易。全段皆正文。"
         },
         {
+          "id": "quan-sg-wuzhu-taiyuan-li-panhou-wangbiao",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 49,
+          "from": "太元元年夏五月，立皇后潘氏，大赦，改年。",
+          "through": "初臨海羅陽縣有神，自稱王表。",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：太元元年夏五月立皇后潘氏、大赦、改年；初臨海羅陽縣有神、自稱王表。"
+        },
+        {
+          "id": "quan-pei-wuzhu-wulu-luoyang-angu",
+          "work": "peizhu",
+          "source": "a04-047",
+          "paragraph": 49,
+          "from": "吳錄曰：羅陽今安固縣。",
+          "through": "吳錄曰：羅陽今安固縣。",
+          "citation": "《三國志·吳書二·吳主傳》裴注引《吳錄》",
+          "note": "裴注整塊：吳錄載羅陽今安固縣。"
+        },
+        {
+          "id": "quan-sg-wuzhu-taiyuan-wangbiao-yingbiao-lishe",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 49,
+          "from": "周旋民閒，語言飲食與人無異，然不見其形。",
+          "through": "表說水旱小事，往往有驗。",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：王表周旋民閒、語言飲食與人無異然不見其形，又有一婢名紡績；是月遣中書郎李崇齎輔國將軍羅陽王印綬迎表，表隨崇俱出、與崇及所在郡守令長談論無以易，所歷山川輒遣婢與其神相聞；秋七月崇與表至，權於蒼龍門外為立第舍、數使近臣齎酒食往；表說水旱小事往往有驗。"
+        },
+        {
+          "id": "quan-pei-wuzhu-sunsheng-lun-quan-lao",
+          "work": "peizhu",
+          "source": "a04-047",
+          "paragraph": 49,
+          "from": "孫盛曰：盛聞國將興，聽於民；國將亡，聽於神。",
+          "through": "而偽設符命，求福妖邪，將亡之兆，不亦顯乎！",
+          "citation": "《三國志·吳書二·吳主傳》裴注引孫盛曰",
+          "note": "裴注整塊：孫盛論國將興聽於民、國將亡聽於神；權年老志衰、讒臣在側，廢適立庶、以妾為妻可謂多涼德，偽設符命求福妖邪、將亡之兆顯然。"
+        },
+        {
+          "id": "quan-sg-wuzhu-taiyuan-dafeng-quan-qinji",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 49,
+          "from": "秋八月朔，大風，江海涌溢，平地深八尺，吳高陵松柏斯拔，郡城南門飛落。",
+          "through": "權祭南郊還，寢疾。",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：秋八月朔大風、江海涌溢平地深八尺，吳高陵松柏斯拔、郡城南門飛落；冬十一月大赦；權祭南郊還、寢疾。"
+        },
+        {
+          "id": "quan-pei-wuzhu-wulu-quan-fengji",
+          "work": "peizhu",
+          "source": "a04-047",
+          "paragraph": 49,
+          "from": "吳錄曰：權得風疾。",
+          "through": "吳錄曰：權得風疾。",
+          "citation": "《三國志·吳書二·吳主傳》裴注引《吳錄》",
+          "note": "裴注整塊：吳錄載權得風疾。"
+        },
+        {
           "id": "quan-sg-wuzhu-quan-taiyuan-zhengke-shengyao",
           "work": "sanguozhi",
           "source": "a04-047",
@@ -316968,7 +317068,7 @@
           "from": "十二月，驛徵大將軍恪，",
           "through": "除民所患苦。",
           "citation": "《三國志·吳書二·吳主傳》",
-          "note": "吳主傳正文：太元元年十二月，權驛徵大將軍諸葛恪拜太子太傅，詔省徭役、減征賦、除民所患苦。僅取十二月一段，段內王表神異、孫盛論及吳錄注皆不併入。"
+          "note": "吳主傳正文：太元元年十二月，權驛徵大將軍諸葛恪拜太子太傅，詔省徭役、減征賦、除民所患苦。"
         },
         {
           "id": "quan-sg-wuzhu-quan-congce-zheng-liuxun-huangzu",
@@ -318181,6 +318281,46 @@
           "note": "吳主傳正文：赤烏十年夏五月丞相步隲卒，冬十月赦死罪。"
         },
         {
+          "id": "quan-sg-wuzhu-chiwu11-zhuran-cheng-jiangling-dizhen",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 46,
+          "from": "十一年春正月，朱然城江陵。",
+          "through": "二月，地仍震。",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：赤烏十一年春正月朱然城江陵；二月地仍震。"
+        },
+        {
+          "id": "quan-pei-wuzhu-jiangbiao-quan-zhao-zize-dizhen",
+          "work": "peizhu",
+          "source": "a04-047",
+          "paragraph": 46,
+          "from": "江表傳載權詔曰：「朕以寡德，過奉先祀，莅事不聦，獲譴靈祇，夙夜祗戒，若不終日。",
+          "through": "羣僚其各厲精，思朕過失，勿有所諱。」",
+          "citation": "《三國志·吳書二·吳主傳》裴注引《江表傳》",
+          "note": "裴注整塊：江表傳載權詔，謂朕以寡德過奉先祀、莅事不聦獲譴靈祇，夙夜祗戒若不終日，羣僚各厲精思朕過失、勿有所諱。"
+        },
+        {
+          "id": "quan-sg-wuzhu-chiwu11-gongcheng-huanglong-baihu",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 46,
+          "from": "三月，宮成。",
+          "through": "五月，鄱陽言白虎仁。",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：三月宮成；夏四月雨雹、雲陽言黃龍見；五月鄱陽言白虎仁。"
+        },
+        {
+          "id": "quan-pei-wuzhu-ruiyingtu-baihu-ren",
+          "work": "peizhu",
+          "source": "a04-047",
+          "paragraph": 46,
+          "from": "瑞應圖曰：白虎仁者，王者不暴虐，則仁虎不害也。",
+          "through": "瑞應圖曰：白虎仁者，王者不暴虐，則仁虎不害也。",
+          "citation": "《三國志·吳書二·吳主傳》裴注引《瑞應圖》",
+          "note": "裴注整塊：瑞應圖曰白虎仁者、王者不暴虐則仁虎不害。"
+        },
+        {
           "id": "quan-sg-wuzhu-chiwu11-zhao-rui",
           "work": "sanguozhi",
           "source": "a04-047",
@@ -318188,7 +318328,7 @@
           "from": "詔曰：「古者聖王積行累善，脩身行道，以有天下，故符瑞應之，所以表德也。",
           "through": "公卿百司，其勉脩所職，以匡不逮。」",
           "citation": "《三國志·吳書二·吳主傳》",
-          "note": "吳主傳正文：赤烏十一年鄱陽言白虎仁後，權詔以符瑞表德、自言不明、勉公卿百司脩職匡不逮。僅取正文此詔，段內江表傳載權詔自責寡德、瑞應圖白虎仁裴注等不併入。"
+          "note": "吳主傳正文：赤烏十一年鄱陽言白虎仁後，權詔以符瑞表德、自言不明、勉公卿百司脩職匡不逮。"
         },
         {
           "id": "quan-sg-wuzhu-chiwu12-zhuju",
@@ -318198,7 +318338,17 @@
           "from": "十二年春三月，左大司馬朱然卒。四月，有兩烏銜鵲墮東館。丙寅，驃騎將軍朱據領丞相，燎鵲以祭。",
           "through": "十二年春三月，左大司馬朱然卒。四月，有兩烏銜鵲墮東館。丙寅，驃騎將軍朱據領丞相，燎鵲以祭。",
           "citation": "《三國志·吳書二·吳主傳》",
-          "note": "吳主傳正文：赤烏十二年春三月左大司馬朱然卒，四月兩烏銜鵲墮東館，丙寅驃騎將軍朱據領丞相、燎鵲以祭。僅取正文此段，段內吳錄寶鼎出臨平湖、白鳩見章安裴注不併入。"
+          "note": "吳主傳正文：赤烏十二年春三月左大司馬朱然卒，四月兩烏銜鵲墮東館，丙寅驃騎將軍朱據領丞相、燎鵲以祭。"
+        },
+        {
+          "id": "quan-pei-wuzhu-wulu-baoding-baijiu",
+          "work": "peizhu",
+          "source": "a04-047",
+          "paragraph": 47,
+          "from": "吳錄曰：六月戊戌，寶鼎出臨平湖。",
+          "through": "八月癸丑，白鳩見於章安。",
+          "citation": "《三國志·吳書二·吳主傳》裴注引《吳錄》",
+          "note": "裴注整塊：吳錄載六月戊戌寶鼎出臨平湖，八月癸丑白鳩見於章安。"
         },
         {
           "id": "quan-pei-jiuzhou-fugan-214",
