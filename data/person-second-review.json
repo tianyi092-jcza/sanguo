@@ -317076,9 +317076,39 @@
           "source": "a04-047",
           "paragraph": 27,
           "from": "黃龍元年春，公卿百司皆勸權正尊號。",
-          "through": "丙申，南郊即皇帝位，",
+          "through": "惟爾有神饗之，左右有吳，永終天祿。」",
           "citation": "《三國志·吳書二·吳主傳》",
-          "note": "吳主傳正文：黃龍元年春，公卿百司皆勸權正尊號；夏四月夏口、武昌言黃龍鳳凰見，丙申南郊即皇帝位。僅取正文勸進至即位句，隨後吳錄告天文不併入。"
+          "note": "正文：黃龍元年春公卿百司勸權正尊號，夏四月夏口、武昌並言黃龍鳳凰見，丙申南郊即皇帝位；並錄吳錄載權告天文，述漢祚運盡、曹丕奪神器，權畏天命登壇燎祭即皇帝位。"
+        },
+        {
+          "id": "quan-sg-wuzhu-dashe-zhuizun-tongyao",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 27,
+          "from": "是日大赦，改年。",
+          "through": "權乃參分天下，豫、青、徐、幽屬吳，兖、兾、并、涼屬蜀。",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：即位是日大赦改年，追尊父堅為武烈皇帝、母吳氏為武烈皇后、兄策為長沙桓王，立太子登為皇太子，將吏進爵加賞；並記興平中吳中童謠「黃金車，班蘭耳，闓昌門，出天子」及昌門所在。"
+        },
+        {
+          "id": "quan-sg-wuzhu-canfen-tianxia-mengshu",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 27,
+          "from": "其司州之土，以函谷關為界，造為盟曰：「天降喪亂，皇綱失叙，逆臣承釁，劫奪國柄，始於董卓，終於曹操，窮凶極惡，以覆四海，至令九州幅裂，普天無統，民神痛怨，靡所戾止。",
+          "through": "」",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：五月使張剛、管篤之遼東，六月蜀遣陳震慶權踐位；權參分天下，豫青徐幽屬吳、兖兾并涼屬蜀，司州以函谷關為界，造盟書與漢同討魏賊、救危恤患、無相侵犯。盟文整句錄入。"
+        },
+        {
+          "id": "quan-sg-wuzhu-qiandu-jianye-luxun-liushi",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 27,
+          "from": "秋九月，權遷都建業，因故府不改館，徵上大將軍陸遜輔太子登，掌武昌留事。",
+          "through": "秋九月，權遷都建業，因故府不改館，徵上大將軍陸遜輔太子登，掌武昌留事。",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：秋九月權遷都建業，因故府不改館，徵上大將軍陸遜輔太子登、掌武昌留事。"
         },
         {
           "id": "quan-sg-wuzhu-shenfeng-quan-hong",
@@ -317091,6 +317121,16 @@
           "note": "吳主傳正文：神鳳二年夏四月，權薨，時年七十一，謚曰大皇帝。僅取正文此句，段內傅子論孫策及權繼業之語不併入。"
         },
         {
+          "id": "quan-sg-wuzhu-fengzi-lv-zhoufang-weipan",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 26,
+          "from": "七年春三月，封子慮為建昌侯。",
+          "through": "夏五月，鄱陽太守周魴偽叛，誘魏將曹休。",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：七年春三月封子慮為建昌侯，罷東安郡；夏五月鄱陽太守周魴偽叛，誘魏將曹休。"
+        },
+        {
           "id": "quan-sg-wuzhu-shiting-quan-luxun",
           "work": "sanguozhi",
           "source": "a04-047",
@@ -317101,6 +317141,36 @@
           "note": "吳主傳正文：黃武七年秋八月，權至皖口，命陸遜督諸將於石亭大破魏將曹休。僅取正文此句，段內江表傳附語不併入。"
         },
         {
+          "id": "quan-sg-wuzhu-lvfan-zu-gai-zhuguan",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 26,
+          "from": "大司馬呂範卒。",
+          "through": "是歲，改合浦為珠官郡。",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：大司馬呂範卒；是歲改合浦為珠官郡。"
+        },
+        {
+          "id": "quan-pei-wuzhu-jiangbiao-zhaidan-quan-xialing",
+          "work": "peizhu",
+          "source": "a04-047",
+          "paragraph": 26,
+          "from": "江表傳曰：是歲將軍翟丹叛如魏。",
+          "through": "」",
+          "citation": "《三國志·吳書二·吳主傳》裴注引《江表傳》",
+          "note": "裴注整塊：江表傳載是歲將軍翟丹叛如魏，權恐諸將畏罪而亡，下令諸將有重罪三然後議。"
+        },
+        {
+          "id": "quan-sg-wuzhu-panjun-tao-man-weiwen-zhu",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 29,
+          "from": "三年春二月，遣太常潘濬率衆五萬討武陵蠻夷。",
+          "through": "中郎將孫布詐降以誘魏將王淩，淩以軍迎布。",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：黃龍三年春二月遣太常潘濬率衆五萬討武陵蠻夷，衞溫、諸葛直以違詔無功下獄誅；夏野蠶成繭大如卵，由拳野稻自生改為禾興縣；中郎將孫布詐降誘魏將王淩，淩以軍迎布。"
+        },
+        {
           "id": "quan-sg-wuzhu-fuling-qianfu-wangling",
           "work": "sanguozhi",
           "source": "a04-047",
@@ -317109,6 +317179,16 @@
           "through": "冬十月，權以大兵潛伏於阜陵俟之，淩覺而走。",
           "citation": "《三國志·吳書二·吳主傳》",
           "note": "吳主傳正文：黃龍三年冬十月，權以大兵潛伏阜陵以待魏將王淩，淩覺而走。僅取正文此句。"
+        },
+        {
+          "id": "quan-sg-wuzhu-jiahe-sheng-dashe-gaiyuan",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 29,
+          "from": "會稽南始平言嘉禾生。",
+          "through": "十二月丁卯，大赦，改明年元也。",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：會稽南始平言嘉禾生；十二月丁卯大赦，改明年元。"
         },
         {
           "id": "quan-sg-wuzhu-chengguo-qiaolou-beidao",
@@ -317401,6 +317481,16 @@
           "note": "吳主傳正文：黃武四年六月，權以太常顧雍為丞相。段內孫邵卒、吳錄、志林、吳書裴注不併入。"
         },
         {
+          "id": "quan-sg-wuzhu-wei-zuo-hefei-xincheng",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 28,
+          "from": "二年春正月，魏作合肥新城。",
+          "through": "二年春正月，魏作合肥新城。",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：黃龍二年春正月，魏作合肥新城。"
+        },
+        {
           "id": "quan-sg-wuzhu-huanglong-weiyu-yizhou",
           "work": "sanguozhi",
           "source": "a04-047",
@@ -317409,6 +317499,16 @@
           "through": "遣將軍衞溫、諸葛直將甲士萬人浮海求夷洲及亶洲。",
           "citation": "《三國志·吳書二·吳主傳》",
           "note": "吳主傳正文：黃龍二年春正月，權詔立都講祭酒教學諸子，並遣衞溫、諸葛直浮海求夷洲及亶洲。魏作合肥新城句不屬權事，不併入。"
+        },
+        {
+          "id": "quan-sg-wuzhu-danzhou-xufu-yizhou-huan",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 28,
+          "from": "亶洲在海中，長老傳言秦始皇帝遣方士徐福將童男童女數千人入海，求蓬萊神山及仙藥，止此洲不還。",
+          "through": "所在絕遠，卒不可得至，但得夷洲數千人還。",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：亶洲在海中，傳言秦始皇遣徐福將童男童女數千人入海求蓬萊神山及仙藥、止此洲不還，世相承數萬家；所在絕遠卒不可得至，但得夷洲數千人還。"
         },
         {
           "id": "quan-sg-wuzhu-jiahe-gongsunyuan-chenfan",
