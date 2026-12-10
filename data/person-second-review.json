@@ -317671,6 +317671,76 @@
           "note": "吳主傳正文：嘉禾五年春，鑄大錢，一當五百。僅取此句，段內輸銅畀直、盜鑄科、甘露、張昭卒、李桓羅厲就獲、彗星、彭旦為亂等不併入。"
         },
         {
+          "id": "quan-sg-wuzhu-jiahe5-shutong-daozhu-ke",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 34,
+          "from": "詔使吏民輸銅，計銅畀直。",
+          "through": "設盜鑄之科。",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：嘉禾五年詔使吏民輸銅、計銅畀直，並設盜鑄之科。"
+        },
+        {
+          "id": "quan-sg-wuzhu-jiahe5-ganlu-zhangzhao-zu-huo-lihuan-luoli",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 34,
+          "from": "三月，武昌言甘露降於禮賔殿。",
+          "through": "中郎將吾粲獲李桓，將軍唐咨獲羅厲等。",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：三月武昌言甘露降於禮賔殿，輔吳將軍張昭卒，中郎將吾粲獲李桓、將軍唐咨獲羅厲等。"
+        },
+        {
+          "id": "quan-sg-wuzhu-jiahe5-buyu-huixing-pengdan-luan",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 34,
+          "from": "自十月不雨，至於夏。",
+          "through": "鄱陽賊彭旦等為亂。",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：自十月不雨至於夏，冬十月彗星見于東方，鄱陽賊彭旦等為亂。"
+        },
+        {
+          "id": "quan-sg-wuzhu-jiahe6-zhao-bensang-ke",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 35,
+          "from": "六年春正月，詔曰：「夫三年之喪，天下之達制，人情之極痛也；賢者割哀以從禮，不肖者勉而致之。",
+          "through": "中外羣僚，其更平議，務令得中，詳為節度。」",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：嘉禾六年春正月權下詔論三年之喪與奔喪之科，述前故設科長吏在官當須交代、方事之殷宜先公後私，令中外羣僚更平議、詳為節度。"
+        },
+        {
+          "id": "quan-sg-wuzhu-jiahe6-gutan-yi-bensang",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 35,
+          "from": "顧譚議，以為「奔喪立科，輕則不足以禁",
+          "through": "比選代之間，若有傳者，必加大辟，則長吏無廢職之負，孝子無犯重之刑。」",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：顧譚議奔喪立科，謂輕不足禁孝子之情、重非應死之罪，主張長吏在遠不告語則勢不得知、傳者加大辟，使長吏無廢職之負、孝子無犯重之刑。"
+        },
+        {
+          "id": "quan-sg-wuzhu-jiahe6-huzong-yi-bensang-dapi",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 35,
+          "from": "將軍胡綜議，以為「喪紀之禮，雖有典制，苟無其時，所不得行。",
+          "through": "以殺止殺，行之一人，其後必絕。」",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：將軍胡綜議喪紀之禮，謂方今戎事長吏遭喪公敢干突、由科防本輕所致，為忠臣不得為孝子，宜定科文示以大辟、故違犯有罪無赦，以殺止殺其後必絕。"
+        },
+        {
+          "id": "quan-sg-wuzhu-jiahe6-gu-yong-zou-dapi",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 35,
+          "from": "丞相雍奏從大辟。",
+          "through": "丞相雍奏從大辟。",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：丞相雍奏從大辟。"
+        },
+        {
           "id": "quan-sg-wuzhu-jiahe6-mengzong-jianxing",
           "work": "sanguozhi",
           "source": "a04-047",
@@ -317679,6 +317749,16 @@
           "through": "權乃減宗一等，後不得以為比，因此遂絕。",
           "citation": "《三國志·吳書二·吳主傳》",
           "note": "吳主傳正文：嘉禾六年吳令孟宗喪母奔赴、自拘武昌以聽刑，陸遜為之請，權減宗一等且後不得以為比，因此遂絕。僅取此數句，段內正月詔書、顧譚胡綜議、陸遜討彭旦、全琮襲六安、諸葛恪平山越等不併入。"
+        },
+        {
+          "id": "quan-sg-wuzhu-jiahe6-luxun-pengdan-quancong-liuan-zhuge-ke",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 35,
+          "from": "二月，陸遜討彭旦等，其年，皆破之。",
+          "through": "諸葛恪平山越事畢，北屯廬江。",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：二月陸遜討彭旦等、其年皆破之；冬十月遣衞將軍全琮襲六安不克，諸葛恪平山越事畢北屯廬江。"
         },
         {
           "id": "quan-sg-wuzhu-chiwu1-zhu-dangqian",
@@ -317691,6 +317771,86 @@
           "note": "吳主傳正文：赤烏元年春，鑄當千大錢。僅取此句，段內呂岱討廬陵賊、麒麟改元、步夫人卒、呂壹姦罪發露、袁禮告謝與責數諸將詔等不併入。"
         },
         {
+          "id": "quan-sg-wuzhu-chiwu1-lvdai-tao-luling-qilin",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 36,
+          "from": "夏，呂岱討廬陵賊，畢，還陸口。",
+          "through": "有司奏言麒麟者太平之應，宜改年號。",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：赤烏元年夏呂岱討廬陵賊畢還陸口，秋八月武昌言麒麟見，有司奏麒麟為太平之應、宜改年號。"
+        },
+        {
+          "id": "quan-sg-wuzhu-chiwu1-zhao-gaiyuan-bufuren-zu",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 36,
+          "from": "詔曰：「間者赤烏集於殿前，朕所親見，若神靈以為嘉祥者，改年宜以赤烏為元。」",
+          "through": "步夫人卒，追贈皇后。",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：權詔以赤烏集於殿前、改年宜以赤烏為元，羣臣奏舉武王伐紂赤烏之祥，於是改年；步夫人卒、追贈皇后。"
+        },
+        {
+          "id": "quan-sg-wuzhu-chiwu1-lvyi-fuzhu-yuanli-gaoxie",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 36,
+          "from": "初，權信任校事呂壹，壹性苛慘，用法深刻。",
+          "through": "後壹姦罪發露伏誅，權引咎責躬，乃使中書郎袁禮告謝諸大將，因問時事所當損益。",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：初權信任校事呂壹、壹性苛慘用法深刻，太子登數諫權不納、大臣莫敢言；後壹姦罪發露伏誅，權引咎責躬、使中書郎袁禮告謝諸大將並問時事損益。"
+        },
+        {
+          "id": "quan-sg-wuzhu-chiwu1-zhao-zeshu-zhujiang-qian",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 36,
+          "from": "禮還，復有詔責數諸葛瑾、步隲、朱然、呂岱等曰：「袁禮還，云與子瑜、子山、義封、定公相見，並以時事當有所先後，各自以不掌民事，不肯便有所陳，悉推之伯言、承明。",
+          "through": "昔衞武公年過志壯，勤求輔弼，每獨歎責。",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：袁禮還，權復下詔責數諸葛瑾、步隲、朱然、呂岱等，述諸將不肯陳時事、推之陸遜與潘濬，遜、濬泣涕懷危，權深自刻怪，論聖人無過、興軍五十年役賦出於民、望諸君盡言直諫拾遺補闕，舉衞武公勤求輔弼。詔文開引號在本 span、閉引號在江表傳注塊後正文續段，跨注塊長引文。"
+        },
+        {
+          "id": "quan-pei-wuzhu-jiangbiao-quan-youyun-cuihu",
+          "work": "peizhu",
+          "source": "a04-047",
+          "paragraph": 36,
+          "from": "江表傳曰：權又云：「天下無粹白之狐，而有粹白之裘，衆之所積也。",
+          "through": "故能用衆力，則無敵於天下矣；能用衆智，則無畏於聖人矣。」",
+          "citation": "《三國志·吳書二·吳主傳》裴注引《江表傳》",
+          "note": "裴注整塊：江表傳載權又云，天下無粹白之狐而有粹白之裘、衆之所積也，能用衆力則無敵於天下、能用衆智則無畏於聖人。"
+        },
+        {
+          "id": "quan-sg-wuzhu-chiwu1-zhao-zeshu-zhujiang-hou",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 36,
+          "from": "且布衣韋帶，相與交結，分成好合，尚汚垢不異。",
+          "through": "凡百事要所當損益，樂聞異計，匡所不逮。」",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：權責數諸將詔續段，謂君臣雖義存、骨肉不復是過，榮福喜戚相與共之，忠不匿情智無遺計，同船濟水將誰與易，舉齊桓與管子諫諍，謂孤於齊桓良優、未知諸君於管子何如，樂聞異計匡所不逮。詔文閉引號在本 span 末、開引號在江表傳注塊前正文，跨注塊長引文。"
+        },
+        {
+          "id": "quan-sg-wuzhu-chiwu2-er-nian-chun-sanyue",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 37,
+          "from": "二年春三月，",
+          "through": "二年春三月，",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：赤烏二年春三月，句之收束在江表傳注塊後正文遣使遼東句。"
+        },
+        {
+          "id": "quan-pei-wuzhu-jiangbiao-quan-zhengyue-zhao-langli",
+          "work": "peizhu",
+          "source": "a04-047",
+          "paragraph": 37,
+          "from": "江表傳載權正月詔曰：「郎吏者，宿衞之臣，古之命士也。",
+          "through": "自今選三署皆依四科，不得以虛辭相飾。」",
+          "citation": "《三國志·吳書二·吳主傳》裴注引《江表傳》",
+          "note": "裴注整塊：江表傳載權正月詔，郎吏者宿衞之臣、古之命士，間者所用頗非其人，自今選三署皆依四科、不得以虛辭相飾。"
+        },
+        {
           "id": "quan-sg-wuzhu-chiwu2-shi-liaodong",
           "work": "sanguozhi",
           "source": "a04-047",
@@ -317699,6 +317859,36 @@
           "through": "遣使者羊衜、鄭胄、將軍孫怡之遼東，擊魏守將張持、高慮等，虜得男女。",
           "citation": "《三國志·吳書二·吳主傳》",
           "note": "吳主傳正文：赤烏二年遣使者羊衜、鄭胄、將軍孫怡之遼東，擊魏守將張持、高慮，虜得男女。僅取正文此句，段首江表傳所載正月詔、文士傳注與松之注、甘露、城沙羡、蔣祕南討等不併入。"
+        },
+        {
+          "id": "quan-pei-wuzhu-wenshizhuan-zhengzhou",
+          "work": "peizhu",
+          "source": "a04-047",
+          "paragraph": 37,
+          "from": "文士傳曰：胄字敬先，沛國人。",
+          "through": "司空張華辟，未就，卒。",
+          "citation": "《三國志·吳書二·吳主傳》裴注引《文士傳》",
+          "note": "裴注整塊：文士傳載鄭胄字敬先、沛國人，父札才學博達，權為驃騎將軍以札為從事中郎、與張昭孫邵共定朝儀；胄少知名、遷建安太守，收呂壹賔客付獄，壹密譖之，權大怒召還、潘濬陳表為請得釋，後拜宣信校尉往救公孫淵、還遷執金吾，子豐字曼季。"
+        },
+        {
+          "id": "quan-pei-wuzhu-songzhi-sunyi-fei-zong",
+          "work": "peizhu",
+          "source": "a04-047",
+          "paragraph": 37,
+          "from": "臣松之聞孫怡者，東州人，非權之宗也。",
+          "through": "臣松之聞孫怡者，東州人，非權之宗也。",
+          "citation": "《三國志·吳書二·吳主傳》裴注臣松之聞",
+          "note": "裴注整塊：臣松之聞孫怡者東州人、非權之宗也。"
+        },
+        {
+          "id": "quan-sg-wuzhu-chiwu2-ganlu-shaxian-jiangmi-liaoshi-lvdai",
+          "work": "sanguozhi",
+          "source": "a04-047",
+          "paragraph": 37,
+          "from": "零陵言甘露降。",
+          "through": "遣將軍呂岱、唐咨討之，歲餘皆破。",
+          "citation": "《三國志·吳書二·吳主傳》",
+          "note": "正文：零陵言甘露降，夏五月城沙羡，冬十月將軍蔣祕南討夷賊，其都督廖式殺臨賀太守嚴綱等自稱平南將軍、與弟潛共攻零陵桂陽並搖動交州諸郡，遣將軍呂岱、唐咨討之、歲餘皆破。"
         },
         {
           "id": "quan-sg-wuzhu-chiwu4-huainan-fan",
