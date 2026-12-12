@@ -389365,9 +389365,11 @@
           "work": "sanguozhi",
           "source": "a04-051",
           "paragraph": 0,
-          "term": "孫靜傳",
           "quote": "孫靜傳",
-          "reason": "僅卷內小標題「孫靜傳」，無正文內容可摘。"
+          "reason": "僅卷內小標題「孫靜傳」，無正文內容可摘。",
+          "from": "孫靜傳",
+          "through": "孫靜傳",
+          "citation": "《三國志·吳書六·宗室傳第六·孫靜傳》"
         },
         {
           "id": "sunlin-excl-011",
@@ -389418,9 +389420,11 @@
           "work": "sanguozhi",
           "source": "a04-051",
           "paragraph": 4,
-          "term": "孫皎傳",
           "quote": "孫皎傳",
-          "reason": "僅卷內小標題「孫皎傳」，無正文內容可摘。"
+          "reason": "僅卷內小標題「孫皎傳」，無正文內容可摘。",
+          "from": "孫皎傳",
+          "through": "孫皎傳",
+          "citation": "《三國志·吳書六·宗室傳第六·孫皎傳》"
         },
         {
           "id": "sunlin-excl-016",
@@ -389485,9 +389489,11 @@
           "work": "sanguozhi",
           "source": "a04-051",
           "paragraph": 2,
-          "term": "孫瑜傳",
           "quote": "孫瑜傳",
-          "reason": "本段僅為《孫瑜傳》篇題，無正文內容，未提及孫綝，與孫綝無關。"
+          "reason": "本段僅為《孫瑜傳》篇題，無正文內容，未提及孫綝，與孫綝無關。",
+          "from": "孫瑜傳",
+          "through": "孫瑜傳",
+          "citation": "《三國志·吳書六·宗室傳第六·孫瑜傳》"
         },
         {
           "id": "sunlin-excl-023",
@@ -389505,9 +389511,11 @@
           "work": "sanguozhi",
           "source": "a04-051",
           "paragraph": 6,
-          "term": "孫奐傳",
           "quote": "孫奐傳",
-          "reason": "本段僅為《孫奐傳》篇題，無正文內容，未提及孫綝，與孫綝無關。"
+          "reason": "本段僅為《孫奐傳》篇題，無正文內容，未提及孫綝，與孫綝無關。",
+          "from": "孫奐傳",
+          "through": "孫奐傳",
+          "citation": "《三國志·吳書六·宗室傳第六·孫奐傳》"
         },
         {
           "id": "sunlin-excl-025",
