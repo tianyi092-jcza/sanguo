@@ -422708,26 +422708,6 @@
           "note": "正文層級：光和四年（181）夏四月，交阯刺史朱儁討交阯、合浦烏滸蠻，破之。朱儁事詳本傳《後漢書·朱儁傳》。"
         },
         {
-          "id": "zhujun-hhs-008-ahcb-14",
-          "work": "houhanshu",
-          "source": "a03-008-ahcb",
-          "paragraph": 14,
-          "from": "交阯刺史朱儁討交阯、合浦烏滸蠻，破之。",
-          "through": "交阯刺史朱儁討交阯、合浦烏滸蠻，破之。",
-          "citation": "《後漢書·孝靈帝紀》",
-          "note": "正文層級：光和四年（181）夏四月，交阯刺史朱儁討交阯、合浦烏滸蠻，破之。朱儁事詳本傳《後漢書·朱儁傳》。（ahcb 鏡像段，與 zhujun-hhs-008-14 同文，僅 爲／為 異體字。）"
-        },
-        {
-          "id": "zhujun-hhs-008-full-14",
-          "work": "houhanshu",
-          "source": "a03-008-full",
-          "paragraph": 14,
-          "from": "交阯刺史朱儁討交阯、合浦烏滸蠻，破之。",
-          "through": "交阯刺史朱儁討交阯、合浦烏滸蠻，破之。",
-          "citation": "《後漢書·孝靈帝紀》",
-          "note": "正文層級：光和四年（181）夏四月，交阯刺史朱儁討交阯、合浦烏滸蠻，破之。朱儁事詳本傳《後漢書·朱儁傳》。（full 鏡像段，與 zhujun-hhs-008-14 同文。）"
-        },
-        {
           "id": "zhujun-hhs-008-17",
           "work": "houhanshu",
           "source": "a03-008",
@@ -422788,126 +422768,6 @@
           "note": "癸巳朱儁拔宛城，斬黃巾別帥孫夏；詳見本傳《後漢書·皇甫嵩朱儁列傳》。"
         },
         {
-          "id": "zhujun-hhs-008-ahcb-17",
-          "work": "houhanshu",
-          "source": "a03-008-ahcb",
-          "paragraph": 17,
-          "from": "遣北中郎將盧植討張角，左中郎將皇甫嵩、右中郎將朱儁討潁川黃巾。",
-          "through": "遣北中郎將盧植討張角，左中郎將皇甫嵩、右中郎將朱儁討潁川黃巾。",
-          "citation": "《後漢書·孝靈帝紀》",
-          "note": "正文層級：中平元年（184）二月，朝廷以朱儁爲右中郎將，與左中郎將皇甫嵩討潁川黃巾；詳見本傳《後漢書·皇甫嵩朱儁列傳》。（ahcb 鏡像段，與 zhujun-hhs-008-17 同文，僅 爲／為 異體字。）"
-        },
-        {
-          "id": "zhujun-hhs-008-ahcb-17b",
-          "work": "houhanshu",
-          "source": "a03-008-ahcb",
-          "paragraph": 17,
-          "from": "朱儁爲黃巾波才所敗。",
-          "through": "朱儁爲黃巾波才所敗。",
-          "citation": "《後漢書·孝靈帝紀》",
-          "note": "朱儁爲黃巾波才所敗；長社之戰前儁初敗於波才，詳見本傳《後漢書·皇甫嵩朱儁列傳》。（ahcb 鏡像段，與 zhujun-hhs-008-17b 同文。）"
-        },
-        {
-          "id": "zhujun-hhs-008-ahcb-17c",
-          "work": "houhanshu",
-          "source": "a03-008-ahcb",
-          "paragraph": 17,
-          "from": "五月，皇甫嵩、朱儁復與波才等戰於長社，大破之。",
-          "through": "五月，皇甫嵩、朱儁復與波才等戰於長社，大破之。",
-          "citation": "《後漢書·孝靈帝紀》",
-          "note": "五月嵩、儁復與波才戰於長社，大破之；長社之戰詳見本傳《後漢書·皇甫嵩朱儁列傳》。（ahcb 鏡像段，與 zhujun-hhs-008-17c 同文。）"
-        },
-        {
-          "id": "zhujun-hhs-008-ahcb-17d",
-          "work": "houhanshu",
-          "source": "a03-008-ahcb",
-          "paragraph": 17,
-          "from": "皇甫嵩、朱儁大破汝南黃巾於西華。",
-          "through": "皇甫嵩、朱儁大破汝南黃巾於西華。",
-          "citation": "《後漢書·孝靈帝紀》",
-          "note": "嵩、儁大破汝南黃巾於西華；單句成條，時間頭承上句六月。（ahcb 鏡像段，與 zhujun-hhs-008-17d 同文。）"
-        },
-        {
-          "id": "zhujun-hhs-008-ahcb-17e",
-          "work": "houhanshu",
-          "source": "a03-008-ahcb",
-          "paragraph": 17,
-          "from": "詔嵩討東郡，朱儁討南陽。",
-          "through": "詔嵩討東郡，朱儁討南陽。",
-          "citation": "《後漢書·孝靈帝紀》",
-          "note": "詔嵩討東郡、朱儁討南陽，分兵進討之詔。（ahcb 鏡像段，與 zhujun-hhs-008-17e 同文。）"
-        },
-        {
-          "id": "zhujun-hhs-008-ahcb-17f",
-          "work": "houhanshu",
-          "source": "a03-008-ahcb",
-          "paragraph": 17,
-          "from": "癸巳，朱儁拔宛城，斬黃巾別帥孫夏。",
-          "through": "癸巳，朱儁拔宛城，斬黃巾別帥孫夏。",
-          "citation": "《後漢書·孝靈帝紀》",
-          "note": "癸巳朱儁拔宛城，斬黃巾別帥孫夏；詳見本傳《後漢書·皇甫嵩朱儁列傳》。（ahcb 鏡像段，與 zhujun-hhs-008-17f 同文。）"
-        },
-        {
-          "id": "zhujun-hhs-008-full-17",
-          "work": "houhanshu",
-          "source": "a03-008-full",
-          "paragraph": 17,
-          "from": "遣北中郎將盧植討張角，左中郎將皇甫嵩、右中郎將朱儁討潁川黃巾。",
-          "through": "遣北中郎將盧植討張角，左中郎將皇甫嵩、右中郎將朱儁討潁川黃巾。",
-          "citation": "《後漢書·孝靈帝紀》",
-          "note": "正文層級：中平元年（184）二月，朝廷以朱儁為右中郎將，與左中郎將皇甫嵩討潁川黃巾；詳見本傳《後漢書·皇甫嵩朱儁列傳》。（full 鏡像段，與 zhujun-hhs-008-17 同文。）"
-        },
-        {
-          "id": "zhujun-hhs-008-full-17b",
-          "work": "houhanshu",
-          "source": "a03-008-full",
-          "paragraph": 17,
-          "from": "朱儁為黃巾波才所敗。",
-          "through": "朱儁為黃巾波才所敗。",
-          "citation": "《後漢書·孝靈帝紀》",
-          "note": "朱儁為黃巾波才所敗；長社之戰前儁初敗於波才，詳見本傳《後漢書·皇甫嵩朱儁列傳》。（full 鏡像段，與 zhujun-hhs-008-17b 同文。）"
-        },
-        {
-          "id": "zhujun-hhs-008-full-17c",
-          "work": "houhanshu",
-          "source": "a03-008-full",
-          "paragraph": 17,
-          "from": "五月，皇甫嵩、朱儁復與波才等戰於長社，大破之。",
-          "through": "五月，皇甫嵩、朱儁復與波才等戰於長社，大破之。",
-          "citation": "《後漢書·孝靈帝紀》",
-          "note": "五月嵩、儁復與波才戰於長社，大破之；長社之戰詳見本傳《後漢書·皇甫嵩朱儁列傳》。（full 鏡像段，與 zhujun-hhs-008-17c 同文。）"
-        },
-        {
-          "id": "zhujun-hhs-008-full-17d",
-          "work": "houhanshu",
-          "source": "a03-008-full",
-          "paragraph": 17,
-          "from": "皇甫嵩、朱儁大破汝南黃巾於西華。",
-          "through": "皇甫嵩、朱儁大破汝南黃巾於西華。",
-          "citation": "《後漢書·孝靈帝紀》",
-          "note": "嵩、儁大破汝南黃巾於西華；單句成條，時間頭承上句六月。（full 鏡像段，與 zhujun-hhs-008-17d 同文。）"
-        },
-        {
-          "id": "zhujun-hhs-008-full-17e",
-          "work": "houhanshu",
-          "source": "a03-008-full",
-          "paragraph": 17,
-          "from": "詔嵩討東郡，朱儁討南陽。",
-          "through": "詔嵩討東郡，朱儁討南陽。",
-          "citation": "《後漢書·孝靈帝紀》",
-          "note": "詔嵩討東郡、朱儁討南陽，分兵進討之詔。（full 鏡像段，與 zhujun-hhs-008-17e 同文。）"
-        },
-        {
-          "id": "zhujun-hhs-008-full-17f",
-          "work": "houhanshu",
-          "source": "a03-008-full",
-          "paragraph": 17,
-          "from": "癸巳，朱儁拔宛城，斬黃巾別帥孫夏。",
-          "through": "癸巳，朱儁拔宛城，斬黃巾別帥孫夏。",
-          "citation": "《後漢書·孝靈帝紀》",
-          "note": "癸巳朱儁拔宛城，斬黃巾別帥孫夏；詳見本傳《後漢書·皇甫嵩朱儁列傳》。（full 鏡像段，與 zhujun-hhs-008-17f 同文。）"
-        },
-        {
           "id": "zhujun-hhs-009-6",
           "work": "houhanshu",
           "source": "a03-009",
@@ -422918,16 +422778,6 @@
           "note": "正文層級：興平二年（195）六月，太僕朱儁為太尉，錄尚書事。"
         },
         {
-          "id": "zhujun-hhs-009-ahcb-6",
-          "work": "houhanshu",
-          "source": "a03-009-ahcb",
-          "paragraph": 6,
-          "from": "太僕朱儁爲太尉，錄尚書事。",
-          "through": "太僕朱儁爲太尉，錄尚書事。",
-          "citation": "《後漢書·孝獻帝紀》",
-          "note": "正文層級：興平二年（195）六月，太僕朱儁爲太尉，錄尚書事。（ahcb 鏡像段，與 zhujun-hhs-009-6 同文，僅 爲／為 異體字；from 始於句中第二分句，句首「太尉周忠免，」另立排除。）"
-        },
-        {
           "id": "zhujun-hhs-009-7",
           "work": "houhanshu",
           "source": "a03-009",
@@ -422936,16 +422786,6 @@
           "through": "秋七月壬子，太尉朱儁免。",
           "citation": "《後漢書·孝獻帝紀》",
           "note": "正文層級：興平元年（194）秋七月壬子，太尉朱儁免；戊午，太常楊彪為太尉，錄尚書事。"
-        },
-        {
-          "id": "zhujun-hhs-009-ahcb-7",
-          "work": "houhanshu",
-          "source": "a03-009-ahcb",
-          "paragraph": 7,
-          "from": "秋七月壬子，太尉朱儁免。",
-          "through": "秋七月壬子，太尉朱儁免。",
-          "citation": "《後漢書·孝獻帝紀》",
-          "note": "正文層級：興平元年（194）秋七月壬子，太尉朱儁免；戊午，太常楊彪爲太尉，錄尚書事。（ahcb 鏡像段，與 zhujun-hhs-009-7 同文，僅 爲／為 異體字。）"
         },
         {
           "id": "zhujun-hhs-048-44",
@@ -427103,6 +426943,198 @@
           "from": "其後帝巡狩之趙，特被引見，難問經傳，厚加賞賜。",
           "through": "在職六年，嘉瑞屢降，吏人重之。",
           "citation": "《後漢書·卷二十五·列傳第十五》"
+        },
+        {
+          "id": "zhujun-excl-338",
+          "work": "houhanshu",
+          "source": "a03-008-ahcb",
+          "paragraph": 14,
+          "term": "朱儁",
+          "quote": "交阯刺史朱儁討交阯、合浦烏滸蠻，破之。",
+          "reason": "此段為 ahcb 本，與 a03-008:14 同文，僅為／爲異體字不同；已摘句與原文摘錄 zhujun-hhs-008-14 同文，依規則 8 立鏡像排除、不重錄。",
+          "from": "交阯刺史朱儁討交阯、合浦烏滸蠻，破之。",
+          "through": "交阯刺史朱儁討交阯、合浦烏滸蠻，破之。",
+          "citation": "《後漢書·孝靈帝紀》"
+        },
+        {
+          "id": "zhujun-excl-339",
+          "work": "houhanshu",
+          "source": "a03-008-ahcb",
+          "paragraph": 17,
+          "term": "朱儁",
+          "quote": "遣北中郎將盧植討張角，左中郎將皇甫嵩、右中郎將朱儁討潁川黃巾。",
+          "reason": "此段為 ahcb 本，與 a03-008:17 同文，僅為／爲異體字不同；已摘句與原文摘錄 zhujun-hhs-008-17 同文，依規則 8 立鏡像排除、不重錄。",
+          "from": "遣北中郎將盧植討張角，左中郎將皇甫嵩、右中郎將朱儁討潁川黃巾。",
+          "through": "遣北中郎將盧植討張角，左中郎將皇甫嵩、右中郎將朱儁討潁川黃巾。",
+          "citation": "《後漢書·孝靈帝紀》"
+        },
+        {
+          "id": "zhujun-excl-340",
+          "work": "houhanshu",
+          "source": "a03-008-ahcb",
+          "paragraph": 17,
+          "term": "朱儁",
+          "quote": "朱儁爲黃巾波才所敗。",
+          "reason": "此段為 ahcb 本，與 a03-008:17 同文，僅為／爲異體字不同；已摘句與原文摘錄 zhujun-hhs-008-17b 同文，依規則 8 立鏡像排除、不重錄。",
+          "from": "朱儁爲黃巾波才所敗。",
+          "through": "朱儁爲黃巾波才所敗。",
+          "citation": "《後漢書·孝靈帝紀》"
+        },
+        {
+          "id": "zhujun-excl-341",
+          "work": "houhanshu",
+          "source": "a03-008-ahcb",
+          "paragraph": 17,
+          "term": "朱儁",
+          "quote": "五月，皇甫嵩、朱儁復與波才等戰於長社，大破之。",
+          "reason": "此段為 ahcb 本，與 a03-008:17 同文，僅為／爲異體字不同；已摘句與原文摘錄 zhujun-hhs-008-17c 同文，依規則 8 立鏡像排除、不重錄。",
+          "from": "五月，皇甫嵩、朱儁復與波才等戰於長社，大破之。",
+          "through": "五月，皇甫嵩、朱儁復與波才等戰於長社，大破之。",
+          "citation": "《後漢書·孝靈帝紀》"
+        },
+        {
+          "id": "zhujun-excl-342",
+          "work": "houhanshu",
+          "source": "a03-008-ahcb",
+          "paragraph": 17,
+          "term": "朱儁",
+          "quote": "皇甫嵩、朱儁大破汝南黃巾於西華。",
+          "reason": "此段為 ahcb 本，與 a03-008:17 同文，僅為／爲異體字不同；已摘句與原文摘錄 zhujun-hhs-008-17d 同文，依規則 8 立鏡像排除、不重錄。",
+          "from": "皇甫嵩、朱儁大破汝南黃巾於西華。",
+          "through": "皇甫嵩、朱儁大破汝南黃巾於西華。",
+          "citation": "《後漢書·孝靈帝紀》"
+        },
+        {
+          "id": "zhujun-excl-343",
+          "work": "houhanshu",
+          "source": "a03-008-ahcb",
+          "paragraph": 17,
+          "term": "朱儁",
+          "quote": "詔嵩討東郡，朱儁討南陽。",
+          "reason": "此段為 ahcb 本，與 a03-008:17 同文，僅為／爲異體字不同；已摘句與原文摘錄 zhujun-hhs-008-17e 同文，依規則 8 立鏡像排除、不重錄。",
+          "from": "詔嵩討東郡，朱儁討南陽。",
+          "through": "詔嵩討東郡，朱儁討南陽。",
+          "citation": "《後漢書·孝靈帝紀》"
+        },
+        {
+          "id": "zhujun-excl-344",
+          "work": "houhanshu",
+          "source": "a03-008-ahcb",
+          "paragraph": 17,
+          "term": "朱儁",
+          "quote": "癸巳，朱儁拔宛城，斬黃巾別帥孫夏。",
+          "reason": "此段為 ahcb 本，與 a03-008:17 同文，僅為／爲異體字不同；已摘句與原文摘錄 zhujun-hhs-008-17f 同文，依規則 8 立鏡像排除、不重錄。",
+          "from": "癸巳，朱儁拔宛城，斬黃巾別帥孫夏。",
+          "through": "癸巳，朱儁拔宛城，斬黃巾別帥孫夏。",
+          "citation": "《後漢書·孝靈帝紀》"
+        },
+        {
+          "id": "zhujun-excl-345",
+          "work": "houhanshu",
+          "source": "a03-008-full",
+          "paragraph": 14,
+          "term": "朱儁",
+          "quote": "交阯刺史朱儁討交阯、合浦烏滸蠻，破之。",
+          "reason": "此段為 full 本，與 a03-008:14 逐字同文；已摘句與原文摘錄 zhujun-hhs-008-14 同文，依規則 8 立鏡像排除、不重錄。",
+          "from": "交阯刺史朱儁討交阯、合浦烏滸蠻，破之。",
+          "through": "交阯刺史朱儁討交阯、合浦烏滸蠻，破之。",
+          "citation": "《後漢書·孝靈帝紀》"
+        },
+        {
+          "id": "zhujun-excl-346",
+          "work": "houhanshu",
+          "source": "a03-008-full",
+          "paragraph": 17,
+          "term": "朱儁",
+          "quote": "遣北中郎將盧植討張角，左中郎將皇甫嵩、右中郎將朱儁討潁川黃巾。",
+          "reason": "此段為 full 本，與 a03-008:17 逐字同文；已摘句與原文摘錄 zhujun-hhs-008-17 同文，依規則 8 立鏡像排除、不重錄。",
+          "from": "遣北中郎將盧植討張角，左中郎將皇甫嵩、右中郎將朱儁討潁川黃巾。",
+          "through": "遣北中郎將盧植討張角，左中郎將皇甫嵩、右中郎將朱儁討潁川黃巾。",
+          "citation": "《後漢書·孝靈帝紀》"
+        },
+        {
+          "id": "zhujun-excl-347",
+          "work": "houhanshu",
+          "source": "a03-008-full",
+          "paragraph": 17,
+          "term": "朱儁",
+          "quote": "朱儁為黃巾波才所敗。",
+          "reason": "此段為 full 本，與 a03-008:17 逐字同文；已摘句與原文摘錄 zhujun-hhs-008-17b 同文，依規則 8 立鏡像排除、不重錄。",
+          "from": "朱儁為黃巾波才所敗。",
+          "through": "朱儁為黃巾波才所敗。",
+          "citation": "《後漢書·孝靈帝紀》"
+        },
+        {
+          "id": "zhujun-excl-348",
+          "work": "houhanshu",
+          "source": "a03-008-full",
+          "paragraph": 17,
+          "term": "朱儁",
+          "quote": "五月，皇甫嵩、朱儁復與波才等戰於長社，大破之。",
+          "reason": "此段為 full 本，與 a03-008:17 逐字同文；已摘句與原文摘錄 zhujun-hhs-008-17c 同文，依規則 8 立鏡像排除、不重錄。",
+          "from": "五月，皇甫嵩、朱儁復與波才等戰於長社，大破之。",
+          "through": "五月，皇甫嵩、朱儁復與波才等戰於長社，大破之。",
+          "citation": "《後漢書·孝靈帝紀》"
+        },
+        {
+          "id": "zhujun-excl-349",
+          "work": "houhanshu",
+          "source": "a03-008-full",
+          "paragraph": 17,
+          "term": "朱儁",
+          "quote": "皇甫嵩、朱儁大破汝南黃巾於西華。",
+          "reason": "此段為 full 本，與 a03-008:17 逐字同文；已摘句與原文摘錄 zhujun-hhs-008-17d 同文，依規則 8 立鏡像排除、不重錄。",
+          "from": "皇甫嵩、朱儁大破汝南黃巾於西華。",
+          "through": "皇甫嵩、朱儁大破汝南黃巾於西華。",
+          "citation": "《後漢書·孝靈帝紀》"
+        },
+        {
+          "id": "zhujun-excl-350",
+          "work": "houhanshu",
+          "source": "a03-008-full",
+          "paragraph": 17,
+          "term": "朱儁",
+          "quote": "詔嵩討東郡，朱儁討南陽。",
+          "reason": "此段為 full 本，與 a03-008:17 逐字同文；已摘句與原文摘錄 zhujun-hhs-008-17e 同文，依規則 8 立鏡像排除、不重錄。",
+          "from": "詔嵩討東郡，朱儁討南陽。",
+          "through": "詔嵩討東郡，朱儁討南陽。",
+          "citation": "《後漢書·孝靈帝紀》"
+        },
+        {
+          "id": "zhujun-excl-351",
+          "work": "houhanshu",
+          "source": "a03-008-full",
+          "paragraph": 17,
+          "term": "朱儁",
+          "quote": "癸巳，朱儁拔宛城，斬黃巾別帥孫夏。",
+          "reason": "此段為 full 本，與 a03-008:17 逐字同文；已摘句與原文摘錄 zhujun-hhs-008-17f 同文，依規則 8 立鏡像排除、不重錄。",
+          "from": "癸巳，朱儁拔宛城，斬黃巾別帥孫夏。",
+          "through": "癸巳，朱儁拔宛城，斬黃巾別帥孫夏。",
+          "citation": "《後漢書·孝靈帝紀》"
+        },
+        {
+          "id": "zhujun-excl-352",
+          "work": "houhanshu",
+          "source": "a03-009-ahcb",
+          "paragraph": 6,
+          "term": "朱儁",
+          "quote": "太僕朱儁爲太尉，錄尚書事。",
+          "reason": "此段為 ahcb 本，與 a03-009:6 同文，僅為／爲異體字不同；已摘句與原文摘錄 zhujun-hhs-009-6 同文，依規則 8 立鏡像排除、不重錄。",
+          "from": "太僕朱儁爲太尉，錄尚書事。",
+          "through": "太僕朱儁爲太尉，錄尚書事。",
+          "citation": "《後漢書·孝獻帝紀》"
+        },
+        {
+          "id": "zhujun-excl-353",
+          "work": "houhanshu",
+          "source": "a03-009-ahcb",
+          "paragraph": 7,
+          "term": "朱儁",
+          "quote": "秋七月壬子，太尉朱儁免。",
+          "reason": "此段為 ahcb 本，與 a03-009:7 同文，僅為／爲異體字不同；已摘句與原文摘錄 zhujun-hhs-009-7 同文，依規則 8 立鏡像排除、不重錄。",
+          "from": "秋七月壬子，太尉朱儁免。",
+          "through": "秋七月壬子，太尉朱儁免。",
+          "citation": "《後漢書·孝獻帝紀》"
         }
       ],
       "unresolved": [],
