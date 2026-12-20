@@ -511061,6 +511061,15 @@
           "from": "奉由是失望，與韓暹等到定陵鈔暴。",
           "through": "奉、暹失衆，東降袁術。",
           "citation": "《三國志·魏書十四·郭嘉傳》"
+        },
+        {
+          "id": "hanxian-sgz-xuhuang-luoyang-zhengdou",
+          "work": "sanguozhi",
+          "source": "a04-017",
+          "paragraph": 22,
+          "from": "及到洛陽，韓暹、董承日爭鬬，晃說奉令歸太祖；奉欲從之，後悔。",
+          "through": "及到洛陽，韓暹、董承日爭鬬，晃說奉令歸太祖；奉欲從之，後悔。",
+          "citation": "《三國志·魏書十七·徐晃傳》"
         }
       ],
       "exclusions": [
@@ -512212,6 +512221,78 @@
           "from": "杜畿傳",
           "through": "杜畿傳",
           "citation": "《三國志·魏書十六·杜畿鄭渾倉慈傳第十六》"
+        },
+        {
+          "id": "hanxian-sgz-xuhuang-congfeng-huanluoyang",
+          "work": "sanguozhi",
+          "source": "a04-017",
+          "paragraph": 22,
+          "term": "徐晃字公明",
+          "quote": "徐晃字公明，河東楊人也。為郡吏，從車騎將軍楊奉討賊有功，拜騎都尉。李傕、郭汜之亂長安也，晃說奉，令與天子還洛陽，奉從其計。天子渡河至安邑，封晃都亭侯。",
+          "reason": "徐晃出身河東楊、為郡吏從楊奉討賊有功拜騎都尉、說奉與天子還洛陽、封都亭侯事，段內無韓暹提及，與韓暹無關。",
+          "from": "徐晃字公明，河東楊人也。",
+          "through": "天子渡河至安邑，封晃都亭侯。",
+          "citation": "《三國志·魏書十七·徐晃傳》"
+        },
+        {
+          "id": "hanxian-sgz-xuhuang-taozu-taofeng",
+          "work": "sanguozhi",
+          "source": "a04-017",
+          "paragraph": 22,
+          "term": "太祖討奉於梁",
+          "quote": "太祖討奉於梁，晃遂歸太祖。",
+          "reason": "太祖討楊奉於梁、徐晃歸太祖事，段內無韓暹提及，與韓暹無關。",
+          "from": "太祖討奉於梁，晃遂歸太祖。",
+          "through": "太祖討奉於梁，晃遂歸太祖。",
+          "citation": "《三國志·魏書十七·徐晃傳》"
+        },
+        {
+          "id": "hanxian-sgz-sunli-title",
+          "work": "sanguozhi",
+          "source": "a04-024",
+          "paragraph": 28,
+          "term": "孫禮傳",
+          "quote": "孫禮傳",
+          "reason": "卷題行「孫禮傳」全段 3 字，無韓暹提及，與韓暹無關。",
+          "from": "孫禮傳",
+          "through": "孫禮傳",
+          "citation": "《三國志·魏書二十四·高柔孫禮王觀傳第二十四》"
+        },
+        {
+          "id": "hanxian-sgz-dongyi-title",
+          "work": "sanguozhi",
+          "source": "a04-030",
+          "paragraph": 12,
+          "term": "東夷傳",
+          "quote": "東夷傳",
+          "reason": "卷題行「東夷傳」全段 3 字，無韓暹提及，與韓暹無關。",
+          "from": "東夷傳",
+          "through": "東夷傳",
+          "citation": "《三國志·魏書三十·烏丸鮮卑東夷傳第三十》"
+        },
+        {
+          "id": "hanxian-sgz-xianzhu-shenfen",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 0,
+          "term": "先主姓劉，諱備",
+          "quote": "先主姓劉，諱備，字玄德，涿郡涿縣人，漢景帝子中山靖王勝之後也。勝子貞，元狩六年封涿縣陸城亭侯。坐酎金失侯，因家焉。",
+          "reason": "先主姓劉諱備字玄德、涿郡涿縣人、中山靖王勝之後、勝子貞封侯失侯事，全段無韓暹提及，與韓暹無關。",
+          "from": "先主姓劉，諱備，字玄德，涿郡涿縣人，漢景帝子中山靖王勝之後也。",
+          "through": "坐酎金失侯，因家焉。",
+          "citation": "《三國志·蜀書二·先主傳》"
+        },
+        {
+          "id": "hanxian-sgz-xianzhu-dianlue-zushi",
+          "work": "sanguozhi",
+          "source": "a04-032",
+          "paragraph": 0,
+          "term": "典略曰：備本臨邑侯枝屬也",
+          "quote": "典略曰：備本臨邑侯枝屬也。先主祖雄，父弘，世仕州郡。雄舉孝廉，官至東郡范令。",
+          "reason": "典略注備本臨邑侯枝屬、先主祖雄父弘世仕州郡、雄舉孝廉官至東郡范令事，所注正文未摘錄，與韓暹無關。",
+          "from": "典略曰：備本臨邑侯枝屬也。",
+          "through": "雄舉孝廉，官至東郡范令。",
+          "citation": "《三國志·蜀書二·先主傳》"
         }
       ],
       "unresolved": []
