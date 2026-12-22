@@ -531317,6 +531317,60 @@
           "from": "漢晉春秋曰：毌丘儉、王昶聞東軍敗，各燒屯走。",
           "through": "於是魏人愧恱，人思其報。",
           "citation": "《三國志·卷四 ‧ 魏書四　三少帝紀第四》裴注引《漢晉春秋》"
+        },
+        {
+          "id": "wangchang-sanguozhi-jiezi-guming",
+          "work": "sanguozhi",
+          "source": "a04-027",
+          "paragraph": 14,
+          "from": "覽往事之成敗，察將來之吉凶，未有干名要利，欲而不厭，而能保世持家，永全福祿者也。",
+          "through": "擊之以杖，折其委笄。",
+          "citation": "《三國志·魏書二十七 徐胡二王傳第二十七 王昶傳》"
+        },
+        {
+          "id": "wangchang-sanguozhi-jiezi-songzhi-fanxie",
+          "work": "sanguozhi",
+          "source": "a04-027",
+          "paragraph": 14,
+          "from": "臣松之案：對秦客者，范燮也。",
+          "through": "此云范匄，蓋誤也。",
+          "citation": "《三國志·魏書二十七 徐胡二王傳第二十七 王昶傳》裴注"
+        },
+        {
+          "id": "wangchang-sanguozhi-jiezi-zifa",
+          "work": "sanguozhi",
+          "source": "a04-027",
+          "paragraph": 14,
+          "from": "夫人有善鮮不自伐，有能者寡不自矜；伐則掩人，矜則陵人。",
+          "through": "以聖人之德，猶尚如此，況庸庸之徒而輕毀譽哉？",
+          "citation": "《三國志·魏書二十七 徐胡二王傳第二十七 王昶傳》"
+        },
+        {
+          "id": "wangchang-sanguozhi-jiezi-mayuan",
+          "work": "sanguozhi",
+          "source": "a04-027",
+          "paragraph": 15,
+          "from": "昔伏波將軍馬援戒其兄子，言：「聞人之惡，當如聞父母之名；耳可得而聞，口不可得而言也。」",
+          "through": "斯戒至矣。",
+          "citation": "《三國志·魏書二十七 徐胡二王傳第二十七 王昶傳》"
+        },
+        {
+          "id": "wangchang-sanguozhi-jiezi-songzhi-mayuan",
+          "work": "sanguozhi",
+          "source": "a04-027",
+          "paragraph": 15,
+          "from": "臣松之以為援之此誡，可謂切至之言，不刊之訓也。",
+          "through": "與其所誡，自相違伐。",
+          "citation": "《三國志·魏書二十七 徐胡二王傳第二十七 王昶傳》裴注"
+        },
+        {
+          "id": "wangchang-sanguozhi-jiezi-shiyu-caowei",
+          "work": "sanguozhi",
+          "source": "a04-027",
+          "paragraph": 15,
+          "from": "世語曰：黃初中，孫權通章表。",
+          "through": "故誅之。",
+          "citation": "《三國志·魏書二十七 徐胡二王傳第二十七 王昶傳》裴注引《世語》"
         }
       ],
       "exclusions": [
@@ -531329,6 +531383,17 @@
           "reason": "段落僅為《王昶傳》篇首標題，無正文內容，無可摘錄史實，排除。",
           "from": "王昶傳",
           "through": "王昶傳",
+          "citation": "《三國志·魏書二十七 徐胡二王傳第二十七 王昶傳》"
+        },
+        {
+          "id": "wangchang-excl-jiezi-biaoti",
+          "work": "sanguozhi",
+          "source": "a04-027",
+          "paragraph": 13,
+          "quote": "遂書戒之曰：",
+          "reason": "段末引文標籤，冒號結尾；其文為 :14–:16 家誡，已分段摘錄，不另立摘錄（比照冒號結尾例外，如 gaixun-excl-032）。",
+          "from": "遂書戒之曰：",
+          "through": "遂書戒之曰：",
           "citation": "《三國志·魏書二十七 徐胡二王傳第二十七 王昶傳》"
         }
       ],
